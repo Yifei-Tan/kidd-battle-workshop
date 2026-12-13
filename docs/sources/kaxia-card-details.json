@@ -1,0 +1,1782 @@
+{
+  "30THDC-039": {
+    "id": 21845,
+    "name": "老大的指令",
+    "yorenCode": "Y487",
+    "cardType": "2",
+    "nameSamePokemonId": 1392,
+    "commodityCode": "30thDC",
+    "details": {
+      "id": 21845,
+      "cardName": "老大的指令",
+      "regulationMark": "9",
+      "regulationMarkText": "I",
+      "collectionNumber": "039/040",
+      "commodityCode": "30thDC",
+      "rarity": "10",
+      "rarityText": "无标记",
+      "yorenCode": "Y487",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。|在自己的回合只可以使用1张支援者卡。",
+      "illustratorName": [
+        "akagi"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "30 周年庆典 豪华卡组套装",
+          "commodityCode": "30thDC"
+        }
+      ],
+      "trainerType": "2",
+      "trainerTypeText": "支援者",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/517/38.png",
+    "hash": "7077a8758c2a12dcf64e7e30e5774c06"
+  },
+  "30THDC-040": {
+    "id": 21846,
+    "name": "莉莉艾的决心",
+    "yorenCode": "Y1669",
+    "cardType": "2",
+    "nameSamePokemonId": 3249,
+    "commodityCode": "30thDC",
+    "details": {
+      "id": 21846,
+      "cardName": "莉莉艾的决心",
+      "regulationMark": "9",
+      "regulationMarkText": "I",
+      "collectionNumber": "040/040",
+      "commodityCode": "30thDC",
+      "rarity": "10",
+      "rarityText": "无标记",
+      "yorenCode": "Y1669",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "将自己的手牌全部放回牌库并重洗牌库。然后，从牌库上方抽取6张卡牌。如果自己的剩余奖赏卡张数为6张的话，则抽取的张数变为8张。|在自己的回合只可以使用1张支援者卡。",
+      "illustratorName": [
+        "Atsushi Furusawa"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "30 周年庆典 豪华卡组套装",
+          "commodityCode": "30thDC"
+        }
+      ],
+      "trainerType": "2",
+      "trainerTypeText": "支援者",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/517/39.png",
+    "hash": "bf2a4e209643bac4c77627679e9f620c"
+  },
+  "30THC-101": {
+    "id": 21732,
+    "name": "高级球",
+    "yorenCode": "Y151",
+    "cardType": "2",
+    "nameSamePokemonId": 421,
+    "commodityCode": "30thC",
+    "details": {
+      "id": 21732,
+      "cardName": "高级球",
+      "regulationMark": "9",
+      "regulationMarkText": "I",
+      "collectionNumber": "101/103",
+      "commodityCode": "30thC",
+      "rarity": "1",
+      "rarityText": "C",
+      "yorenCode": "Y151",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "featureFlag": "2",
+      "ruleText": "只有将自己的2张手牌放于弃牌区后才可以使用这张卡牌。\n\n选择自己牌库中的1张宝可梦，在给对手看过之后加入手牌。并重洗牌库。\n\n在自己的回合可以使用任意张物品卡。",
+      "illustratorName": [
+        "Yuka Morii"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 30周年庆典",
+          "commodityCode": "30thC"
+        }
+      ],
+      "trainerType": "1",
+      "trainerTypeText": "物品",
+      "collectionFlag": 0,
+      "skills": [],
+      "special_shiny_type": 0
+    },
+    "image": "img/515/100.png",
+    "hash": "93d92529e22374a203ea755c88919d59"
+  },
+  "30THC-102": {
+    "id": 21733,
+    "name": "宝可平板",
+    "yorenCode": "Y1655",
+    "cardType": "2",
+    "nameSamePokemonId": 3234,
+    "commodityCode": "30thC",
+    "details": {
+      "id": 21733,
+      "cardName": "宝可平板",
+      "regulationMark": "10",
+      "regulationMarkText": "J",
+      "collectionNumber": "102/103",
+      "commodityCode": "30thC",
+      "rarity": "1",
+      "rarityText": "C",
+      "yorenCode": "Y1655",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "featureFlag": "2",
+      "ruleText": "选择自己牌库中的1张宝可梦（除「拥有规则的宝可梦」外），在给对手看过之后加入手牌。并重洗牌库。\n\n在自己的回合可以使用任意张物品卡。",
+      "illustratorName": [
+        "Yuka Morii"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 30周年庆典",
+          "commodityCode": "30thC"
+        }
+      ],
+      "trainerType": "1",
+      "trainerTypeText": "物品",
+      "collectionFlag": 0,
+      "skills": [],
+      "special_shiny_type": 0
+    },
+    "image": "img/515/101.png",
+    "hash": "dd800fdcc7c8f1f2fbc489dc832c5629"
+  },
+  "CSV10C-004": {
+    "id": 19955,
+    "name": "竹兰的毒蔷薇",
+    "yorenCode": "P0315",
+    "cardType": "1",
+    "nameSamePokemonId": 3048,
+    "commodityCode": "CSV10C",
+    "details": {
+      "id": 19955,
+      "evolveText": "基础",
+      "cardName": "竹兰的毒蔷薇",
+      "regulationMarkText": "I",
+      "collectionNumber": "004/222",
+      "commodityCode": "CSV10C",
+      "rarity": "1",
+      "rarityText": "C",
+      "hp": 70,
+      "attribute": "1",
+      "yorenCode": "P0315",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "2",
+      "abilityItemList": [
+        {
+          "abilityName": "针刺",
+          "abilityText": "none",
+          "abilityCost": "11",
+          "abilityDamage": "20"
+        }
+      ],
+      "pokemonCategory": "荆棘宝可梦",
+      "weaknessType": "2",
+      "weaknessFormula": "×2",
+      "retreatCost": 1,
+      "pokedexCode": "0315",
+      "pokedexText": "会用右手和左手分别放出２种不同的毒来进行攻击。香气越浓越有精神。",
+      "height": 0.3,
+      "weight": 2.0,
+      "illustratorName": [
+        "nisimono"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 共逐荣光",
+          "commodityCode": "CSV10C"
+        }
+      ],
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/485/7.png",
+    "hash": "f6f7af071635d320c42135d4c8b1f6de"
+  },
+  "CSV10C-005": {
+    "id": 19956,
+    "name": "竹兰的罗丝雷朵",
+    "yorenCode": "P0407",
+    "cardType": "1",
+    "nameSamePokemonId": 3049,
+    "commodityCode": "CSV10C",
+    "details": {
+      "id": 19956,
+      "evolveText": "1阶进化",
+      "cardName": "竹兰的罗丝雷朵",
+      "regulationMarkText": "I",
+      "collectionNumber": "005/222",
+      "commodityCode": "CSV10C",
+      "rarity": "3",
+      "rarityText": "R",
+      "hp": 130,
+      "attribute": "1",
+      "yorenCode": "P0407",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "1",
+      "cardFeatureItemList": [
+        {
+          "featureName": "荣耀声援",
+          "featureDesc": "只要这只宝可梦在场上，自己「竹兰的宝可梦」所使用的招式给对手战斗宝可梦造成的伤害「+30」。"
+        }
+      ],
+      "abilityItemList": [
+        {
+          "abilityName": "绿叶舞步",
+          "abilityText": "none",
+          "abilityCost": "1,11,11",
+          "abilityDamage": "80"
+        }
+      ],
+      "pokemonCategory": "花束宝可梦",
+      "weaknessType": "2",
+      "weaknessFormula": "×2",
+      "retreatCost": 1,
+      "pokedexCode": "0407",
+      "pokedexText": "右手的毒是速效的，左手的毒则是慢性的。无论哪边的毒性都能致命。",
+      "height": 0.9,
+      "weight": 14.5,
+      "illustratorName": [
+        "En Morikura"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 共逐荣光",
+          "commodityCode": "CSV10C"
+        }
+      ],
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/485/10.png",
+    "hash": "020ed1f0909bfa6c9f88ce3ef9a6db11"
+  },
+  "CSV10C-111": {
+    "id": 20062,
+    "name": "竹兰的圆陆鲨",
+    "yorenCode": "P0443",
+    "cardType": "1",
+    "nameSamePokemonId": 3113,
+    "commodityCode": "CSV10C",
+    "details": {
+      "id": 20062,
+      "evolveText": "基础",
+      "cardName": "竹兰的圆陆鲨",
+      "regulationMarkText": "I",
+      "collectionNumber": "111/222",
+      "commodityCode": "CSV10C",
+      "rarity": "1",
+      "rarityText": "C",
+      "hp": 70,
+      "attribute": "6",
+      "yorenCode": "P0443",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "2",
+      "abilityItemList": [
+        {
+          "abilityName": "岩石投射",
+          "abilityText": "这个招式的伤害不计算抗性。",
+          "abilityCost": "6",
+          "abilityDamage": "20"
+        }
+      ],
+      "pokemonCategory": "陆鲨宝可梦",
+      "weaknessType": "1",
+      "weaknessFormula": "×2",
+      "retreatCost": 1,
+      "pokedexCode": "0443",
+      "pokedexText": "潜伏在地洞内，如果有猎物或敌人经过，就会扑出来咬住。有时会用力过猛牙齿豁掉。",
+      "height": 0.7,
+      "weight": 20.5,
+      "illustratorName": [
+        "Tomomi Ozaki"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 共逐荣光",
+          "commodityCode": "CSV10C"
+        }
+      ],
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/485/304.png",
+    "hash": "46ce6bad901b812cdc1b4cddad263257"
+  },
+  "CSV10C-112": {
+    "id": 20063,
+    "name": "竹兰的尖牙陆鲨",
+    "yorenCode": "P0444",
+    "cardType": "1",
+    "nameSamePokemonId": 3114,
+    "commodityCode": "CSV10C",
+    "details": {
+      "id": 20063,
+      "evolveText": "1阶进化",
+      "cardName": "竹兰的尖牙陆鲨",
+      "regulationMarkText": "I",
+      "collectionNumber": "112/222",
+      "commodityCode": "CSV10C",
+      "rarity": "1",
+      "rarityText": "C",
+      "hp": 100,
+      "attribute": "6",
+      "yorenCode": "P0444",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "1",
+      "cardFeatureItemList": [
+        {
+          "featureName": "王者呼声",
+          "featureDesc": "在自己的回合可以使用1次。选择自己牌库中的1张「竹兰的宝可梦」，在给对手看过之后加入手牌。并重洗牌库。"
+        }
+      ],
+      "abilityItemList": [
+        {
+          "abilityName": "龙切",
+          "abilityText": "none",
+          "abilityCost": "6",
+          "abilityDamage": "40"
+        }
+      ],
+      "pokemonCategory": "洞穴宝可梦",
+      "weaknessType": "1",
+      "weaknessFormula": "×2",
+      "retreatCost": 1,
+      "pokedexCode": "0444",
+      "pokedexText": "偶尔蜕皮，鳞片会脱落。其成分中所含的药物成分可以让疲劳的身体活力四射。",
+      "height": 1.4,
+      "weight": 56.0,
+      "illustratorName": [
+        "Taira Akitsu"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 共逐荣光",
+          "commodityCode": "CSV10C"
+        }
+      ],
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/485/307.png",
+    "hash": "6de945c64a0ec7253a633e61fac7523e"
+  },
+  "CSV10C-113": {
+    "id": 20064,
+    "name": "竹兰的烈咬陆鲨ex",
+    "yorenCode": "Y1587",
+    "cardType": "1",
+    "pokemonType": "11",
+    "nameSamePokemonId": 3115,
+    "commodityCode": "CSV10C",
+    "details": {
+      "id": 20064,
+      "evolveText": "2阶进化",
+      "cardName": "竹兰的烈咬陆鲨ex",
+      "regulationMarkText": "I",
+      "collectionNumber": "113/222",
+      "commodityCode": "CSV10C",
+      "rarity": "5",
+      "rarityText": "RR",
+      "hp": 330,
+      "attribute": "6",
+      "yorenCode": "Y1587",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "2",
+      "abilityItemList": [
+        {
+          "abilityName": "螺旋俯冲",
+          "abilityText": "若希望，可以从牌库上方抽取卡牌，直到自己的手牌变为6张为止。",
+          "abilityCost": "6",
+          "abilityDamage": "100"
+        },
+        {
+          "abilityName": "龙之爆破",
+          "abilityText": "将这只宝可梦身上附着的能量全部放于弃牌区。",
+          "abilityCost": "6,6",
+          "abilityDamage": "260"
+        }
+      ],
+      "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+      "weaknessType": "1",
+      "weaknessFormula": "×2",
+      "retreatCost": 0,
+      "illustratorName": [
+        "5ban Graphics"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 共逐荣光",
+          "commodityCode": "CSV10C"
+        }
+      ],
+      "pokemonType": "11",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/485/310.png",
+    "hash": "679a70d90e696c6aa2eea73b16360da9"
+  },
+  "CSV10C-138": {
+    "id": 20089,
+    "name": "竹兰的花岩怪",
+    "yorenCode": "P0442",
+    "cardType": "1",
+    "nameSamePokemonId": 3137,
+    "commodityCode": "CSV10C",
+    "details": {
+      "id": 20089,
+      "evolveText": "基础",
+      "cardName": "竹兰的花岩怪",
+      "regulationMarkText": "I",
+      "collectionNumber": "138/222",
+      "commodityCode": "CSV10C",
+      "rarity": "2",
+      "rarityText": "U",
+      "hp": 70,
+      "attribute": "7",
+      "yorenCode": "P0442",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "2",
+      "abilityItemList": [
+        {
+          "abilityName": "愤怒咒术",
+          "abilityText": "造成自己备战区中所有「竹兰的宝可梦」身上放置的伤害指示物数量×10伤害。这个招式的伤害不计算弱点。",
+          "abilityCost": "11",
+          "abilityDamage": "10×"
+        }
+      ],
+      "pokemonCategory": "封印宝可梦",
+      "weaknessType": "1",
+      "weaknessFormula": "×2",
+      "retreatCost": 1,
+      "pokedexCode": "0442",
+      "pokedexText": "总是作恶多端，不料有一天本体被神奇的法术绑缚在了楔石上。",
+      "height": 1.0,
+      "weight": 108.0,
+      "illustratorName": [
+        "satoma"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 共逐荣光",
+          "commodityCode": "CSV10C"
+        }
+      ],
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/485/379.png",
+    "hash": "47bd655a890239168d60d1ce51ec905b"
+  },
+  "CSV10C-200": {
+    "id": 20151,
+    "name": "竹兰的力量负重",
+    "yorenCode": "Y1614",
+    "cardType": "2",
+    "nameSamePokemonId": 3188,
+    "commodityCode": "CSV10C",
+    "details": {
+      "id": 20151,
+      "cardName": "竹兰的力量负重",
+      "regulationMarkText": "I",
+      "collectionNumber": "200/222",
+      "commodityCode": "CSV10C",
+      "rarity": "2",
+      "rarityText": "U",
+      "yorenCode": "Y1614",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "身上放有这张卡牌的「竹兰的宝可梦」的最大HP「+70」。|在自己的回合可以将任意张宝可梦道具卡，放于自己的宝可梦身上。每只宝可梦身上只可以放1张宝可梦道具卡，并保持附加状态。",
+      "illustratorName": [
+        "Studio Bora Inc."
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 共逐荣光",
+          "commodityCode": "CSV10C"
+        }
+      ],
+      "trainerType": "4",
+      "trainerTypeText": "宝可梦道具",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/485/549.png",
+    "hash": "fb1882f3ee17c0e66a8c4023c420bcc5"
+  },
+  "CSV10C-212": {
+    "id": 20163,
+    "name": "火箭队的拉姆达",
+    "yorenCode": "Y1625",
+    "cardType": "2",
+    "nameSamePokemonId": 3199,
+    "commodityCode": "CSV10C",
+    "details": {
+      "id": 20163,
+      "cardName": "火箭队的拉姆达",
+      "regulationMarkText": "I",
+      "collectionNumber": "212/222",
+      "commodityCode": "CSV10C",
+      "rarity": "2",
+      "rarityText": "U",
+      "yorenCode": "Y1625",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "选择自己牌库中的1张训练家，在给对手看过之后加入手牌。并重洗牌库。|在自己的回合只可以使用1张支援者卡。",
+      "illustratorName": [
+        "GOSSAN"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 共逐荣光",
+          "commodityCode": "CSV10C"
+        }
+      ],
+      "trainerType": "2",
+      "trainerTypeText": "支援者",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/485/585.png",
+    "hash": "856ff3946d294334bf96a7412ba57996"
+  },
+  "CSV10C-219": {
+    "id": 20170,
+    "name": "火箭队的监视塔",
+    "yorenCode": "Y1632",
+    "cardType": "2",
+    "nameSamePokemonId": 3206,
+    "commodityCode": "CSV10C",
+    "details": {
+      "id": 20170,
+      "cardName": "火箭队的监视塔",
+      "regulationMarkText": "I",
+      "collectionNumber": "219/222",
+      "commodityCode": "CSV10C",
+      "rarity": "2",
+      "rarityText": "U",
+      "yorenCode": "Y1632",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "将双方场上所有【无】宝可梦的特性全部消除。|在自己的回合，可以将1张竞技场卡放于战斗场旁。如果有别的竞技场卡被放于场上的话，则将此卡放于弃牌区。无法将同名的竞技场卡放于场上。",
+      "illustratorName": [
+        "AYUMI ODASHIMA"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 共逐荣光",
+          "commodityCode": "CSV10C"
+        }
+      ],
+      "trainerType": "3",
+      "trainerTypeText": "竞技场",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/485/606.png",
+    "hash": "c1640d03065ee9e0089cf1a53cca86c6"
+  },
+  "CSV9.5C-004": {
+    "id": 19341,
+    "name": "含羞苞",
+    "yorenCode": "P0406",
+    "cardType": "1",
+    "nameSamePokemonId": 3030,
+    "commodityCode": "CSV9.5C",
+    "details": {
+      "id": 19341,
+      "evolveText": "基础",
+      "cardName": "含羞苞",
+      "regulationMarkText": "H",
+      "collectionNumber": "004/208",
+      "commodityCode": "CSV9.5C",
+      "rarity": "1",
+      "rarityText": "C",
+      "hp": 30,
+      "attribute": "1",
+      "yorenCode": "P0406",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "2",
+      "abilityItemList": [
+        {
+          "abilityName": "痒痒花粉",
+          "abilityText": "在下一个对手的回合，对手无法从手牌使出物品。",
+          "abilityDamage": "10"
+        }
+      ],
+      "pokemonCategory": "花苞宝可梦",
+      "weaknessType": "2",
+      "weaknessFormula": "×2",
+      "retreatCost": 0,
+      "pokedexCode": "0406",
+      "pokedexText": "会散布带有毒素的花粉。培育时所用的水越干净，所含有的毒性就越高。",
+      "height": 0.2,
+      "weight": 1.2,
+      "illustratorName": [
+        "Yoriyuki Ikegami"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 太晶盛聚",
+          "commodityCode": "CSV9.5C"
+        }
+      ],
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/482/9.png",
+    "hash": "c6f71a4191d597d0cfd2cf8153e04b0b"
+  },
+  "CSV9C-196": {
+    "id": 18766,
+    "name": "赤松",
+    "yorenCode": "Y1536",
+    "cardType": "2",
+    "nameSamePokemonId": 3011,
+    "commodityCode": "CSV9C",
+    "details": {
+      "id": 18766,
+      "cardName": "赤松",
+      "regulationMarkText": "H",
+      "collectionNumber": "196/208",
+      "commodityCode": "CSV9C",
+      "rarity": "2",
+      "rarityText": "U",
+      "yorenCode": "Y1536",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "选择自己牌库中，属性各不相同的基本能量最多2张，在给对手看过之后，将其中1张加入手牌，将剩余的能量附着于自己的宝可梦身上。并重洗牌库。|在自己的回合只可以使用1张支援者卡。",
+      "illustratorName": [
+        "GIDORA"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 星彩晶璃",
+          "commodityCode": "CSV9C"
+        }
+      ],
+      "trainerType": "2",
+      "trainerTypeText": "支援者",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/475/527.png",
+    "hash": "136fdb6578daa3b81aef369495de4c3d"
+  },
+  "CSV8C-081": {
+    "id": 17458,
+    "name": "夜巡灵",
+    "yorenCode": "P355",
+    "cardType": "1",
+    "nameSamePokemonId": 1119,
+    "commodityCode": "CSV8C",
+    "details": {
+      "id": 17458,
+      "evolveText": "基础",
+      "cardName": "夜巡灵",
+      "regulationMarkText": "H",
+      "collectionNumber": "081/207",
+      "commodityCode": "CSV8C",
+      "rarity": "1",
+      "rarityText": "C",
+      "hp": 60,
+      "attribute": "5",
+      "yorenCode": "P355",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "2",
+      "abilityItemList": [
+        {
+          "abilityName": "渡魂",
+          "abilityText": "选择自己弃牌区中最多3张「夜巡灵」，放于备战区。",
+          "abilityCost": "5",
+          "abilityDamage": "none"
+        },
+        {
+          "abilityName": "喃喃自语",
+          "abilityText": "none",
+          "abilityCost": "5,5",
+          "abilityDamage": "30"
+        }
+      ],
+      "pokemonCategory": "渡魂宝可梦",
+      "weaknessType": "7",
+      "weaknessFormula": "×2",
+      "resistanceType": "6",
+      "resistanceFormula": "-30",
+      "retreatCost": 1,
+      "pokedexCode": "0355",
+      "pokedexText": "被它鲜红的独眼瞪着吸收生物能量时，就会受到恶寒侵袭。",
+      "height": 0.8,
+      "weight": 15.0,
+      "illustratorName": [
+        "IKEDA Saki"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 璀璨诡幻",
+          "commodityCode": "CSV8C"
+        }
+      ],
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/458/220.png",
+    "hash": "ac57e724e1f96dd6b9afb0027a55f1f9"
+  },
+  "CSV8C-082": {
+    "id": 17459,
+    "name": "彷徨夜灵",
+    "yorenCode": "P356",
+    "cardType": "1",
+    "nameSamePokemonId": 1120,
+    "commodityCode": "CSV8C",
+    "details": {
+      "id": 17459,
+      "evolveText": "1阶进化",
+      "cardName": "彷徨夜灵",
+      "regulationMarkText": "H",
+      "collectionNumber": "082/207",
+      "commodityCode": "CSV8C",
+      "rarity": "1",
+      "rarityText": "C",
+      "hp": 90,
+      "attribute": "5",
+      "yorenCode": "P356",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "1",
+      "cardFeatureItemList": [
+        {
+          "featureName": "咒怨炸弹",
+          "featureDesc": "在自己的回合可以使用1次，如果使用了，则令这只宝可梦【昏厥】。给对手的1只宝可梦身上，放置5个伤害指示物。"
+        }
+      ],
+      "abilityItemList": [
+        {
+          "abilityName": "磷火",
+          "abilityText": "none",
+          "abilityCost": "5,5",
+          "abilityDamage": "50"
+        }
+      ],
+      "pokemonCategory": "招手宝可梦",
+      "weaknessType": "7",
+      "weaknessFormula": "×2",
+      "resistanceType": "6",
+      "resistanceFormula": "-30",
+      "retreatCost": 2,
+      "pokedexCode": "0356",
+      "pokedexText": "据说在体内燃烧着的鲜红独眼才是彷徨夜灵的真身，但并没有人亲眼见过。",
+      "height": 1.6,
+      "weight": 30.6,
+      "illustratorName": [
+        "Aya Kusube"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 璀璨诡幻",
+          "commodityCode": "CSV8C"
+        }
+      ],
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/458/223.png",
+    "hash": "f1b1d2fcde98f2b6697e512d4beb4179"
+  },
+  "CSV8C-083": {
+    "id": 17460,
+    "name": "黑夜魔灵",
+    "yorenCode": "P477",
+    "cardType": "1",
+    "nameSamePokemonId": 1121,
+    "commodityCode": "CSV8C",
+    "details": {
+      "id": 17460,
+      "evolveText": "2阶进化",
+      "cardName": "黑夜魔灵",
+      "regulationMarkText": "H",
+      "collectionNumber": "083/207",
+      "commodityCode": "CSV8C",
+      "rarity": "3",
+      "rarityText": "R",
+      "hp": 160,
+      "attribute": "5",
+      "yorenCode": "P477",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "1",
+      "cardFeatureItemList": [
+        {
+          "featureName": "咒怨炸弹",
+          "featureDesc": "在自己的回合可以使用1次，如果使用了，则令这只宝可梦【昏厥】。给对手的1只宝可梦身上，放置13个伤害指示物。"
+        }
+      ],
+      "abilityItemList": [
+        {
+          "abilityName": "影子束缚",
+          "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+          "abilityCost": "5,5,11",
+          "abilityDamage": "150"
+        }
+      ],
+      "pokemonCategory": "抓握宝可梦",
+      "weaknessType": "7",
+      "weaknessFormula": "×2",
+      "resistanceType": "6",
+      "resistanceFormula": "-30",
+      "retreatCost": 3,
+      "pokedexCode": "0477",
+      "pokedexText": "往来于这个世界与另一个世界。因据说会吸收并带走徘徊的灵魂而遭人畏惧。",
+      "height": 2.2,
+      "weight": 106.6,
+      "illustratorName": [
+        "danciao"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 璀璨诡幻",
+          "commodityCode": "CSV8C"
+        }
+      ],
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/458/226.png",
+    "hash": "365b1dc0f0b638dc61a75b33e47408b6"
+  },
+  "CSV8C-094": {
+    "id": 17471,
+    "name": "愿增猿",
+    "yorenCode": "P1015",
+    "cardType": "1",
+    "nameSamePokemonId": 2911,
+    "commodityCode": "CSV8C",
+    "details": {
+      "id": 17471,
+      "evolveText": "基础",
+      "cardName": "愿增猿",
+      "regulationMarkText": "H",
+      "collectionNumber": "094/207",
+      "commodityCode": "CSV8C",
+      "rarity": "3",
+      "rarityText": "R",
+      "hp": 110,
+      "attribute": "5",
+      "yorenCode": "P1015",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "1",
+      "cardFeatureItemList": [
+        {
+          "featureName": "亢奋脑力",
+          "featureDesc": "如果这只宝可梦身上附着了【恶】能量的话，则在自己的回合可以使用1次。选择自己场上1只宝可梦身上放置的最多3个伤害指示物，转放于对手场上1只宝可梦身上。"
+        }
+      ],
+      "abilityItemList": [
+        {
+          "abilityName": "精神幻觉",
+          "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+          "abilityCost": "5,11",
+          "abilityDamage": "60"
+        }
+      ],
+      "pokemonCategory": "随从宝可梦",
+      "weaknessType": "7",
+      "weaknessFormula": "×2",
+      "resistanceType": "6",
+      "resistanceFormula": "-30",
+      "retreatCost": 1,
+      "pokedexCode": "1015",
+      "pokedexText": "会从安全的地方释放出能引起强烈头晕的念力，将敌人玩弄于股掌之间。",
+      "height": 1.0,
+      "weight": 12.2,
+      "illustratorName": [
+        "kodama"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 璀璨诡幻",
+          "commodityCode": "CSV8C"
+        }
+      ],
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/458/257.png",
+    "hash": "31464554a3cefac631b36c609f600494"
+  },
+  "CSV8C-135": {
+    "id": 17512,
+    "name": "吉雉鸡ex",
+    "yorenCode": "Y1455",
+    "cardType": "1",
+    "pokemonType": "11",
+    "nameSamePokemonId": 2923,
+    "commodityCode": "CSV8C",
+    "details": {
+      "id": 17512,
+      "evolveText": "基础",
+      "cardName": "吉雉鸡ex",
+      "regulationMarkText": "H",
+      "collectionNumber": "135/207",
+      "commodityCode": "CSV8C",
+      "rarity": "5",
+      "rarityText": "RR",
+      "hp": 210,
+      "attribute": "7",
+      "yorenCode": "Y1455",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "1",
+      "cardFeatureItemList": [
+        {
+          "featureName": "化危为吉",
+          "featureDesc": "在上一个对手的回合，如果自己的宝可梦【昏厥】的话，则在自己的回合可以使用1次。从自己牌库上方抽取3张卡牌。在这个回合，如果已经使用了其他的「化危为吉」的话，则无法使用这个特性。"
+        }
+      ],
+      "abilityItemList": [
+        {
+          "abilityName": "残忍箭矢",
+          "abilityText": "给对手的1只宝可梦，造成100伤害。[备战宝可梦不计算弱点、抗性。]",
+          "abilityCost": "11,11,11",
+          "abilityDamage": "none"
+        }
+      ],
+      "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+      "weaknessType": "6",
+      "weaknessFormula": "×2",
+      "retreatCost": 1,
+      "illustratorName": [
+        "takuyoa"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 璀璨诡幻",
+          "commodityCode": "CSV8C"
+        }
+      ],
+      "pokemonType": "11",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/458/372.png",
+    "hash": "4eb1f4487234222de0a13f6837d9553d"
+  },
+  "CSV8C-157": {
+    "id": 17534,
+    "name": "多龙梅西亚",
+    "yorenCode": "P885",
+    "cardType": "1",
+    "nameSamePokemonId": 1567,
+    "commodityCode": "CSV8C",
+    "details": {
+      "id": 17534,
+      "evolveText": "基础",
+      "cardName": "多龙梅西亚",
+      "regulationMarkText": "H",
+      "collectionNumber": "157/207",
+      "commodityCode": "CSV8C",
+      "rarity": "1",
+      "rarityText": "C",
+      "hp": 70,
+      "attribute": "10",
+      "yorenCode": "P885",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "2",
+      "abilityItemList": [
+        {
+          "abilityName": "小哀怨",
+          "abilityText": "none",
+          "abilityCost": "5",
+          "abilityDamage": "10"
+        },
+        {
+          "abilityName": "咬住",
+          "abilityText": "none",
+          "abilityCost": "2,5",
+          "abilityDamage": "40"
+        }
+      ],
+      "pokemonCategory": "哀怨宝可梦",
+      "retreatCost": 1,
+      "pokedexCode": "0885",
+      "pokedexText": "明明不吃却又会咬住铁臂枪虾不放。听说这是它生前遗留下来的活动习性。",
+      "height": 0.5,
+      "weight": 2.0,
+      "illustratorName": [
+        "Scav"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 璀璨诡幻",
+          "commodityCode": "CSV8C"
+        }
+      ],
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/458/430.png",
+    "hash": "2827692f5c5a3b7c3067bb2ee381ff9a"
+  },
+  "CSV8C-158": {
+    "id": 17535,
+    "name": "多龙奇",
+    "yorenCode": "P886",
+    "cardType": "1",
+    "nameSamePokemonId": 1568,
+    "commodityCode": "CSV8C",
+    "details": {
+      "id": 17535,
+      "evolveText": "1阶进化",
+      "cardName": "多龙奇",
+      "regulationMarkText": "H",
+      "collectionNumber": "158/207",
+      "commodityCode": "CSV8C",
+      "rarity": "1",
+      "rarityText": "C",
+      "hp": 90,
+      "attribute": "10",
+      "yorenCode": "P886",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "1",
+      "cardFeatureItemList": [
+        {
+          "featureName": "侦察指令",
+          "featureDesc": "在自己的回合可以使用1次。查看自己牌库上方2张卡牌，选择其中1张卡牌，加入手牌。将剩余的卡牌，放回牌库下方。"
+        }
+      ],
+      "abilityItemList": [
+        {
+          "abilityName": "龙之头击",
+          "abilityText": "none",
+          "abilityCost": "2,5",
+          "abilityDamage": "70"
+        }
+      ],
+      "pokemonCategory": "保姆宝可梦",
+      "retreatCost": 1,
+      "pokedexCode": "0886",
+      "pokedexText": "会在肺部储存能量并进行攻击。在多龙梅西亚能独当一面之前，会和它一起战斗并照顾它。",
+      "height": 1.4,
+      "weight": 11.0,
+      "illustratorName": [
+        "cochi8i"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 璀璨诡幻",
+          "commodityCode": "CSV8C"
+        }
+      ],
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/458/433.png",
+    "hash": "ecb23a9e4da56e4874352c50d1ce9a6e"
+  },
+  "CSV8C-159": {
+    "id": 17536,
+    "name": "多龙巴鲁托ex",
+    "yorenCode": "Y1459",
+    "cardType": "1",
+    "pokemonType": "11",
+    "specialCard": "6",
+    "nameSamePokemonId": 2927,
+    "commodityCode": "CSV8C",
+    "details": {
+      "id": 17536,
+      "evolveText": "2阶进化",
+      "cardName": "多龙巴鲁托ex",
+      "regulationMarkText": "H",
+      "collectionNumber": "159/207",
+      "commodityCode": "CSV8C",
+      "rarity": "5",
+      "rarityText": "RR",
+      "hp": 320,
+      "attribute": "10",
+      "yorenCode": "Y1459",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "2",
+      "abilityItemList": [
+        {
+          "abilityName": "喷射头击",
+          "abilityText": "none",
+          "abilityCost": "11",
+          "abilityDamage": "70"
+        },
+        {
+          "abilityName": "幻影潜袭",
+          "abilityText": "将6个伤害指示物，以任意方式放置于对手的备战宝可梦身上。",
+          "abilityCost": "2,5",
+          "abilityDamage": "200"
+        }
+      ],
+      "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+      "retreatCost": 1,
+      "illustratorName": [
+        "5ban Graphics"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 璀璨诡幻",
+          "commodityCode": "CSV8C"
+        }
+      ],
+      "pokemonType": "11",
+      "collectionFlag": 0,
+      "specialCard": "6",
+      "special_shiny_type": 0
+    },
+    "image": "img/458/436.png",
+    "hash": "2796649d9dc3e4b64d6b4fec7e8975f5"
+  },
+  "CSV8C-173": {
+    "id": 17550,
+    "name": "不公印章",
+    "yorenCode": "Y1462",
+    "cardType": "2",
+    "specialCard": "9",
+    "nameSamePokemonId": 2931,
+    "commodityCode": "CSV8C",
+    "details": {
+      "id": 17550,
+      "cardName": "不公印章",
+      "regulationMarkText": "H",
+      "collectionNumber": "173/207",
+      "commodityCode": "CSV8C",
+      "rarity": "22",
+      "rarityText": "ACE",
+      "yorenCode": "Y1462",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "这张卡牌，只有在上一个对手的回合，自己的宝可梦【昏厥】时才可使用。\n\n双方玩家，各将所有手牌放回牌库并重洗牌库。然后，自己从牌库上方抽取5张卡牌，对手从牌库上方抽取2张卡牌。|在自己的回合可以使用任意张物品卡。",
+      "illustratorName": [
+        "Toyste Beach"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 璀璨诡幻",
+          "commodityCode": "CSV8C"
+        }
+      ],
+      "trainerType": "1",
+      "trainerTypeText": "物品",
+      "collectionFlag": 0,
+      "specialCard": "9",
+      "special_shiny_type": 0
+    },
+    "image": "img/458/472.png",
+    "hash": "3f443bee524a495f85728eb769fdccc7"
+  },
+  "CSV8C-176": {
+    "id": 17553,
+    "name": "秘密箱",
+    "yorenCode": "Y1465",
+    "cardType": "2",
+    "specialCard": "9",
+    "nameSamePokemonId": 2934,
+    "commodityCode": "CSV8C",
+    "details": {
+      "id": 17553,
+      "cardName": "秘密箱",
+      "regulationMarkText": "H",
+      "collectionNumber": "176/207",
+      "commodityCode": "CSV8C",
+      "rarity": "22",
+      "rarityText": "ACE",
+      "yorenCode": "Y1465",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "这张卡牌，只有将自己的3张手牌放于弃牌区后才可使用。\n \n选择自己牌库中「物品」「宝可梦道具」「支援者」「竞技场」各1张，在给对手看过之后，加入手牌。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+      "illustratorName": [
+        "Toyste Beach"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 璀璨诡幻",
+          "commodityCode": "CSV8C"
+        }
+      ],
+      "trainerType": "1",
+      "trainerTypeText": "物品",
+      "collectionFlag": 0,
+      "specialCard": "9",
+      "special_shiny_type": 0
+    },
+    "image": "img/458/479.png",
+    "hash": "caeb47c9cf36bb083a01450f2c59d6de"
+  },
+  "CSV8C-183": {
+    "id": 17560,
+    "name": "夜间担架",
+    "yorenCode": "Y1472",
+    "cardType": "2",
+    "nameSamePokemonId": 2941,
+    "commodityCode": "CSV8C",
+    "details": {
+      "id": 17560,
+      "cardName": "夜间担架",
+      "regulationMarkText": "H",
+      "collectionNumber": "183/207",
+      "commodityCode": "CSV8C",
+      "rarity": "2",
+      "rarityText": "U",
+      "yorenCode": "Y1472",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "选择自己弃牌区中的1张宝可梦或1张基本能量，在给对手看过之后，加入手牌。|在自己的回合可以使用任意张物品卡。",
+      "illustratorName": [
+        "Toyste Beach"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 璀璨诡幻",
+          "commodityCode": "CSV8C"
+        }
+      ],
+      "trainerType": "1",
+      "trainerTypeText": "物品",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/458/492.png",
+    "hash": "2b3068486972d8f0ea00a3df3a0f7e5f"
+  },
+  "CSV8C-203": {
+    "id": 17580,
+    "name": "阻碍之塔",
+    "yorenCode": "Y1491",
+    "cardType": "2",
+    "nameSamePokemonId": 2960,
+    "commodityCode": "CSV8C",
+    "details": {
+      "id": 17580,
+      "cardName": "阻碍之塔",
+      "regulationMarkText": "H",
+      "collectionNumber": "203/207",
+      "commodityCode": "CSV8C",
+      "rarity": "2",
+      "rarityText": "U",
+      "yorenCode": "Y1491",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "双方所有宝可梦身上放有的「宝可梦道具」的效果，全部消除。|在自己的回合，可以将1张竞技场卡放于战斗场旁。如果有别的竞技场卡被放于场上的话，则将此卡放于弃牌区。无法将同名的竞技场卡放于场上。",
+      "illustratorName": [
+        "AYUMI ODASHIMA"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 璀璨诡幻",
+          "commodityCode": "CSV8C"
+        }
+      ],
+      "trainerType": "3",
+      "trainerTypeText": "竞技场",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/458/548.png",
+    "hash": "cd1c5ef9b105568cd3f891761b5ca720"
+  },
+  "CSV7C-177": {
+    "id": 16343,
+    "name": "友好宝芬",
+    "yorenCode": "Y1403",
+    "cardType": "2",
+    "nameSamePokemonId": 2855,
+    "commodityCode": "CSV7C",
+    "details": {
+      "id": 16343,
+      "cardName": "友好宝芬",
+      "regulationMarkText": "H",
+      "collectionNumber": "177/204",
+      "commodityCode": "CSV7C",
+      "rarity": "2",
+      "rarityText": "U",
+      "yorenCode": "Y1403",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "选择自己牌库中，最多2张HP在「70」及以下的【基础】宝可梦，放于备战区。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+      "illustratorName": [
+        "AYUMI ODASHIMA"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 利刃猛醒",
+          "commodityCode": "CSV7C"
+        }
+      ],
+      "trainerType": "1",
+      "trainerTypeText": "物品",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/324/482.png",
+    "hash": "9cc81ee2d73c6c4de7e140cc28779ad2"
+  },
+  "CSV6C-114": {
+    "id": 15701,
+    "name": "反击捕捉器",
+    "yorenCode": "Y147",
+    "cardType": "2",
+    "nameSamePokemonId": 417,
+    "commodityCode": "CSV6C",
+    "details": {
+      "id": 15701,
+      "cardName": "反击捕捉器",
+      "regulationMarkText": "G",
+      "collectionNumber": "114/128",
+      "commodityCode": "CSV6C",
+      "rarity": "2",
+      "rarityText": "U",
+      "yorenCode": "Y147",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "这张卡牌，只有在自己的剩余奖赏卡张数，比对手的剩余奖赏卡张数多时才可使用。\n\n选择对手的1只备战宝可梦，将其与战斗宝可梦互换。|在自己的回合可以使用任意张物品卡。",
+      "illustratorName": [
+        "Toyste Beach"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 真实玄虚",
+          "commodityCode": "CSV6C"
+        }
+      ],
+      "trainerType": "1",
+      "trainerTypeText": "物品",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/311/313.png",
+    "hash": "1fedb64f9230d1c4acb171f023632030"
+  },
+  "CSV5C-022": {
+    "id": 14679,
+    "name": "古玉鱼",
+    "yorenCode": "P1004",
+    "cardType": "1",
+    "nameSamePokemonId": 2759,
+    "commodityCode": "CSV5C",
+    "details": {
+      "id": 14679,
+      "evolveText": "基础",
+      "cardName": "古玉鱼",
+      "regulationMarkText": "G",
+      "collectionNumber": "022/129",
+      "commodityCode": "CSV5C",
+      "rarity": "3",
+      "rarityText": "R",
+      "hp": 110,
+      "attribute": "2",
+      "yorenCode": "P1004",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "2",
+      "abilityItemList": [
+        {
+          "abilityName": "闪焰生成",
+          "abilityText": "选择自己弃牌区中最多2张「基本【火】能量」，附着于自己的1只宝可梦身上。",
+          "abilityCost": "2",
+          "abilityDamage": "none"
+        },
+        {
+          "abilityName": "嫉妒业火",
+          "abilityText": "在上一个对手的回合，如果因为招式的伤害，而导致自己的宝可梦【昏厥】的话，则追加造成90伤害。",
+          "abilityCost": "2,2",
+          "abilityDamage": "50+"
+        }
+      ],
+      "pokemonCategory": "灾厄宝可梦",
+      "weaknessType": "3",
+      "weaknessFormula": "×2",
+      "retreatCost": 1,
+      "pokedexCode": "1004",
+      "pokedexText": "会操控３０００度的火焰。熔化岩石和沙砾来做成熔岩海，并在里边悠闲自在地游泳。",
+      "height": 0.4,
+      "weight": 4.9,
+      "illustratorName": [
+        "Oswaldo KATO"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 黑晶炽诚",
+          "commodityCode": "CSV5C"
+        }
+      ],
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/298/55.png",
+    "hash": "8c3aa795bca7e0b0b782b817d63691c3"
+  },
+  "CSV5C-119": {
+    "id": 14776,
+    "name": "招式学习器 进化",
+    "yorenCode": "Y1347",
+    "cardType": "2",
+    "nameSamePokemonId": 2778,
+    "commodityCode": "CSV5C",
+    "details": {
+      "id": 14776,
+      "cardName": "招式学习器 进化",
+      "regulationMarkText": "G",
+      "collectionNumber": "119/129",
+      "commodityCode": "CSV5C",
+      "rarity": "2",
+      "rarityText": "U",
+      "yorenCode": "Y1347",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "featureFlag": "2",
+      "ruleText": "身上放有这张卡牌的宝可梦，可以使用这张卡牌上的招式。[需要满足使用招式所需能量。]\n放于宝可梦身上的这张卡牌，将在自己的回合结束时被放于弃牌区。|● 进化|选择自己最多2只备战宝可梦，从自己牌库中选择从该宝可梦进化而来的卡牌各1张，各放于其身上进行进化。并重洗牌库。|在自己的回合可以将任意张宝可梦道具卡，放于自己的宝可梦身上。每只宝可梦身上只可以放1张宝可梦道具卡，并保持附加状态。",
+      "illustratorName": [
+        "Studio Bora Inc."
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 黑晶炽诚",
+          "commodityCode": "CSV5C"
+        }
+      ],
+      "trainerType": "4",
+      "trainerTypeText": "宝可梦道具",
+      "collectionFlag": 0,
+      "skills": [],
+      "special_shiny_type": 0
+    },
+    "image": "img/298/326.png",
+    "hash": "eda3364dd5744e8e3145982b7627a3a0"
+  },
+  "CSV3C-123": {
+    "id": 13286,
+    "name": "奇树",
+    "yorenCode": "Y1294",
+    "cardType": "2",
+    "nameSamePokemonId": 2703,
+    "commodityCode": "CSV3C",
+    "details": {
+      "id": 13286,
+      "cardName": "奇树",
+      "regulationMarkText": "G",
+      "collectionNumber": "123/130",
+      "commodityCode": "CSV3C",
+      "rarity": "2",
+      "rarityText": "U",
+      "yorenCode": "Y1294",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "双方玩家，各将自己所有的手牌反面朝上重洗，放回牌库下方。然后，各从牌库上方抽取与自己剩余奖赏卡张数相同数量的卡牌。|在自己的回合只可以使用1张支援者卡。",
+      "illustratorName": [
+        "Sanosuke Sakuma"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 无畏太晶",
+          "commodityCode": "CSV3C"
+        }
+      ],
+      "trainerType": "2",
+      "trainerTypeText": "支援者",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/270/338.png",
+    "hash": "571d26758bf23089c86dc7f2ba992e07"
+  },
+  "CSV2C-127": {
+    "id": 12785,
+    "name": "深钵镇",
+    "yorenCode": "Y1265",
+    "cardType": "2",
+    "nameSamePokemonId": 2663,
+    "commodityCode": "CSV2C",
+    "details": {
+      "id": 12785,
+      "cardName": "深钵镇",
+      "regulationMarkText": "G",
+      "collectionNumber": "127/128",
+      "commodityCode": "CSV2C",
+      "rarity": "2",
+      "rarityText": "U",
+      "yorenCode": "Y1265",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "双方玩家，每次在自己的回合有1次机会，可选择自己牌库中的1张【基础】宝可梦（除「拥有规则的宝可梦」外），放于备战区。并重洗牌库。|在自己的回合，可以将1张竞技场卡放于战斗场旁。如果有别的竞技场卡被放于场上的话，则将此卡放于弃牌区。无法将同名的竞技场卡放于场上。",
+      "illustratorName": [
+        "Oswaldo KATO"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 奇迹启程",
+          "commodityCode": "CSV2C"
+        }
+      ],
+      "trainerType": "3",
+      "trainerTypeText": "竞技场",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/253/352.png",
+    "hash": "00c03df578e995e799191e193b58434d"
+  },
+  "CSV1C-079": {
+    "id": 11906,
+    "name": "摔角鹰人",
+    "yorenCode": "P701",
+    "cardType": "1",
+    "nameSamePokemonId": 779,
+    "commodityCode": "CSV1C",
+    "details": {
+      "id": 11906,
+      "evolveText": "基础",
+      "cardName": "摔角鹰人",
+      "regulationMarkText": "G",
+      "collectionNumber": "079/127",
+      "commodityCode": "CSV1C",
+      "rarity": "3",
+      "rarityText": "R",
+      "hp": 70,
+      "attribute": "6",
+      "yorenCode": "P701",
+      "cardType": "1",
+      "cardTypeText": "宝可梦",
+      "featureFlag": "1",
+      "cardFeatureItemList": [
+        {
+          "featureName": "飞身入场",
+          "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。给对手的2只备战宝可梦身上，各放置1个伤害指示物。"
+        }
+      ],
+      "abilityItemList": [
+        {
+          "abilityName": "翅膀攻击",
+          "abilityText": "none",
+          "abilityCost": "6,11,11",
+          "abilityDamage": "70"
+        }
+      ],
+      "pokemonCategory": "摔角宝可梦",
+      "weaknessType": "5",
+      "weaknessFormula": "×2",
+      "retreatCost": 1,
+      "pokedexCode": "0701",
+      "pokedexText": "利用翅膀轻盈起跳后华丽地给予对手致命一击，这种招式是在它生长的森林中磨炼出来的。",
+      "height": 0.8,
+      "weight": 21.5,
+      "illustratorName": [
+        "GOSSAN"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 亘古开来",
+          "commodityCode": "CSV1C"
+        }
+      ],
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/244/218.png",
+    "hash": "91532c348c82ce262a8f76a508e5f06c"
+  },
+  "CSV1C-109": {
+    "id": 11936,
+    "name": "厉害钓竿",
+    "yorenCode": "Y1207",
+    "cardType": "2",
+    "nameSamePokemonId": 2578,
+    "commodityCode": "CSV1C",
+    "details": {
+      "id": 11936,
+      "cardName": "厉害钓竿",
+      "regulationMarkText": "G",
+      "collectionNumber": "109/127",
+      "commodityCode": "CSV1C",
+      "rarity": "2",
+      "rarityText": "U",
+      "yorenCode": "Y1207",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "选择自己弃牌区中的宝可梦和基本能量合计最多3张，在给对手看过之后，放回牌库并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+      "illustratorName": [
+        "Toyste Beach"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 亘古开来",
+          "commodityCode": "CSV1C"
+        }
+      ],
+      "trainerType": "1",
+      "trainerTypeText": "物品",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/244/296.png",
+    "hash": "59dcfeb7c3b19f1d4dca0cd5fdaaecdb"
+  },
+  "CSV1C-121": {
+    "id": 11948,
+    "name": "博士的研究",
+    "yorenCode": "Y485",
+    "cardType": "2",
+    "nameSamePokemonId": 1390,
+    "commodityCode": "CSV1C",
+    "details": {
+      "id": 11948,
+      "cardName": "博士的研究",
+      "regulationMarkText": "G",
+      "collectionNumber": "121/127",
+      "commodityCode": "CSV1C",
+      "rarity": "3",
+      "rarityText": "R",
+      "yorenCode": "Y485",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "‌将自己的手牌全部放于弃牌区，从牌库上方抽取7张卡牌。|在自己的回合只可以使用1张支援者卡。",
+      "illustratorName": [
+        "kirisAki"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 亘古开来",
+          "commodityCode": "CSV1C"
+        }
+      ],
+      "trainerType": "2",
+      "trainerTypeText": "支援者",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/244/332.png",
+    "hash": "0a0bd6c465fd72d8ace74352037f911b"
+  },
+  "CSV1C-123": {
+    "id": 11950,
+    "name": "派帕",
+    "yorenCode": "Y1214",
+    "cardType": "2",
+    "nameSamePokemonId": 2585,
+    "commodityCode": "CSV1C",
+    "details": {
+      "id": 11950,
+      "cardName": "派帕",
+      "regulationMarkText": "G",
+      "collectionNumber": "123/127",
+      "commodityCode": "CSV1C",
+      "rarity": "2",
+      "rarityText": "U",
+      "yorenCode": "Y1214",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "选择自己牌库中「物品」和「宝可梦道具」各1张，在给对手看过之后，加入手牌。并重洗牌库。|在自己的回合只可以使用1张支援者卡。",
+      "illustratorName": [
+        "GIDORA"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "补充包 亘古开来",
+          "commodityCode": "CSV1C"
+        }
+      ],
+      "trainerType": "2",
+      "trainerTypeText": "支援者",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/244/338.png",
+    "hash": "ea97fd0633552b1b2f97b7ca3c0edaf2"
+  },
+  "CSV1C-127": {
+    "id": 11954,
+    "name": "夜光能量",
+    "yorenCode": "Y1218",
+    "cardType": "3",
+    "energyType": "2",
+    "nameSamePokemonId": 2589,
+    "commodityCode": "CSV1C",
+    "details": {
+      "id": 11954,
+      "cardName": "夜光能量",
+      "regulationMarkText": "G",
+      "collectionNumber": "127/127",
+      "commodityCode": "CSV1C",
+      "rarity": "2",
+      "rarityText": "U",
+      "yorenCode": "Y1218",
+      "cardType": "3",
+      "cardTypeText": "能量",
+      "ruleText": "只要这张卡牌，被附着于宝可梦身上，就被视作1个所有属性的能量。\n\n如果身上附着了这张卡牌宝可梦，身上附着了除这张卡牌以外的特殊能量的话，则这张卡牌被视作1个【无】能量。",
+      "commodityList": [
+        {
+          "commodityName": "补充包 亘古开来",
+          "commodityCode": "CSV1C"
+        }
+      ],
+      "energyType": "2",
+      "energyTypeText": "特殊能量",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/244/350.png",
+    "hash": "439887959d190e86d006a7d344eac0c4"
+  },
+  "CSVH1C-035": {
+    "id": 12348,
+    "name": "能量输送",
+    "yorenCode": "Y513",
+    "cardType": "2",
+    "nameSamePokemonId": 1472,
+    "commodityCode": "CSVH1C",
+    "details": {
+      "id": 12348,
+      "cardName": "能量输送",
+      "regulationMarkText": "G",
+      "collectionNumber": "035/059",
+      "commodityCode": "CSVH1C",
+      "rarity": "10",
+      "rarityText": "无标记",
+      "yorenCode": "Y513",
+      "cardType": "2",
+      "cardTypeText": "训练家",
+      "ruleText": "选择自己牌库中的1张基本能量，在给对手看过之后，加入手牌。并重洗牌库。\n\n在自己的回合可以使用任意张物品卡。",
+      "illustratorName": [
+        "Toyste Beach"
+      ],
+      "commodityList": [
+        {
+          "commodityName": "嗨皮组合 皮卡丘&皮皮&草苗龟&索财灵",
+          "commodityCode": "CSVH1C"
+        }
+      ],
+      "trainerType": "1",
+      "trainerTypeText": "物品",
+      "collectionFlag": 0,
+      "special_shiny_type": 0
+    },
+    "image": "img/242/68.png",
+    "hash": "cd333b486791c316144f8339882a8c27"
+  }
+}

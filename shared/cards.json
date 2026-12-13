@@ -1,0 +1,5594 @@
+[
+  {
+    "id": "019",
+    "number": "019/058",
+    "name": "哲尔尼亚斯",
+    "set": "CSVH5C",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 130,
+    "type": "5",
+    "stage": 0,
+    "weakness": "8",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "极光增辉",
+        "text": "回复这只宝可梦「30」HP。",
+        "cost": [
+          "5",
+          "11"
+        ],
+        "damage": "30"
+      },
+      {
+        "name": "终极冲击",
+        "text": "在下一个自己的回合，这只宝可梦无法使用招式。",
+        "cost": [
+          "5",
+          "5",
+          "11"
+        ],
+        "damage": "130"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/019.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/36.png"
+  },
+  {
+    "id": "025",
+    "number": "025/058",
+    "name": "伊布",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "11",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "应援",
+        "text": "选择自己手牌中的1张能量，附着于自己的宝可梦身上。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "重踢",
+        "text": "",
+        "cost": [
+          "11",
+          "11"
+        ],
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/025.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/52.png"
+  },
+  {
+    "id": "033",
+    "number": "033/058",
+    "name": "缠红鹤",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 110,
+    "type": "11",
+    "stage": 0,
+    "weakness": "4",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "振翅",
+        "text": "",
+        "cost": [
+          "11"
+        ],
+        "damage": "30"
+      },
+      {
+        "name": "俯冲",
+        "text": "给这只宝可梦也造成20伤害。",
+        "cost": [
+          "11",
+          "11",
+          "11"
+        ],
+        "damage": "110"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/033.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/70.png"
+  },
+  {
+    "id": "012",
+    "number": "012/058",
+    "name": "超梦ex",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 230,
+    "type": "4",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 2,
+    "tera": true,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "转移充能",
+        "text": "选择自己弃牌区中最多2张「基本【超】能量」，以任意方式附着于自己的宝可梦身上。",
+        "cost": [
+          "5"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "光子强念",
+        "text": "追加造成自己所有宝可梦身上附着的【超】能量数量×30伤害。",
+        "cost": [
+          "5",
+          "5"
+        ],
+        "damage": "10+"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/012.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/22.png"
+  },
+  {
+    "id": "021",
+    "number": "021/058",
+    "name": "迷你龙",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "10",
+    "stage": 0,
+    "weakness": null,
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "尾鞭",
+        "text": "",
+        "cost": [
+          "11"
+        ],
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/021.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/40.png"
+  },
+  {
+    "id": "053",
+    "number": "053/058",
+    "name": "妮莫",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "从自己牌库上方抽取3张卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/053.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/154.png"
+  },
+  {
+    "id": "017",
+    "number": "017/058",
+    "name": "大嘴娃",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 100,
+    "type": "5",
+    "stage": 0,
+    "weakness": "8",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "恶作剧咀嚼",
+        "text": "造成这只宝可梦身上附着的【超】能量数量×30伤害。",
+        "cost": [
+          "5"
+        ],
+        "damage": "30×"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/017.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/32.png"
+  },
+  {
+    "id": "022",
+    "number": "022/058",
+    "name": "哈克龙",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 100,
+    "type": "10",
+    "stage": 1,
+    "weakness": null,
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "迷你龙",
+    "attacks": [
+      {
+        "name": "冲撞",
+        "text": "",
+        "cost": [
+          "11"
+        ],
+        "damage": "30"
+      },
+      {
+        "name": "龙尾",
+        "text": "抛掷2次硬币，造成正面次数×70伤害。",
+        "cost": [
+          "3",
+          "4"
+        ],
+        "damage": "70×"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/022.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/44.png"
+  },
+  {
+    "id": "037",
+    "number": "037/058",
+    "name": "伤药",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "回复自己1只宝可梦「30」HP。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/037.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/78.png"
+  },
+  {
+    "id": "023",
+    "number": "023/058",
+    "name": "快龙ex",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 330,
+    "type": "10",
+    "stage": 2,
+    "weakness": null,
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 2,
+    "tera": true,
+    "evolvesFrom": "哈克龙",
+    "attacks": [
+      {
+        "name": "翅膀攻击",
+        "text": "",
+        "cost": [
+          "11"
+        ],
+        "damage": "70"
+      },
+      {
+        "name": "流星破坏",
+        "text": "抛掷1次硬币如果为正面，则追加造成140伤害。如果为反面，则在下一个自己的回合，这只宝可梦无法使用招式。",
+        "cost": [
+          "3",
+          "4"
+        ],
+        "damage": "140+"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/023.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/48.png"
+  },
+  {
+    "id": "001",
+    "number": "001/058",
+    "name": "斯魔茶",
+    "set": "CSVH5C",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 40,
+    "type": "1",
+    "stage": 0,
+    "weakness": "2",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "上茶",
+        "text": "选择自己弃牌区中的1张「基本【草】能量」，在给对手看过之后，加入手牌。",
+        "cost": [
+          "1"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "偷袭",
+        "text": "抛掷1次硬币如果为反面，则这个招式失败。",
+        "cost": [
+          "1"
+        ],
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/001.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/0.png"
+  },
+  {
+    "id": "002",
+    "number": "002/058",
+    "name": "来悲粗茶",
+    "set": "CSVH5C",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "1",
+    "stage": 1,
+    "weakness": "2",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "斯魔茶",
+    "attacks": [
+      {
+        "name": "咒术水滴",
+        "text": "将4个伤害指示物，以任意方式放置于对手的宝可梦身上。",
+        "cost": [
+          "1"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "泼洒热茶",
+        "text": "将自己场上宝可梦身上附着的最多3张【草】能量放于弃牌区，造成其张数×70伤害。",
+        "cost": [
+          "1"
+        ],
+        "damage": "70×"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/002.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/2.png"
+  },
+  {
+    "id": "003",
+    "number": "003/058",
+    "name": "厄诡椪 碧草面具",
+    "set": "CSVH5C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 110,
+    "type": "1",
+    "stage": 0,
+    "weakness": "2",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "草之神乐",
+        "text": "选择自己牌库中的1张「基本【草】能量」，附着于这只宝可梦身上。并重洗牌库。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "厄诡重锤",
+        "text": "在下一个自己的回合，这只宝可梦无法使用「厄诡重锤」。",
+        "cost": [
+          "1",
+          "1",
+          "11"
+        ],
+        "damage": "120"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/003.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/4.png"
+  },
+  {
+    "id": "004",
+    "number": "004/058",
+    "name": "炎帝",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 130,
+    "type": "2",
+    "stage": 0,
+    "weakness": "3",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "火焰之球",
+        "text": "追加造成这只宝可梦身上附着的【火】能量数量×20伤害。",
+        "cost": [
+          "11",
+          "11",
+          "11"
+        ],
+        "damage": "60+"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "压迫感",
+        "text": "只要这只宝可梦在战斗场上，对手战斗宝可梦使用的招式的伤害「-20」。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/004.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/6.png"
+  },
+  {
+    "id": "005",
+    "number": "005/058",
+    "name": "呆火驼",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 80,
+    "type": "2",
+    "stage": 0,
+    "weakness": "3",
+    "resistance": null,
+    "retreat": 3,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "致焦",
+        "text": "令对手的战斗宝可梦陷入【灼伤】状态。",
+        "cost": [
+          "2"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "高温爆破",
+        "text": "",
+        "cost": [
+          "2",
+          "2",
+          "11"
+        ],
+        "damage": "60"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/005.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/8.png"
+  },
+  {
+    "id": "006",
+    "number": "006/058",
+    "name": "喷火驼",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 140,
+    "type": "2",
+    "stage": 1,
+    "weakness": "3",
+    "resistance": null,
+    "retreat": 3,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "呆火驼",
+    "attacks": [
+      {
+        "name": "喷火",
+        "text": "双方各将牌库上方1张卡牌放于弃牌区，追加造成其中能量张数×100伤害。",
+        "cost": [
+          "2",
+          "11"
+        ],
+        "damage": "50+"
+      },
+      {
+        "name": "爆热重压",
+        "text": "",
+        "cost": [
+          "2",
+          "2",
+          "11"
+        ],
+        "damage": "120"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/006.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/10.png"
+  },
+  {
+    "id": "007",
+    "number": "007/058",
+    "name": "炭小侍",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 60,
+    "type": "2",
+    "stage": 0,
+    "weakness": "3",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "守住",
+        "text": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不会受到招式的伤害和效果影响。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "熔岩拳",
+        "text": "",
+        "cost": [
+          "2",
+          "11"
+        ],
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/007.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/12.png"
+  },
+  {
+    "id": "008",
+    "number": "008/058",
+    "name": "红莲铠骑",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 130,
+    "type": "2",
+    "stage": 1,
+    "weakness": "3",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "炭小侍",
+    "attacks": [
+      {
+        "name": "火焰加农炮",
+        "text": "令对手的战斗宝可梦陷入【灼伤】状态。",
+        "cost": [
+          "2",
+          "2",
+          "11"
+        ],
+        "damage": "90"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "送火",
+        "text": "在自己的回合可以使用任意次。选择自己备战宝可梦身上附着的1个【火】能量，转附于战斗宝可梦身上。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/008.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/14.png"
+  },
+  {
+    "id": "009",
+    "number": "009/058",
+    "name": "古玉鱼",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 110,
+    "type": "2",
+    "stage": 0,
+    "weakness": "3",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "闪焰生成",
+        "text": "选择自己弃牌区中最多2张「基本【火】能量」，附着于自己的1只宝可梦身上。",
+        "cost": [
+          "2"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "嫉妒业火",
+        "text": "在上一个对手的回合，如果因为招式的伤害，而导致自己的宝可梦【昏厥】的话，则追加造成90伤害。",
+        "cost": [
+          "2",
+          "2"
+        ],
+        "damage": "50+"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/009.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/16.png"
+  },
+  {
+    "id": "010",
+    "number": "010/058",
+    "name": "帕底亚 肯泰罗",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 130,
+    "type": "3",
+    "stage": 0,
+    "weakness": "4",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "愤怒之角",
+        "text": "追加造成这只宝可梦身上放置的伤害指示物数量×10伤害。",
+        "cost": [
+          "11",
+          "11"
+        ],
+        "damage": "20+"
+      },
+      {
+        "name": "水之俯冲",
+        "text": "给对手的1只宝可梦，造成60伤害。[备战宝可梦不计算弱点、抗性。]",
+        "cost": [
+          "3",
+          "11",
+          "11"
+        ],
+        "damage": ""
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/010.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/18.png"
+  },
+  {
+    "id": "011",
+    "number": "011/058",
+    "name": "信使鸟",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 90,
+    "type": "3",
+    "stage": 0,
+    "weakness": "8",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "双重抽取",
+        "text": "从自己牌库上方抽取2张卡牌。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "冰之翼",
+        "text": "",
+        "cost": [
+          "3",
+          "11"
+        ],
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/011.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/20.png"
+  },
+  {
+    "id": "013",
+    "number": "013/058",
+    "name": "捷拉奥拉",
+    "set": "CSVH5C",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 120,
+    "type": "4",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "麻麻拳斗",
+        "text": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+        "cost": [
+          "11"
+        ],
+        "damage": "20"
+      },
+      {
+        "name": "强力伏特",
+        "text": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+        "cost": [
+          "4",
+          "4",
+          "11"
+        ],
+        "damage": "120"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/013.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/24.png"
+  },
+  {
+    "id": "014",
+    "number": "014/058",
+    "name": "天然雀",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 50,
+    "type": "5",
+    "stage": 0,
+    "weakness": "7",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "三连突刺",
+        "text": "抛掷3次硬币，造成正面次数×10伤害。",
+        "cost": [
+          "5"
+        ],
+        "damage": "10×"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/014.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/26.png"
+  },
+  {
+    "id": "015",
+    "number": "015/058",
+    "name": "天然鸟",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 100,
+    "type": "5",
+    "stage": 1,
+    "weakness": "7",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "天然雀",
+    "attacks": [
+      {
+        "name": "超念力",
+        "text": "",
+        "cost": [
+          "5",
+          "11",
+          "11"
+        ],
+        "damage": "80"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "以太感知",
+        "text": "在自己的回合可以使用1次。选择自己手牌中的1张「基本【超】能量」，附着于备战宝可梦身上。然后，从自己牌库上方抽取2张卡牌。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/015.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/28.png"
+  },
+  {
+    "id": "016",
+    "number": "016/058",
+    "name": "太阳伊布",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 110,
+    "type": "5",
+    "stage": 1,
+    "weakness": "7",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "伊布",
+    "attacks": [
+      {
+        "name": "精神伤害",
+        "text": "追加造成对手战斗宝可梦身上放置的伤害指示物数量×10伤害。",
+        "cost": [
+          "5"
+        ],
+        "damage": "30+"
+      },
+      {
+        "name": "念力",
+        "text": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+        "cost": [
+          "5",
+          "11"
+        ],
+        "damage": "60"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/016.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/30.png"
+  },
+  {
+    "id": "018",
+    "number": "018/058",
+    "name": "拉帝欧斯",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 110,
+    "type": "5",
+    "stage": 0,
+    "weakness": "7",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "滑翔",
+        "text": "",
+        "cost": [
+          "11"
+        ],
+        "damage": "20"
+      },
+      {
+        "name": "洁净光芒",
+        "text": "选择这只宝可梦身上附着的3个能量，放于弃牌区。",
+        "cost": [
+          "5",
+          "5",
+          "11"
+        ],
+        "damage": "180"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/018.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/34.png"
+  },
+  {
+    "id": "020",
+    "number": "020/058",
+    "name": "花舞鸟",
+    "set": "CSVH5C",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 80,
+    "type": "5",
+    "stage": 0,
+    "weakness": "7",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "呼朋引伴",
+        "text": "选择自己牌库中最多2张【基础】宝可梦，放于备战区。并重洗牌库。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "幽魂射击",
+        "text": "",
+        "cost": [
+          "5"
+        ],
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/020.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/38.png"
+  },
+  {
+    "id": "024",
+    "number": "024/058",
+    "name": "米立龙",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "10",
+    "stage": 0,
+    "weakness": null,
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "水枪",
+        "text": "",
+        "cost": [
+          "3"
+        ],
+        "damage": "20"
+      },
+      {
+        "name": "生存战略",
+        "text": "选择自己牌库中任意卡牌最多2张，加入手牌。并重洗牌库。若希望，可将这只宝可梦与备战宝可梦互换。",
+        "cost": [
+          "11",
+          "11"
+        ],
+        "damage": ""
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/024.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/50.png"
+  },
+  {
+    "id": "026",
+    "number": "026/058",
+    "name": "多边兽",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 60,
+    "type": "11",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "数据排斥",
+        "text": "抛掷1次硬币如果为正面，则选择对手战斗宝可梦身上附着的1个能量，转附于对手的备战宝可梦身上。",
+        "cost": [
+          "11"
+        ],
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/026.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/56.png"
+  },
+  {
+    "id": "027",
+    "number": "027/058",
+    "name": "多边兽2型",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 90,
+    "type": "11",
+    "stage": 1,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "多边兽",
+    "attacks": [
+      {
+        "name": "力量球",
+        "text": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+        "cost": [
+          "11"
+        ],
+        "damage": "50"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/027.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/58.png"
+  },
+  {
+    "id": "028",
+    "number": "028/058",
+    "name": "多边兽乙型",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 150,
+    "type": "11",
+    "stage": 2,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "多边兽2型",
+    "attacks": [
+      {
+        "name": "能量攻击",
+        "text": "造成这只宝可梦身上附着的能量数量×40伤害。",
+        "cost": [
+          "11"
+        ],
+        "damage": "40×"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "漏洞涡轮",
+        "text": "在自己的回合可以使用1次。抛掷1次硬币如果为正面，则选择自己弃牌区中最多4张基本能量，附着于这只宝可梦身上。如果为反面，则选择这只宝可梦身上附着的1个能量，放于弃牌区。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/028.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/60.png"
+  },
+  {
+    "id": "029",
+    "number": "029/058",
+    "name": "猫鼬斩",
+    "set": "CSVH5C",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 90,
+    "type": "11",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "连斩",
+        "text": "抛掷3次硬币。如果出现1次正面，则追加造成20伤害。如果出现2次正面，则追加造成50伤害。如果全为正面的话，则追加造成80伤害。",
+        "cost": [
+          "11"
+        ],
+        "damage": "10+"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/029.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/62.png"
+  },
+  {
+    "id": "030",
+    "number": "030/058",
+    "name": "热带龙",
+    "set": "CSVH5C",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 110,
+    "type": "11",
+    "stage": 0,
+    "weakness": "4",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "果实成熟",
+        "text": "将自己的1张手牌放于弃牌区。然后，从自己牌库上方抽取3张卡牌。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "起风",
+        "text": "",
+        "cost": [
+          "11",
+          "11"
+        ],
+        "damage": "50"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/030.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/64.png"
+  },
+  {
+    "id": "031",
+    "number": "031/058",
+    "name": "聒噪鸟",
+    "set": "CSVH5C",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "11",
+    "stage": 0,
+    "weakness": "4",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "无伴奏合唱",
+        "text": "选择自己牌库中最多3张【基础】宝可梦，放于备战区。并重洗牌库。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "起风",
+        "text": "",
+        "cost": [
+          "11"
+        ],
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/031.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/66.png"
+  },
+  {
+    "id": "032",
+    "number": "032/058",
+    "name": "怒鹦哥",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "11",
+    "stage": 0,
+    "weakness": "4",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "呼朋引伴",
+        "text": "选择自己牌库中最多2张【基础】宝可梦，放于备战区。并重洗牌库。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "飞翔",
+        "text": "抛掷1次硬币如果为反面，则这个招式失败。如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+        "cost": [
+          "11",
+          "11"
+        ],
+        "damage": "60"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/032.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/68.png"
+  },
+  {
+    "id": "034",
+    "number": "034/058",
+    "name": "能量回收",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "选择自己弃牌区中最多2张基本能量，在给对手看过之后，加入手牌。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/034.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/72.png"
+  },
+  {
+    "id": "035",
+    "number": "035/058",
+    "name": "能量转移",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "选择自己场上宝可梦身上附着的1个基本能量，转附于自己其他宝可梦身上。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/035.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/74.png"
+  },
+  {
+    "id": "036",
+    "number": "036/058",
+    "name": "能量输送",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "选择自己牌库中的1张基本能量，在给对手看过之后，加入手牌。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/036.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/76.png"
+  },
+  {
+    "id": "038",
+    "number": "038/058",
+    "name": "超级球",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "查看自己牌库上方7张卡牌，选择其中1张宝可梦，在给对手看过之后，加入手牌。将剩余的卡牌放回牌库并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/038.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/82.png"
+  },
+  {
+    "id": "039",
+    "number": "039/058",
+    "name": "推理套装",
+    "set": "CSVH5C",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "查看自己牌库上方3张卡牌，以任意顺序重新排列，放回牌库上方。或者，将那些卡牌全部翻到反面重洗，放回牌库下方。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/039.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/84.png"
+  },
+  {
+    "id": "040",
+    "number": "040/058",
+    "name": "厉害钓竿",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "选择自己弃牌区中的宝可梦和基本能量合计最多3张，在给对手看过之后，放回牌库并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/040.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/86.png"
+  },
+  {
+    "id": "041",
+    "number": "041/058",
+    "name": "巢穴球",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "选择自己牌库中的1张【基础】宝可梦，放于备战区。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/041.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/94.png"
+  },
+  {
+    "id": "042",
+    "number": "042/058",
+    "name": "高级球",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "这张卡牌，只有将自己的2张手牌放于弃牌区后才可使用。\n\n选择自己牌库中的1张宝可梦，在给对手看过之后，加入手牌。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/042.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/102.png"
+  },
+  {
+    "id": "043",
+    "number": "043/058",
+    "name": "神奇糖果",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "选择自己手牌中的1张【2阶进化】宝可梦，放于自己场上能够进化成该宝可梦的【基础】宝可梦身上，跳过【1阶进化】进行进化。（在自己最初的回合，以及对这个回合刚出场的宝可梦无法使用。）|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/043.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/110.png"
+  },
+  {
+    "id": "044",
+    "number": "044/058",
+    "name": "宝可梦交替",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "将自己的战斗宝可梦与备战宝可梦互换。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/044.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/112.png"
+  },
+  {
+    "id": "045",
+    "number": "045/058",
+    "name": "宝可梦捕捉器",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "抛掷1次硬币如果为正面，则选择对手的1只备战宝可梦，将其与战斗宝可梦互换。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/045.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/120.png"
+  },
+  {
+    "id": "046",
+    "number": "046/058",
+    "name": "学习装置",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": true,
+    "text": "每当自己的战斗宝可梦，受到对手宝可梦的招式的伤害而【昏厥】时，可选择该战斗宝可梦身上附着的1张基本能量，转附于身上放有这张卡牌的宝可梦身上。|在自己的回合可以将任意张宝可梦道具卡，放于自己的宝可梦身上。每只宝可梦身上只可以放1张宝可梦道具卡，并保持附加状态。",
+    "image": "/cards/046.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/128.png"
+  },
+  {
+    "id": "047",
+    "number": "047/058",
+    "name": "西餐厨师",
+    "set": "CSVH5C",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "回复自己的战斗宝可梦「70」HP。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/047.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/130.png"
+  },
+  {
+    "id": "048",
+    "number": "048/058",
+    "name": "冲浪手",
+    "set": "CSVH5C",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "将自己的战斗宝可梦与备战宝可梦互换。然后，从牌库上方抽取卡牌，直到自己的手牌变为5张为止。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/048.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/132.png"
+  },
+  {
+    "id": "049",
+    "number": "049/058",
+    "name": "裁判",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "双方玩家，各将所有手牌放回牌库并重洗牌库。然后，各从牌库上方抽取4张卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/049.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/134.png"
+  },
+  {
+    "id": "050",
+    "number": "050/058",
+    "name": "天星队手下",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "选择对手战斗宝可梦身上附着的1个能量，放回对手的牌库上方。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/050.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/142.png"
+  },
+  {
+    "id": "051",
+    "number": "051/058",
+    "name": "紫竽",
+    "set": "CSVH5C",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "将自己的手牌全部放回牌库并重洗牌库。然后，从牌库上方抽取4张卡牌。如果对手的剩余奖赏卡张数在3张及以下的话，则抽取的张数变为8张。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/051.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/144.png"
+  },
+  {
+    "id": "052",
+    "number": "052/058",
+    "name": "短裤小子",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "将自己的手牌全部放回牌库并重洗牌库。然后，从牌库上方抽取5张卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/052.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/146.png"
+  },
+  {
+    "id": "054",
+    "number": "054/058",
+    "name": "博士的研究",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "将自己的手牌全部放于弃牌区，从牌库上方抽取7张卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/054.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/164.png"
+  },
+  {
+    "id": "055",
+    "number": "055/058",
+    "name": "瓢太",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "从自己牌库上方抽取2张卡牌。选择自己弃牌区中的1张基本能量，在给对手看过之后，加入手牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/055.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/172.png"
+  },
+  {
+    "id": "056",
+    "number": "056/058",
+    "name": "米莫莎",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "选择自己弃牌区中最多5张宝可梦，在给对手看过之后，放回牌库并重洗牌库。然后，从牌库上方抽取3张卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/056.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/174.png"
+  },
+  {
+    "id": "057",
+    "number": "057/058",
+    "name": "梅洛可",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "这张卡牌，只有在上一个对手的回合，自己的宝可梦【昏厥】时才可使用。\n\n选择自己弃牌区中的1张「基本【火】能量」，附着于自己的宝可梦身上。然后，从牌库上方抽取卡牌，直到自己的手牌变为6张为止。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/057.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/176.png"
+  },
+  {
+    "id": "058",
+    "number": "058/058",
+    "name": "莉普",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "选择自己弃牌区中的【超】宝可梦和「基本【超】能量」合计最多4张，在给对手看过之后，加入手牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/058.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/178.png"
+  },
+  {
+    "id": "PSY",
+    "number": "PSY",
+    "name": "基本超能量",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "energy",
+    "type": "5",
+    "special": false,
+    "text": "",
+    "image": "/cards/PSY.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/198.png"
+  },
+  {
+    "id": "FIR",
+    "number": "FIR",
+    "name": "基本火能量",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "energy",
+    "type": "2",
+    "special": false,
+    "text": "",
+    "image": "/cards/FIR.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/180.png"
+  },
+  {
+    "id": "WAT",
+    "number": "WAT",
+    "name": "基本水能量",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "energy",
+    "type": "3",
+    "special": false,
+    "text": "",
+    "image": "/cards/WAT.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/228.png"
+  },
+  {
+    "id": "LIG",
+    "number": "LIG",
+    "name": "基本雷能量",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "energy",
+    "type": "4",
+    "special": false,
+    "text": "",
+    "image": "/cards/LIG.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/184.png"
+  },
+  {
+    "id": "GRA",
+    "number": "GRA",
+    "name": "基本草能量",
+    "set": "CSVH5C",
+    "mark": "G",
+    "kind": "energy",
+    "type": "1",
+    "special": false,
+    "text": "",
+    "image": "/cards/GRA.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/488/183.png"
+  },
+  {
+    "id": "30-001",
+    "number": "001/040",
+    "name": "热带龙",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 120,
+    "type": "1",
+    "stage": 0,
+    "weakness": "2",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "卷土重来",
+        "text": "在上一个对手的回合，如果自己的宝可梦受到招式的伤害而【昏厥】的话，则追加造成90伤害。",
+        "cost": [
+          "1",
+          "11"
+        ],
+        "damage": "30+"
+      },
+      {
+        "name": "利刃之风",
+        "text": "",
+        "cost": [
+          "1",
+          "11",
+          "11"
+        ],
+        "damage": "90"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-001.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/0.png"
+  },
+  {
+    "id": "30-002",
+    "number": "002/040",
+    "name": "樱花宝",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 40,
+    "type": "1",
+    "stage": 0,
+    "weakness": "2",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "躲藏",
+        "text": "抛掷1次硬币，如果为正面，则在下一个对手的回合，这只宝可梦不会受到招式的伤害和效果影响。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "活蹦乱跳",
+        "text": "",
+        "cost": [
+          "1"
+        ],
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-002.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/1.png"
+  },
+  {
+    "id": "30-003",
+    "number": "003/040",
+    "name": "樱花儿",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 80,
+    "type": "1",
+    "stage": 1,
+    "weakness": "2",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "樱花宝",
+    "attacks": [
+      {
+        "name": "能量馈赠",
+        "text": "选择自己牌库中最多2张基本能量，以任意方式附着于自己的宝可梦身上。并重洗牌库。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "树叶",
+        "text": "",
+        "cost": [
+          "1",
+          "11"
+        ],
+        "damage": "50"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-003.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/2.png"
+  },
+  {
+    "id": "30-004",
+    "number": "004/040",
+    "name": "六尾",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "2",
+    "stage": 0,
+    "weakness": "3",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "踹",
+        "text": "抛掷1次硬币，如果为反面，则这个招式失败。",
+        "cost": [
+          "2"
+        ],
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-004.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/3.png"
+  },
+  {
+    "id": "30-005",
+    "number": "005/040",
+    "name": "九尾",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 110,
+    "type": "2",
+    "stage": 1,
+    "weakness": "3",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "六尾",
+    "attacks": [
+      {
+        "name": "火之尾",
+        "text": "",
+        "cost": [
+          "2"
+        ],
+        "damage": "60"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-005.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/4.png"
+  },
+  {
+    "id": "30-006",
+    "number": "006/040",
+    "name": "比克提尼",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 80,
+    "type": "2",
+    "stage": 0,
+    "weakness": "3",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "呼朋引伴",
+        "text": "选择自己牌库中最多2张【基础】宝可梦，放于备战区。并重洗牌库。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "胜利火焰",
+        "text": "",
+        "cost": [
+          "2",
+          "11"
+        ],
+        "damage": "50"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-006.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/5.png"
+  },
+  {
+    "id": "30-007",
+    "number": "007/040",
+    "name": "捷拉奥拉",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 110,
+    "type": "4",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "快速抽取",
+        "text": "从自己牌库上方抽取1张卡牌。",
+        "cost": [
+          "11"
+        ],
+        "damage": "20"
+      },
+      {
+        "name": "电气子弹",
+        "text": "给对手的1只备战宝可梦也造成20伤害。[备战宝可梦不计算弱点、抗性。]",
+        "cost": [
+          "4",
+          "11"
+        ],
+        "damage": "50"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-007.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/6.png"
+  },
+  {
+    "id": "30-008",
+    "number": "008/040",
+    "name": "电音婴",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "4",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "冲撞",
+        "text": "",
+        "cost": [
+          "11"
+        ],
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-008.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/7.png"
+  },
+  {
+    "id": "30-009",
+    "number": "009/040",
+    "name": "颤弦蝾螈",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 130,
+    "type": "4",
+    "stage": 1,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "电音婴",
+    "attacks": [
+      {
+        "name": "音速伏特",
+        "text": "",
+        "cost": [
+          "4",
+          "11"
+        ],
+        "damage": "80"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-009.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/8.png"
+  },
+  {
+    "id": "30-010",
+    "number": "010/040",
+    "name": "超梦",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 130,
+    "type": "5",
+    "stage": 0,
+    "weakness": "7",
+    "resistance": "6",
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "给予力量",
+        "text": "选择自己弃牌区中最多2张基本能量，附着于自己的1只宝可梦身上。",
+        "cost": [
+          "5"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "精神驱动",
+        "text": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+        "cost": [
+          "5",
+          "5",
+          "11"
+        ],
+        "damage": "120"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-010.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/9.png"
+  },
+  {
+    "id": "30-011",
+    "number": "011/040",
+    "name": "梦幻",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 60,
+    "type": "5",
+    "stage": 0,
+    "weakness": "7",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "精神强念",
+        "text": "追加造成对手战斗宝可梦身上附着的能量数量×40伤害。",
+        "cost": [
+          "5",
+          "5"
+        ],
+        "damage": "10+"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-011.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/10.png"
+  },
+  {
+    "id": "30-012",
+    "number": "012/040",
+    "name": "玛力露",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "5",
+    "stage": 0,
+    "weakness": "8",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "撞击",
+        "text": "",
+        "cost": [
+          "5",
+          "11"
+        ],
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-012.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/11.png"
+  },
+  {
+    "id": "30-013",
+    "number": "013/040",
+    "name": "玛力露丽",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 130,
+    "type": "5",
+    "stage": 1,
+    "weakness": "8",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "玛力露",
+    "attacks": [
+      {
+        "name": "泰山压顶",
+        "text": "抛掷1次硬币，如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+        "cost": [
+          "5",
+          "5",
+          "11"
+        ],
+        "damage": "90"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-013.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/12.png"
+  },
+  {
+    "id": "30-014",
+    "number": "014/040",
+    "name": "太阳伊布ex",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 260,
+    "type": "5",
+    "stage": 1,
+    "weakness": "7",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 2,
+    "tera": false,
+    "evolvesFrom": "伊布",
+    "attacks": [
+      {
+        "name": "日光打击",
+        "text": "造成自己场上的宝可梦数量×30伤害。",
+        "cost": [
+          "5",
+          "11"
+        ],
+        "damage": "30×"
+      }
+    ],
+    "abilities": [],
+    "text": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+    "image": "/cards/30-014.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/13.png"
+  },
+  {
+    "id": "30-015",
+    "number": "015/040",
+    "name": "克雷色利亚",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 120,
+    "type": "5",
+    "stage": 0,
+    "weakness": "7",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "极光增辉",
+        "text": "回复这只宝可梦「30」HP。",
+        "cost": [
+          "5",
+          "11"
+        ],
+        "damage": "30"
+      },
+      {
+        "name": "月光爆破",
+        "text": "",
+        "cost": [
+          "5",
+          "11",
+          "11"
+        ],
+        "damage": "100"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-015.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/14.png"
+  },
+  {
+    "id": "30-016",
+    "number": "016/040",
+    "name": "花疗环环",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "5",
+    "stage": 0,
+    "weakness": "8",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "安抚香氛",
+        "text": "回复自己1只备战宝可梦「80」HP。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "魔法射击",
+        "text": "",
+        "cost": [
+          "5"
+        ],
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-016.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/15.png"
+  },
+  {
+    "id": "30-017",
+    "number": "017/040",
+    "name": "月亮伊布ex",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 270,
+    "type": "7",
+    "stage": 1,
+    "weakness": "1",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 2,
+    "tera": false,
+    "evolvesFrom": "伊布",
+    "attacks": [
+      {
+        "name": "月光之爪",
+        "text": "如果对手的战斗宝可梦身上放置有伤害指示物的话，则追加造成140伤害。",
+        "cost": [
+          "7",
+          "11"
+        ],
+        "damage": "100+"
+      }
+    ],
+    "abilities": [],
+    "text": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+    "image": "/cards/30-017.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/16.png"
+  },
+  {
+    "id": "30-018",
+    "number": "018/040",
+    "name": "黑暗鸦",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 80,
+    "type": "7",
+    "stage": 0,
+    "weakness": "4",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "轻轻抓住",
+        "text": "抛掷1次硬币，如果为正面，则在下一个对手的回合，受到这个招式影响的宝可梦无法撤退。",
+        "cost": [
+          "7"
+        ],
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-018.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/17.png"
+  },
+  {
+    "id": "30-019",
+    "number": "019/040",
+    "name": "索罗亚",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "7",
+    "stage": 0,
+    "weakness": "1",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "暗之牙",
+        "text": "",
+        "cost": [
+          "7",
+          "7"
+        ],
+        "damage": "40"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-019.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/18.png"
+  },
+  {
+    "id": "30-020",
+    "number": "020/040",
+    "name": "索罗亚克",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 120,
+    "type": "7",
+    "stage": 1,
+    "weakness": "1",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "索罗亚",
+    "attacks": [
+      {
+        "name": "利爪挥砍",
+        "text": "",
+        "cost": [
+          "7",
+          "7",
+          "11"
+        ],
+        "damage": "90"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "夜之小径",
+        "text": "只要这只宝可梦在备战区，自己的战斗宝可梦【撤退】所需能量减少2个。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/30-020.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/19.png"
+  },
+  {
+    "id": "30-021",
+    "number": "021/040",
+    "name": "单首龙",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "7",
+    "stage": 0,
+    "weakness": "1",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "啃咬",
+        "text": "",
+        "cost": [
+          "7"
+        ],
+        "damage": "10"
+      },
+      {
+        "name": "头锤",
+        "text": "",
+        "cost": [
+          "7",
+          "11"
+        ],
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-021.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/20.png"
+  },
+  {
+    "id": "30-022",
+    "number": "022/040",
+    "name": "双首暴龙",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 100,
+    "type": "7",
+    "stage": 1,
+    "weakness": "1",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "单首龙",
+    "attacks": [
+      {
+        "name": "咬住",
+        "text": "",
+        "cost": [
+          "7"
+        ],
+        "damage": "20"
+      },
+      {
+        "name": "头突",
+        "text": "",
+        "cost": [
+          "7",
+          "11"
+        ],
+        "damage": "50"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-022.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/21.png"
+  },
+  {
+    "id": "30-023",
+    "number": "023/040",
+    "name": "三首恶龙",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 170,
+    "type": "7",
+    "stage": 2,
+    "weakness": "1",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "双首暴龙",
+    "attacks": [
+      {
+        "name": "三首撕咬",
+        "text": "抛掷3次硬币，选择对手战斗宝可梦身上附着的与出现正面次数相同数量的能量，放于弃牌区。",
+        "cost": [
+          "7"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "漆黑之牙",
+        "text": "",
+        "cost": [
+          "7",
+          "11"
+        ],
+        "damage": "140"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-023.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/22.png"
+  },
+  {
+    "id": "30-024",
+    "number": "024/040",
+    "name": "袋兽",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 130,
+    "type": "11",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "愤怒",
+        "text": "追加造成这只宝可梦身上放置的伤害指示物数量×10伤害。",
+        "cost": [
+          "11",
+          "11"
+        ],
+        "damage": "20+"
+      },
+      {
+        "name": "百万吨重拳",
+        "text": "",
+        "cost": [
+          "11",
+          "11",
+          "11"
+        ],
+        "damage": "100"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-024.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/23.png"
+  },
+  {
+    "id": "30-025",
+    "number": "025/040",
+    "name": "伊布",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "11",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "电光一闪",
+        "text": "抛掷1次硬币，如果为正面，则追加造成20伤害。",
+        "cost": [
+          "11",
+          "11"
+        ],
+        "damage": "20+"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-025.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/24.png"
+  },
+  {
+    "id": "30-026",
+    "number": "026/040",
+    "name": "伊布",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "11",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "电光一闪",
+        "text": "抛掷1次硬币，如果为正面，则追加造成20伤害。",
+        "cost": [
+          "11",
+          "11"
+        ],
+        "damage": "20+"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-026.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/25.png"
+  },
+  {
+    "id": "30-027",
+    "number": "027/040",
+    "name": "小陨星",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "pokemon",
+    "hp": 90,
+    "type": "11",
+    "stage": 0,
+    "weakness": "4",
+    "resistance": "6",
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "流星射击",
+        "text": "将这只宝可梦身上附着的能量全部放于弃牌区，给对手的1只宝可梦造成120伤害。[备战宝可梦不计算弱点、抗性。]",
+        "cost": [
+          "11",
+          "11",
+          "11"
+        ],
+        "damage": ""
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/30-027.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/26.png"
+  },
+  {
+    "id": "30-028",
+    "number": "028/040",
+    "name": "伤药",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "回复自己1只宝可梦「30」HP。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/30-028.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/27.png"
+  },
+  {
+    "id": "30-029",
+    "number": "029/040",
+    "name": "粉碎之锤",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "抛掷1次硬币，如果为正面，则选择对手场上的宝可梦身上附着的1个能量，放于弃牌区。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/30-029.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/28.png"
+  },
+  {
+    "id": "30-030",
+    "number": "030/040",
+    "name": "高级球",
+    "set": "30thDC",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "只有将自己的2张手牌放于弃牌区后才可以使用这张卡牌。\n\n选择自己牌库中的1张宝可梦，在给对手看过之后加入手牌。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/30-030.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/29.png"
+  },
+  {
+    "id": "30-031",
+    "number": "031/040",
+    "name": "宝可平板",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "选择自己牌库中的1张宝可梦（除「拥有规则的宝可梦」外），在给对手看过之后加入手牌。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/30-031.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/30.png"
+  },
+  {
+    "id": "30-032",
+    "number": "032/040",
+    "name": "宝可梦交替",
+    "set": "30thDC",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "将自己的战斗宝可梦与备战宝可梦互换。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/30-032.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/31.png"
+  },
+  {
+    "id": "30-033",
+    "number": "033/040",
+    "name": "宝可梦捕捉器",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "抛掷1次硬币，如果为正面，则选择对手的1只备战宝可梦，将其与战斗宝可梦互换。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/30-033.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/32.png"
+  },
+  {
+    "id": "30-034",
+    "number": "034/040",
+    "name": "艾莉丝的斗志",
+    "set": "30thDC",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "只有将自己的1张手牌放于弃牌区后才可以使用这张卡牌。\n\n从牌库上方抽取卡牌，直到自己的手牌变为6张为止。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/30-034.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/33.png"
+  },
+  {
+    "id": "30-035",
+    "number": "035/040",
+    "name": "女服务生",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "查看自己牌库上方6张卡牌，选择其中1张基本能量附着于自己的宝可梦身上。将剩余的卡牌放回牌库并重洗牌库。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/30-035.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/34.png"
+  },
+  {
+    "id": "30-036",
+    "number": "036/040",
+    "name": "盖伊",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "从自己牌库上方抽取3张卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/30-036.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/35.png"
+  },
+  {
+    "id": "30-037",
+    "number": "037/040",
+    "name": "裁判",
+    "set": "30thDC",
+    "mark": "J",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "双方玩家各将手牌全部放回牌库并重洗牌库。然后，各从牌库上方抽取4张卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/30-037.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/36.png"
+  },
+  {
+    "id": "30-038",
+    "number": "038/040",
+    "name": "小刚的发掘",
+    "set": "30thDC",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "选择自己牌库中最多2张【基础】宝可梦或1张进化宝可梦，在给对手看过之后加入手牌。并重洗牌库。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/30-038.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/37.png"
+  },
+  {
+    "id": "30-039",
+    "number": "039/040",
+    "name": "老大的指令",
+    "set": "30thDC",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/30-039.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/38.png"
+  },
+  {
+    "id": "30-040",
+    "number": "040/040",
+    "name": "莉莉艾的决心",
+    "set": "30thDC",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "将自己的手牌全部放回牌库并重洗牌库。然后，从牌库上方抽取6张卡牌。如果自己的剩余奖赏卡张数为6张的话，则抽取的张数变为8张。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/30-040.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/39.png"
+  },
+  {
+    "id": "30-FIR",
+    "number": "FIR",
+    "name": "基本火能量",
+    "set": "30thDC",
+    "mark": "G",
+    "kind": "energy",
+    "type": "2",
+    "special": false,
+    "text": "",
+    "image": "/cards/30-FIR.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/41.png"
+  },
+  {
+    "id": "30-GRA",
+    "number": "GRA",
+    "name": "基本草能量",
+    "set": "30thDC",
+    "mark": "G",
+    "kind": "energy",
+    "type": "1",
+    "special": false,
+    "text": "",
+    "image": "/cards/30-GRA.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/42.png"
+  },
+  {
+    "id": "30-LIG",
+    "number": "LIG",
+    "name": "基本雷能量",
+    "set": "30thDC",
+    "mark": "G",
+    "kind": "energy",
+    "type": "4",
+    "special": false,
+    "text": "",
+    "image": "/cards/30-LIG.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/43.png"
+  },
+  {
+    "id": "30-PSY",
+    "number": "PSY",
+    "name": "基本超能量",
+    "set": "30thDC",
+    "mark": "G",
+    "kind": "energy",
+    "type": "5",
+    "special": false,
+    "text": "",
+    "image": "/cards/30-PSY.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/44.png"
+  },
+  {
+    "id": "30-DAR",
+    "number": "DAR",
+    "name": "基本恶能量",
+    "set": "30thDC",
+    "mark": "G",
+    "kind": "energy",
+    "type": "7",
+    "special": false,
+    "text": "",
+    "image": "/cards/30-DAR.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/517/40.png"
+  },
+  {
+    "id": "h6-004",
+    "number": "004/054",
+    "name": "阿响的火球鼠",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "2",
+    "stage": 0,
+    "weakness": "3",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "火花",
+        "text": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+        "cost": [
+          "2"
+        ],
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-004.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/6.png"
+  },
+  {
+    "id": "h6-009",
+    "number": "009/054",
+    "name": "小霞的可达鸭",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "3",
+    "stage": 0,
+    "weakness": "4",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "射水",
+        "text": "",
+        "cost": [
+          "3"
+        ],
+        "damage": "30"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "踱步跳跃",
+        "text": "如果这只宝可梦在备战区的话，则在自己的回合可以使用1次。将自己牌库下方1张卡牌放于弃牌区。然后，将放于这只宝可梦身上的卡牌全部放于弃牌区，将这只宝可梦放回牌库上方。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/h6-009.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/20.png"
+  },
+  {
+    "id": "h6-007",
+    "number": "007/054",
+    "name": "阿响的熔岩虫",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 80,
+    "type": "2",
+    "stage": 0,
+    "weakness": "3",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "吐火",
+        "text": "",
+        "cost": [
+          "2"
+        ],
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-007.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/14.png"
+  },
+  {
+    "id": "h6-012",
+    "number": "012/054",
+    "name": "小霞的鲤鱼王",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 30,
+    "type": "3",
+    "stage": 0,
+    "weakness": "4",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "跃起",
+        "text": "",
+        "cost": [
+          "3"
+        ],
+        "damage": "10"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "深度下潜",
+        "text": "只要这只宝可梦在备战区，就不会受到对手宝可梦的招式的伤害和效果影响。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/h6-012.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/32.png"
+  },
+  {
+    "id": "h6-010",
+    "number": "010/054",
+    "name": "小霞的海星星",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "3",
+    "stage": 0,
+    "weakness": "4",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "泡沫光线",
+        "text": "抛掷1次硬币，如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+        "cost": [
+          "3"
+        ],
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-010.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/24.png"
+  },
+  {
+    "id": "h6-036",
+    "number": "036/054",
+    "name": "宝可梦交替",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "将自己的战斗宝可梦与备战宝可梦互换。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/h6-036.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/98.png"
+  },
+  {
+    "id": "h6-045",
+    "number": "045/054",
+    "name": "妮莫",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "从自己牌库上方抽取3张卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/h6-045.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/138.png"
+  },
+  {
+    "id": "h6-011",
+    "number": "011/054",
+    "name": "小霞的宝石海星",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 100,
+    "type": "3",
+    "stage": 1,
+    "weakness": "4",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "小霞的海星星",
+    "attacks": [
+      {
+        "name": "骤然闪光",
+        "text": "在这个回合，如果这只宝可梦从「小霞的海星星」进化而来的话，则追加造成80伤害。",
+        "cost": [
+          "3"
+        ],
+        "damage": "60+"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-011.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/28.png"
+  },
+  {
+    "id": "h6-001",
+    "number": "001/054",
+    "name": "阿响的凯罗斯",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 120,
+    "type": "1",
+    "stage": 0,
+    "weakness": "2",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "夹住",
+        "text": "",
+        "cost": [
+          "1"
+        ],
+        "damage": "20"
+      },
+      {
+        "name": "一力反攻",
+        "text": "在上一个对手的回合，如果自己的「阿响的宝可梦」受到招式的伤害而【昏厥】的话，则追加造成100伤害。",
+        "cost": [
+          "11",
+          "11",
+          "11"
+        ],
+        "damage": "70+"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-001.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/0.png"
+  },
+  {
+    "id": "h6-002",
+    "number": "002/054",
+    "name": "火箭队的团珠蛛",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 50,
+    "type": "1",
+    "stage": 0,
+    "weakness": "2",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "猛撞",
+        "text": "给这只宝可梦也造成10伤害。",
+        "cost": [
+          "1"
+        ],
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-002.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/2.png"
+  },
+  {
+    "id": "h6-003",
+    "number": "003/054",
+    "name": "火箭队的操陷蛛",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 130,
+    "type": "1",
+    "stage": 1,
+    "weakness": "2",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "火箭队的团珠蛛",
+    "attacks": [
+      {
+        "name": "火箭突进",
+        "text": "造成自己场上的「火箭队的宝可梦」数量×30伤害。",
+        "cost": [
+          "1",
+          "11"
+        ],
+        "damage": "30×"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "充能",
+        "text": "在自己的回合可以使用1次。选择自己弃牌区中的1张基本能量，附着于这只宝可梦身上。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/h6-003.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/4.png"
+  },
+  {
+    "id": "h6-005",
+    "number": "005/054",
+    "name": "阿响的火岩鼠",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 100,
+    "type": "2",
+    "stage": 1,
+    "weakness": "3",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "阿响的火球鼠",
+    "attacks": [
+      {
+        "name": "烈焰",
+        "text": "",
+        "cost": [
+          "2"
+        ],
+        "damage": "40"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "旅途牵绊",
+        "text": "在自己的回合可以使用1次。选择自己牌库中的1张「阿响的冒险」，在给对手看过之后加入手牌。并重洗牌库。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/h6-005.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/10.png"
+  },
+  {
+    "id": "h6-006",
+    "number": "006/054",
+    "name": "阿响的火暴兽",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 170,
+    "type": "2",
+    "stage": 2,
+    "weakness": "3",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "阿响的火岩鼠",
+    "attacks": [
+      {
+        "name": "搭档爆破",
+        "text": "追加造成自己弃牌区中的「阿响的冒险」张数×60伤害。",
+        "cost": [
+          "2"
+        ],
+        "damage": "40+"
+      },
+      {
+        "name": "爆热炮",
+        "text": "",
+        "cost": [
+          "2",
+          "2",
+          "11"
+        ],
+        "damage": "160"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-006.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/12.png"
+  },
+  {
+    "id": "h6-008",
+    "number": "008/054",
+    "name": "阿响的熔岩蜗牛",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 130,
+    "type": "2",
+    "stage": 1,
+    "weakness": "3",
+    "resistance": null,
+    "retreat": 3,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "阿响的熔岩虫",
+    "attacks": [
+      {
+        "name": "熔岩爆破",
+        "text": "将这只宝可梦身上附着的最多5张【火】能量放于弃牌区，造成其张数×70伤害。",
+        "cost": [
+          "2",
+          "2",
+          "2"
+        ],
+        "damage": "70×"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "熔化流动",
+        "text": "如果这只宝可梦身上没有附着能量的话，则将这只宝可梦【撤退】所需能量全部消除。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/h6-008.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/18.png"
+  },
+  {
+    "id": "h6-013",
+    "number": "013/054",
+    "name": "小霞的暴鲤龙",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 180,
+    "type": "3",
+    "stage": 1,
+    "weakness": "4",
+    "resistance": null,
+    "retreat": 4,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "小霞的鲤鱼王",
+    "attacks": [
+      {
+        "name": "哗啦恐慌",
+        "text": "将自己牌库上方7张卡牌放于弃牌区，造成其中「小霞的宝可梦」张数×70伤害。",
+        "cost": [
+          "3"
+        ],
+        "damage": "70×"
+      },
+      {
+        "name": "攀瀑",
+        "text": "",
+        "cost": [
+          "3",
+          "3",
+          "11"
+        ],
+        "damage": "120"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-013.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/36.png"
+  },
+  {
+    "id": "h6-014",
+    "number": "014/054",
+    "name": "小霞的拉普拉斯",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 110,
+    "type": "3",
+    "stage": 0,
+    "weakness": "4",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "一同游动",
+        "text": "选择自己牌库中最多3张「小霞的宝可梦」，在给对手看过之后加入手牌。并重洗牌库。",
+        "cost": [
+          "3"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "冲浪",
+        "text": "",
+        "cost": [
+          "3",
+          "11"
+        ],
+        "damage": "60"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-014.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/38.png"
+  },
+  {
+    "id": "h6-015",
+    "number": "015/054",
+    "name": "阿响的皮丘",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 30,
+    "type": "4",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 0,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "霹雳电抽",
+        "text": "从自己牌库上方抽取1张卡牌。",
+        "cost": [],
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-015.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/40.png"
+  },
+  {
+    "id": "h6-016",
+    "number": "016/054",
+    "name": "火箭队的超梦ex",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 280,
+    "type": "5",
+    "stage": 0,
+    "weakness": "7",
+    "resistance": "6",
+    "retreat": 3,
+    "prizes": 2,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "擦除球",
+        "text": "若希望，可以将最多2张自己备战宝可梦身上附着的能量放于弃牌区，追加造成其张数×60伤害。",
+        "cost": [
+          "5",
+          "5",
+          "11"
+        ],
+        "damage": "160+"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "力量抑制者",
+        "text": "只有在自己场上的「火箭队的宝可梦」数量在4只及以上时，这只宝可梦才可以使用招式。"
+      }
+    ],
+    "text": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+    "image": "/cards/h6-016.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/42.png"
+  },
+  {
+    "id": "h6-017",
+    "number": "017/054",
+    "name": "火箭队的果然翁",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 110,
+    "type": "5",
+    "stage": 0,
+    "weakness": "7",
+    "resistance": "6",
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "火箭镜面",
+        "text": "选择自己备战区中的1只「火箭队的宝可梦」，将被选择的宝可梦身上放置的伤害指示物全部转放于对手的战斗宝可梦身上。",
+        "cost": [
+          "5",
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "鲁莽头击",
+        "text": "",
+        "cost": [
+          "5",
+          "11",
+          "11"
+        ],
+        "damage": "70"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-017.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/44.png"
+  },
+  {
+    "id": "h6-018",
+    "number": "018/054",
+    "name": "竹兰的圆陆鲨",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "6",
+    "stage": 0,
+    "weakness": "1",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "岩石投射",
+        "text": "这个招式的伤害不计算抗性。",
+        "cost": [
+          "6"
+        ],
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-018.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/46.png"
+  },
+  {
+    "id": "h6-019",
+    "number": "019/054",
+    "name": "竹兰的尖牙陆鲨",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 100,
+    "type": "6",
+    "stage": 1,
+    "weakness": "1",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "竹兰的圆陆鲨",
+    "attacks": [
+      {
+        "name": "龙切",
+        "text": "",
+        "cost": [
+          "6"
+        ],
+        "damage": "40"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "王者呼声",
+        "text": "在自己的回合可以使用1次。选择自己牌库中的1张「竹兰的宝可梦」，在给对手看过之后加入手牌。并重洗牌库。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/h6-019.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/48.png"
+  },
+  {
+    "id": "h6-020",
+    "number": "020/054",
+    "name": "竹兰的烈咬陆鲨ex",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 330,
+    "type": "6",
+    "stage": 2,
+    "weakness": "1",
+    "resistance": null,
+    "retreat": 0,
+    "prizes": 2,
+    "tera": false,
+    "evolvesFrom": "竹兰的尖牙陆鲨",
+    "attacks": [
+      {
+        "name": "螺旋俯冲",
+        "text": "若希望，可以从牌库上方抽取卡牌，直到自己的手牌变为6张为止。",
+        "cost": [
+          "6"
+        ],
+        "damage": "100"
+      },
+      {
+        "name": "龙之爆破",
+        "text": "将这只宝可梦身上附着的能量全部放于弃牌区。",
+        "cost": [
+          "6",
+          "6"
+        ],
+        "damage": "260"
+      }
+    ],
+    "abilities": [],
+    "text": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+    "image": "/cards/h6-020.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/50.png"
+  },
+  {
+    "id": "h6-021",
+    "number": "021/054",
+    "name": "利欧路",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "6",
+    "stage": 0,
+    "weakness": "5",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "刺拳",
+        "text": "",
+        "cost": [
+          "11"
+        ],
+        "damage": "10"
+      },
+      {
+        "name": "踢倒",
+        "text": "",
+        "cost": [
+          "6",
+          "11"
+        ],
+        "damage": "20"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-021.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/52.png"
+  },
+  {
+    "id": "h6-022",
+    "number": "022/054",
+    "name": "路卡利欧",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 130,
+    "type": "6",
+    "stage": 1,
+    "weakness": "5",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "利欧路",
+    "attacks": [
+      {
+        "name": "复仇拳斗",
+        "text": "在上一个对手的回合，如果因为招式的伤害，而导致自己的【斗】宝可梦【昏厥】的话，则追加造成120伤害。",
+        "cost": [
+          "6"
+        ],
+        "damage": "30+"
+      },
+      {
+        "name": "加速突刺",
+        "text": "在下一个自己的回合，这只宝可梦无法使用「加速突刺」。",
+        "cost": [
+          "6",
+          "11",
+          "11"
+        ],
+        "damage": "120"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-022.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/54.png"
+  },
+  {
+    "id": "h6-023",
+    "number": "023/054",
+    "name": "列阵兵",
+    "set": "CSVH6C",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 110,
+    "type": "6",
+    "stage": 0,
+    "weakness": "5",
+    "resistance": null,
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "布阵",
+        "text": "选择自己牌库中最多2张【基础】宝可梦，放于备战区。并重洗牌库。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "一齐攻击",
+        "text": "在上一个自己的回合，如果这只宝可梦使用了「布阵」的话，则追加造成90伤害。",
+        "cost": [
+          "11",
+          "11"
+        ],
+        "damage": "30+"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-023.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/56.png"
+  },
+  {
+    "id": "h6-024",
+    "number": "024/054",
+    "name": "厄诡椪 础石面具",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 110,
+    "type": "6",
+    "stage": 0,
+    "weakness": "1",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "石之神乐",
+        "text": "选择自己牌库中1张「基本【斗】能量」，附着于自己的宝可梦身上。并重洗牌库。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "推山",
+        "text": "将对手牌库上方1张卡牌放于弃牌区。",
+        "cost": [
+          "6",
+          "6",
+          "11"
+        ],
+        "damage": "100"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-024.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/58.png"
+  },
+  {
+    "id": "h6-025",
+    "number": "025/054",
+    "name": "火箭队的黑暗鸦",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 80,
+    "type": "7",
+    "stage": 0,
+    "weakness": "4",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "诓骗",
+        "text": "选择自己牌库中的1张支援者，在给对手看过之后加入手牌。并重洗牌库。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "无理取闹",
+        "text": "选择对手战斗宝可梦所拥有的1个招式。在下一个对手的回合，受到这个招式影响的宝可梦将无法使用被选择的招式。",
+        "cost": [
+          "7",
+          "11"
+        ],
+        "damage": "30"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-025.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/60.png"
+  },
+  {
+    "id": "h6-026",
+    "number": "026/054",
+    "name": "火箭队的狃拉",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 80,
+    "type": "7",
+    "stage": 0,
+    "weakness": "1",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "抓",
+        "text": "",
+        "cost": [
+          "7"
+        ],
+        "damage": "20"
+      },
+      {
+        "name": "暗算",
+        "text": "给对手的1只备战宝可梦造成其身上放置的伤害指示物数量×20伤害。[备战宝可梦不计算弱点、抗性。]",
+        "cost": [
+          "7",
+          "7"
+        ],
+        "damage": ""
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-026.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/62.png"
+  },
+  {
+    "id": "h6-027",
+    "number": "027/054",
+    "name": "竹兰的花岩怪",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "7",
+    "stage": 0,
+    "weakness": "1",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "愤怒咒术",
+        "text": "造成自己备战区中所有「竹兰的宝可梦」身上放置的伤害指示物数量×10伤害。这个招式的伤害不计算弱点。",
+        "cost": [
+          "11"
+        ],
+        "damage": "10×"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-027.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/64.png"
+  },
+  {
+    "id": "h6-028",
+    "number": "028/054",
+    "name": "火箭队的小拉达",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 50,
+    "type": "11",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "危险门牙",
+        "text": "令对手的战斗宝可梦陷入【中毒】状态。",
+        "cost": [
+          "11"
+        ],
+        "damage": "10"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-028.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/66.png"
+  },
+  {
+    "id": "h6-029",
+    "number": "029/054",
+    "name": "火箭队的拉达",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "pokemon",
+    "hp": 90,
+    "type": "11",
+    "stage": 1,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "evolvesFrom": "火箭队的小拉达",
+    "attacks": [
+      {
+        "name": "冒失",
+        "text": "抛掷2次硬币，如果全部为反面，则给这只宝可梦也造成90伤害。",
+        "cost": [
+          "11"
+        ],
+        "damage": "90"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/h6-029.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/68.png"
+  },
+  {
+    "id": "h6-030",
+    "number": "030/054",
+    "name": "能量贴纸",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "抛掷1次硬币如果为正面，则选择自己弃牌区中的1张基本能量，附着于备战宝可梦身上。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/h6-030.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/70.png"
+  },
+  {
+    "id": "h6-031",
+    "number": "031/054",
+    "name": "能量转移",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "选择自己场上的宝可梦身上附着的1个基本能量，转附于自己的其他宝可梦身上。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/h6-031.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/72.png"
+  },
+  {
+    "id": "h6-032",
+    "number": "032/054",
+    "name": "厉害钓竿",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "选择自己弃牌区中的宝可梦和基本能量合计最多3张，在给对手看过之后，放回牌库并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/h6-032.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/74.png"
+  },
+  {
+    "id": "h6-033",
+    "number": "033/054",
+    "name": "圣灰",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "选择自己弃牌区中最多5张宝可梦，在给对手看过之后放回牌库并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/h6-033.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/82.png"
+  },
+  {
+    "id": "h6-034",
+    "number": "034/054",
+    "name": "巢穴球",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "选择自己牌库中的1张【基础】宝可梦，放于备战区。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/h6-034.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/84.png"
+  },
+  {
+    "id": "h6-035",
+    "number": "035/054",
+    "name": "高级球",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "只有将自己的2张手牌放于弃牌区后才可以使用这张卡牌。\n\n选择自己牌库中的1张宝可梦，在给对手看过之后加入手牌。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/h6-035.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/90.png"
+  },
+  {
+    "id": "h6-037",
+    "number": "037/054",
+    "name": "宝可梦捕捉器",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "抛掷1次硬币如果为正面，则选择对手的1只备战宝可梦，将其与战斗宝可梦互换。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/h6-037.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/108.png"
+  },
+  {
+    "id": "h6-038",
+    "number": "038/054",
+    "name": "火箭队的超级球",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "抛掷1次硬币。如果为正面，则选择自己牌库中的1张进化宝可梦的「火箭队的宝可梦」，如果为反面，则选择自己牌库中的1张【基础】宝可梦的「火箭队的宝可梦」，在给对手看过之后加入手牌。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/h6-038.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/116.png"
+  },
+  {
+    "id": "h6-039",
+    "number": "039/054",
+    "name": "火箭队的接收器",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "text": "选择自己牌库中1张名字中带有「火箭队」的支援者，在给对手看过之后加入手牌。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/h6-039.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/118.png"
+  },
+  {
+    "id": "h6-040",
+    "number": "040/054",
+    "name": "学习装置",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": true,
+    "text": "每当自己的战斗宝可梦，受到对手宝可梦的招式的伤害而【昏厥】时，可选择该战斗宝可梦身上附着的1张基本能量，转附于身上放有这张卡牌的宝可梦身上。|在自己的回合可以将任意张宝可梦道具卡，放于自己的宝可梦身上。每只宝可梦身上只可以放1张宝可梦道具卡，并保持附加状态。",
+    "image": "/cards/h6-040.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/120.png"
+  },
+  {
+    "id": "h6-041",
+    "number": "041/054",
+    "name": "竹兰的力量负重",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": true,
+    "text": "身上放有这张卡牌的「竹兰的宝可梦」的最大HP「+70」。|在自己的回合可以将任意张宝可梦道具卡，放于自己的宝可梦身上。每只宝可梦身上只可以放1张宝可梦道具卡，并保持附加状态。",
+    "image": "/cards/h6-041.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/122.png"
+  },
+  {
+    "id": "h6-042",
+    "number": "042/054",
+    "name": "裁判",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "双方玩家，各将所有手牌放回牌库并重洗牌库。然后，各从牌库上方抽取4张卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/h6-042.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/124.png"
+  },
+  {
+    "id": "h6-043",
+    "number": "043/054",
+    "name": "水莲的照顾",
+    "set": "CSVH6C",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "选择自己弃牌区中的宝可梦（除「拥有规则的宝可梦」外）和基本能量合计最多3张，在给对手看过之后，加入手牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/h6-043.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/130.png"
+  },
+  {
+    "id": "h6-044",
+    "number": "044/054",
+    "name": "短裤小子",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "将自己的手牌全部放回牌库并重洗牌库。然后，从牌库上方抽取5张卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/h6-044.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/132.png"
+  },
+  {
+    "id": "h6-046",
+    "number": "046/054",
+    "name": "博士的研究",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "将自己的手牌全部放于弃牌区，从牌库上方抽取7张卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/h6-046.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/148.png"
+  },
+  {
+    "id": "h6-047",
+    "number": "047/054",
+    "name": "阿响的冒险",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "选择自己牌库中的「阿响的宝可梦」和「基本【火】能量」合计最多3张，在给对手看过之后加入手牌。并重洗牌库。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/h6-047.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/154.png"
+  },
+  {
+    "id": "h6-048",
+    "number": "048/054",
+    "name": "瓢太",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "从自己牌库上方抽取2张卡牌。选择自己弃牌区中的1张基本能量，在给对手看过之后，加入手牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/h6-048.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/156.png"
+  },
+  {
+    "id": "h6-049",
+    "number": "049/054",
+    "name": "火箭队的雅典娜",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "从牌库上方抽取卡牌，直到自己的手牌变为5张为止。如果自己场上所有宝可梦都为「火箭队的宝可梦」的话，则直到自己的手牌变为8张为止。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/h6-049.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/158.png"
+  },
+  {
+    "id": "h6-050",
+    "number": "050/054",
+    "name": "火箭队的阿波罗",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "只有在上一个对手的回合，自己的「火箭队的宝可梦」【昏厥】时才可以使用这张卡牌。\n\n双方玩家各将手牌全部放回牌库并重洗牌库。然后，自己从牌库上方抽取5张卡牌，对手从牌库上方抽取3张卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/h6-050.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/160.png"
+  },
+  {
+    "id": "h6-051",
+    "number": "051/054",
+    "name": "火箭队的坂木",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "将自己战斗场上的「火箭队的宝可梦」与备战区中的「火箭队的宝可梦」互换。然后，选择对手的1只备战宝可梦，将其与战斗宝可梦互换。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/h6-051.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/162.png"
+  },
+  {
+    "id": "h6-052",
+    "number": "052/054",
+    "name": "火箭队的拉姆达",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "选择自己牌库中的1张训练家，在给对手看过之后加入手牌。并重洗牌库。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/h6-052.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/164.png"
+  },
+  {
+    "id": "h6-053",
+    "number": "053/054",
+    "name": "火箭队的兰斯",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "text": "即使是先攻玩家的最初回合也可以使用这张卡牌。\n\n选择自己牌库中最多3张【基础】宝可梦的「火箭队的宝可梦」，在给对手看过之后加入手牌。并重洗牌库。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/h6-053.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/166.png"
+  },
+  {
+    "id": "h6-054",
+    "number": "054/054",
+    "name": "火箭队能量",
+    "set": "CSVH6C",
+    "mark": "I",
+    "kind": "energy",
+    "special": true,
+    "text": "这张卡牌只能附着于「火箭队的宝可梦」身上，如果这张卡牌附着于「火箭队的宝可梦」之外的宝可梦身上的话，则将其放于弃牌区。\n\n只要这张卡牌被附着于宝可梦身上，就被视作2个【超】【恶】2种属性的能量。",
+    "image": "/cards/h6-054.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/168.png"
+  },
+  {
+    "id": "h6-FIG",
+    "number": "FIG",
+    "name": "基本斗能量",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "energy",
+    "type": "6",
+    "special": false,
+    "text": "",
+    "image": "/cards/h6-FIG.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/170.png"
+  },
+  {
+    "id": "m2a-001",
+    "number": "001/031",
+    "name": "厄诡椪 碧草面具ex",
+    "set": "CSVM2aC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 210,
+    "type": "1",
+    "stage": 0,
+    "weakness": "2",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 2,
+    "tera": true,
+    "ancient": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "万叶阵雨",
+        "text": "追加造成双方战斗宝可梦身上附着的能量数量×30伤害。",
+        "cost": [
+          "1",
+          "1",
+          "1"
+        ],
+        "damage": "30+"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "碧草之舞",
+        "text": "在自己的回合可以使用1次。选择自己手牌中的1张「基本【草】能量」，附着于这只宝可梦身上。然后，从自己牌库上方抽取1张卡牌。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/m2a-001.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/0.png"
+  },
+  {
+    "id": "m2a-006",
+    "number": "006/031",
+    "name": "吉雉鸡ex",
+    "set": "CSVM2aC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 210,
+    "type": "7",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 2,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "残忍箭矢",
+        "text": "给对手的1只宝可梦，造成100伤害。[备战宝可梦不计算弱点、抗性。]",
+        "cost": [
+          "11",
+          "11",
+          "11"
+        ],
+        "damage": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "化危为吉",
+        "text": "在上一个对手的回合，如果自己的宝可梦【昏厥】的话，则在自己的回合可以使用1次。从自己牌库上方抽取3张卡牌。在这个回合，如果已经使用了其他的「化危为吉」的话，则无法使用这个特性。"
+      }
+    ],
+    "text": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+    "image": "/cards/m2a-006.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/5.png"
+  },
+  {
+    "id": "m2a-008",
+    "number": "008/031",
+    "name": "猛雷鼓ex",
+    "set": "CSVM2aC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 240,
+    "type": "10",
+    "stage": 0,
+    "weakness": null,
+    "resistance": null,
+    "retreat": 3,
+    "prizes": 2,
+    "tera": false,
+    "ancient": true,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "飞溅咆哮",
+        "text": "将自己的手牌全部放于弃牌区，从牌库上方抽取6张卡牌。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "极雷轰",
+        "text": "将自己场上宝可梦身上附着的任意数量的基本能量放于弃牌区，造成其张数×70伤害。",
+        "cost": [
+          "4",
+          "6"
+        ],
+        "damage": "70×"
+      }
+    ],
+    "abilities": [],
+    "text": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+    "image": "/cards/m2a-008.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/7.png"
+  },
+  {
+    "id": "m2a-010",
+    "number": "010/031",
+    "name": "咕咕",
+    "set": "CSVM2aC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "11",
+    "stage": 0,
+    "weakness": "4",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "三刺击",
+        "text": "抛掷3次硬币，造成正面次数×10伤害。",
+        "cost": [
+          "11"
+        ],
+        "damage": "10×"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/m2a-010.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/9.png"
+  },
+  {
+    "id": "m2a-011",
+    "number": "011/031",
+    "name": "猫头夜鹰",
+    "set": "CSVM2aC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 100,
+    "type": "11",
+    "stage": 1,
+    "weakness": "4",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": "咕咕",
+    "attacks": [
+      {
+        "name": "高速之翼",
+        "text": "",
+        "cost": [
+          "11",
+          "11"
+        ],
+        "damage": "60"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "寻找宝石",
+        "text": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，如果自己场上有「太晶」宝可梦的话，则可以使用1次。选择自己牌库中最多2张训练家，在给对手看过之后，加入手牌。并重洗牌库。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/m2a-011.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/10.png"
+  },
+  {
+    "id": "m2a-012",
+    "number": "012/031",
+    "name": "旋转洛托姆",
+    "set": "CSVM2aC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "11",
+    "stage": 0,
+    "weakness": "4",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "突击登陆",
+        "text": "如果场上没有竞技场的话，则这个招式失败。",
+        "cost": [
+          "11"
+        ],
+        "damage": "70"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "风扇呼唤",
+        "text": "只有在最初的自己的回合可以使用1次。选择自己牌库中，最多3张HP在「100」及以下的【无】宝可梦，在给对手看过之后，加入手牌。并重洗牌库。在这个回合，如果已经使用了其他的「风扇呼唤」的话，则无法使用这个特性。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/m2a-012.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/11.png"
+  },
+  {
+    "id": "m2a-013",
+    "number": "013/031",
+    "name": "能量回收",
+    "set": "CSVM2aC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "选择自己弃牌区中最多2张基本能量，在给对手看过之后，加入手牌。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2a-013.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/12.png"
+  },
+  {
+    "id": "m2a-017",
+    "number": "017/031",
+    "name": "大地容器",
+    "set": "CSVM2aC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "这张卡牌，只有将自己的1张手牌放于弃牌区后才可使用。\n\n选择自己牌库中最多2张基本能量，在给对手看过之后，加入手牌。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2a-017.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/16.png"
+  },
+  {
+    "id": "m2a-018",
+    "number": "018/031",
+    "name": "巢穴球",
+    "set": "CSVM2aC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "选择自己牌库中的1张【基础】宝可梦，放于备战区。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2a-018.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/17.png"
+  },
+  {
+    "id": "m2a-019",
+    "number": "019/031",
+    "name": "高级球",
+    "set": "CSVM2aC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "这张卡牌，只有将自己的2张手牌放于弃牌区后才可使用。\n\n选择自己牌库中的1张宝可梦，在给对手看过之后，加入手牌。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2a-019.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/18.png"
+  },
+  {
+    "id": "m2a-021",
+    "number": "021/031",
+    "name": "顶尖捕捉器",
+    "set": "CSVM2aC",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。然后，将自己的战斗宝可梦与备战宝可梦互换。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2a-021.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/20.png"
+  },
+  {
+    "id": "m2a-022",
+    "number": "022/031",
+    "name": "宝可梦交替",
+    "set": "CSVM2aC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "将自己的战斗宝可梦与备战宝可梦互换。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2a-022.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/21.png"
+  },
+  {
+    "id": "m2a-023",
+    "number": "023/031",
+    "name": "夜间担架",
+    "set": "CSVM2aC",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "选择自己弃牌区中的1张宝可梦或1张基本能量，在给对手看过之后，加入手牌。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2a-023.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/22.png"
+  },
+  {
+    "id": "m2a-025",
+    "number": "025/031",
+    "name": "赤松",
+    "set": "CSVM2aC",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "stadium": false,
+    "text": "选择自己牌库中，属性各不相同的基本能量最多2张，在给对手看过之后，将其中1张加入手牌，将剩余的能量附着于自己的宝可梦身上。并重洗牌库。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/m2a-025.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/24.png"
+  },
+  {
+    "id": "m2a-026",
+    "number": "026/031",
+    "name": "奥琳博士的气魄",
+    "set": "CSVM2aC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "stadium": false,
+    "text": "选择自己最多2只「古代」宝可梦，各附着1张弃牌区中的基本能量。然后，从自己牌库上方抽取3张卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/m2a-026.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/25.png"
+  },
+  {
+    "id": "m2a-028",
+    "number": "028/031",
+    "name": "奇树",
+    "set": "CSVM2aC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "stadium": false,
+    "text": "双方玩家，各将自己所有的手牌反面朝上重洗，放回牌库下方。然后，各从牌库上方抽取与自己剩余奖赏卡张数相同数量的卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/m2a-028.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/27.png"
+  },
+  {
+    "id": "m2a-029",
+    "number": "029/031",
+    "name": "老大的指令",
+    "set": "CSVM2aC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "stadium": false,
+    "text": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/m2a-029.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/28.png"
+  },
+  {
+    "id": "m2a-031",
+    "number": "031/031",
+    "name": "零之大空洞",
+    "set": "CSVM2aC",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": true,
+    "text": "自己场上有「太晶」宝可梦的玩家，可以放于备战区的宝可梦数量变为8只。\n\n（当这张卡牌被放于弃牌区，或者自己场上没有「太晶」宝可梦时，将备战宝可梦放于弃牌区，直到备战宝可梦的数量变为5只为止。双方都要将备战宝可梦放于弃牌区的话，则由这张卡牌的持有者开始执行。）|在自己的回合，可以将1张竞技场卡放于战斗场旁。如果有别的竞技场卡被放于场上的话，则将此卡放于弃牌区。无法将同名的竞技场卡放于场上。",
+    "image": "/cards/m2a-031.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/493/30.png"
+  },
+  {
+    "id": "m2a-GRA",
+    "number": "GRA",
+    "name": "基本草能量",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "energy",
+    "type": "1",
+    "special": false,
+    "text": "",
+    "image": "/cards/m2a-GRA.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/174.png"
+  },
+  {
+    "id": "m2a-FIG",
+    "number": "FIG",
+    "name": "基本斗能量",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "energy",
+    "type": "6",
+    "special": false,
+    "text": "",
+    "image": "/cards/m2a-FIG.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/170.png"
+  },
+  {
+    "id": "m2a-LIG",
+    "number": "LIG",
+    "name": "基本雷能量",
+    "set": "CSVH6pC",
+    "mark": "G",
+    "kind": "energy",
+    "type": "4",
+    "special": false,
+    "text": "",
+    "image": "/cards/m2a-LIG.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/528/10.png"
+  },
+  {
+    "id": "m2b-002",
+    "number": "002/034",
+    "name": "愿增猿",
+    "set": "CSVM2bC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 110,
+    "type": "5",
+    "stage": 0,
+    "weakness": "7",
+    "resistance": "6",
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "精神幻觉",
+        "text": "令对手的战斗宝可梦陷入【混乱】状态。",
+        "cost": [
+          "5",
+          "11"
+        ],
+        "damage": "60"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "亢奋脑力",
+        "text": "如果这只宝可梦身上附着了【恶】能量的话，则在自己的回合可以使用1次。选择自己场上1只宝可梦身上放置的最多3个伤害指示物，转放于对手场上1只宝可梦身上。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/m2b-002.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/1.png"
+  },
+  {
+    "id": "m2b-004",
+    "number": "004/034",
+    "name": "吉雉鸡ex",
+    "set": "CSVM2bC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 210,
+    "type": "7",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 2,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "残忍箭矢",
+        "text": "给对手的1只宝可梦，造成100伤害。[备战宝可梦不计算弱点、抗性。]",
+        "cost": [
+          "11",
+          "11",
+          "11"
+        ],
+        "damage": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "化危为吉",
+        "text": "在上一个对手的回合，如果自己的宝可梦【昏厥】的话，则在自己的回合可以使用1次。从自己牌库上方抽取3张卡牌。在这个回合，如果已经使用了其他的「化危为吉」的话，则无法使用这个特性。"
+      }
+    ],
+    "text": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+    "image": "/cards/m2b-004.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/3.png"
+  },
+  {
+    "id": "m2b-005",
+    "number": "005/034",
+    "name": "多龙梅西亚",
+    "set": "CSVM2bC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "10",
+    "stage": 0,
+    "weakness": null,
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "小哀怨",
+        "text": "",
+        "cost": [
+          "5"
+        ],
+        "damage": "10"
+      },
+      {
+        "name": "咬住",
+        "text": "",
+        "cost": [
+          "2",
+          "5"
+        ],
+        "damage": "40"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/m2b-005.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/4.png"
+  },
+  {
+    "id": "m2b-006",
+    "number": "006/034",
+    "name": "多龙奇",
+    "set": "CSVM2bC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 90,
+    "type": "10",
+    "stage": 1,
+    "weakness": null,
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": "多龙梅西亚",
+    "attacks": [
+      {
+        "name": "龙之头击",
+        "text": "",
+        "cost": [
+          "2",
+          "5"
+        ],
+        "damage": "70"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "侦察指令",
+        "text": "在自己的回合可以使用1次。查看自己牌库上方2张卡牌，选择其中1张卡牌，加入手牌。将剩余的卡牌，放回牌库下方。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/m2b-006.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/5.png"
+  },
+  {
+    "id": "m2b-007",
+    "number": "007/034",
+    "name": "多龙巴鲁托ex",
+    "set": "CSVM2bC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 320,
+    "type": "10",
+    "stage": 2,
+    "weakness": null,
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 2,
+    "tera": true,
+    "ancient": false,
+    "evolvesFrom": "多龙奇",
+    "attacks": [
+      {
+        "name": "喷射头击",
+        "text": "",
+        "cost": [
+          "11"
+        ],
+        "damage": "70"
+      },
+      {
+        "name": "幻影潜袭",
+        "text": "将6个伤害指示物，以任意方式放置于对手的备战宝可梦身上。",
+        "cost": [
+          "2",
+          "5"
+        ],
+        "damage": "200"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/m2b-007.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/6.png"
+  },
+  {
+    "id": "m2b-008",
+    "number": "008/034",
+    "name": "米立龙",
+    "set": "CSVM2bC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "10",
+    "stage": 0,
+    "weakness": null,
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "冲浪",
+        "text": "",
+        "cost": [
+          "2",
+          "3"
+        ],
+        "damage": "50"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "揽客",
+        "text": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。查看自己牌库上方6张卡牌，选择其中1张支援者，在给对手看过之后，加入手牌。将剩余的卡牌放回牌库并重洗牌库。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/m2b-008.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/7.png"
+  },
+  {
+    "id": "m2b-011",
+    "number": "011/034",
+    "name": "反击捕捉器",
+    "set": "CSVM2bC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "这张卡牌，只有在自己的剩余奖赏卡张数，比对手的剩余奖赏卡张数多时才可使用。\n\n选择对手的1只备战宝可梦，将其与战斗宝可梦互换。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2b-011.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/10.png"
+  },
+  {
+    "id": "m2b-012",
+    "number": "012/034",
+    "name": "大地容器",
+    "set": "CSVM2bC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "这张卡牌，只有将自己的1张手牌放于弃牌区后才可使用。\n\n选择自己牌库中最多2张基本能量，在给对手看过之后，加入手牌。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2b-012.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/11.png"
+  },
+  {
+    "id": "m2b-013",
+    "number": "013/034",
+    "name": "友好宝芬",
+    "set": "CSVM2bC",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "选择自己牌库中，最多2张HP在「70」及以下的【基础】宝可梦，放于备战区。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2b-013.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/12.png"
+  },
+  {
+    "id": "m2b-014",
+    "number": "014/034",
+    "name": "巢穴球",
+    "set": "CSVM2bC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "选择自己牌库中的1张【基础】宝可梦，放于备战区。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2b-014.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/13.png"
+  },
+  {
+    "id": "m2b-015",
+    "number": "015/034",
+    "name": "高级球",
+    "set": "CSVM2bC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "这张卡牌，只有将自己的2张手牌放于弃牌区后才可使用。\n\n选择自己牌库中的1张宝可梦，在给对手看过之后，加入手牌。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2b-015.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/14.png"
+  },
+  {
+    "id": "m2b-018",
+    "number": "018/034",
+    "name": "夜间担架",
+    "set": "CSVM2bC",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "选择自己弃牌区中的1张宝可梦或1张基本能量，在给对手看过之后，加入手牌。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2b-018.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/17.png"
+  },
+  {
+    "id": "m2b-019",
+    "number": "019/034",
+    "name": "学习装置",
+    "set": "CSVM2bC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": true,
+    "stadium": false,
+    "text": "每当自己的战斗宝可梦，受到对手宝可梦的招式的伤害而【昏厥】时，可选择该战斗宝可梦身上附着的1张基本能量，转附于身上放有这张卡牌的宝可梦身上。|在自己的回合可以将任意张宝可梦道具卡，放于自己的宝可梦身上。每只宝可梦身上只可以放1张宝可梦道具卡，并保持附加状态。",
+    "image": "/cards/m2b-019.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/18.png"
+  },
+  {
+    "id": "m2b-020",
+    "number": "020/034",
+    "name": "紧急滑板",
+    "set": "CSVM2bC",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": true,
+    "stadium": false,
+    "text": "身上放有这张卡牌的宝可梦，【撤退】所需能量减少1个。如果那只宝可梦的剩余HP在「30」及以下的话，则【撤退】所需能量，全部消除。|在自己的回合可以将任意张宝可梦道具卡，放于自己的宝可梦身上。每只宝可梦身上只可以放1张宝可梦道具卡，并保持附加状态。",
+    "image": "/cards/m2b-020.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/19.png"
+  },
+  {
+    "id": "m2b-022",
+    "number": "022/034",
+    "name": "招式学习器 进化",
+    "set": "CSVM2bC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": true,
+    "stadium": false,
+    "text": "身上放有这张卡牌的宝可梦，可以使用这张卡牌上的招式。[需要满足使用招式所需能量。]\n放于宝可梦身上的这张卡牌，将在自己的回合结束时被放于弃牌区。|● 进化|选择自己最多2只备战宝可梦，从自己牌库中选择从该宝可梦进化而来的卡牌各1张，各放于其身上进行进化。并重洗牌库。|在自己的回合可以将任意张宝可梦道具卡，放于自己的宝可梦身上。每只宝可梦身上只可以放1张宝可梦道具卡，并保持附加状态。",
+    "image": "/cards/m2b-022.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/21.png"
+  },
+  {
+    "id": "m2b-026",
+    "number": "026/034",
+    "name": "奇树",
+    "set": "CSVM2bC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "stadium": false,
+    "text": "双方玩家，各将自己所有的手牌反面朝上重洗，放回牌库下方。然后，各从牌库上方抽取与自己剩余奖赏卡张数相同数量的卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/m2b-026.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/25.png"
+  },
+  {
+    "id": "m2b-027",
+    "number": "027/034",
+    "name": "博士的研究",
+    "set": "CSVM2bC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "stadium": false,
+    "text": "将自己的手牌全部放于弃牌区，从牌库上方抽取7张卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/m2b-027.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/26.png"
+  },
+  {
+    "id": "m2b-029",
+    "number": "029/034",
+    "name": "派帕",
+    "set": "CSVM2bC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "stadium": false,
+    "text": "选择自己牌库中「物品」和「宝可梦道具」各1张，在给对手看过之后，加入手牌。并重洗牌库。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/m2b-029.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/28.png"
+  },
+  {
+    "id": "m2b-030",
+    "number": "030/034",
+    "name": "老大的指令",
+    "set": "CSVM2bC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "stadium": false,
+    "text": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/m2b-030.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/29.png"
+  },
+  {
+    "id": "m2b-031",
+    "number": "031/034",
+    "name": "深钵镇",
+    "set": "CSVM2bC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": true,
+    "text": "双方玩家，每次在自己的回合有1次机会，可选择自己牌库中的1张【基础】宝可梦（除「拥有规则的宝可梦」外），放于备战区。并重洗牌库。|在自己的回合，可以将1张竞技场卡放于战斗场旁。如果有别的竞技场卡被放于场上的话，则将此卡放于弃牌区。无法将同名的竞技场卡放于场上。",
+    "image": "/cards/m2b-031.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/30.png"
+  },
+  {
+    "id": "m2b-033",
+    "number": "033/034",
+    "name": "新冲天能量",
+    "set": "CSVM2bC",
+    "mark": "H",
+    "kind": "energy",
+    "special": true,
+    "text": "只要这张卡牌，被附着于宝可梦身上，就被视作1个【无】能量。\n\n如果被附着于【2阶进化】宝可梦身上的话，则被视作2个所有属性的能量。",
+    "image": "/cards/m2b-033.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/32.png"
+  },
+  {
+    "id": "m2b-034",
+    "number": "034/034",
+    "name": "夜光能量",
+    "set": "CSVM2bC",
+    "mark": "G",
+    "kind": "energy",
+    "special": true,
+    "text": "只要这张卡牌，被附着于宝可梦身上，就被视作1个所有属性的能量。\n\n如果身上附着了这张卡牌的宝可梦，身上还附着了除这张卡牌以外的特殊能量的话，则这张卡牌被视作1个【无】能量。",
+    "image": "/cards/m2b-034.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/494/33.png"
+  },
+  {
+    "id": "m2b-PSY",
+    "number": "PSY",
+    "name": "基本超能量",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "energy",
+    "type": "5",
+    "special": false,
+    "text": "",
+    "image": "/cards/m2b-PSY.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/176.png"
+  },
+  {
+    "id": "m2b-FIR",
+    "number": "FIR",
+    "name": "基本火能量",
+    "set": "CSVH6C",
+    "mark": "G",
+    "kind": "energy",
+    "type": "2",
+    "special": false,
+    "text": "",
+    "image": "/cards/m2b-FIR.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/530/172.png"
+  },
+  {
+    "id": "m2c-003",
+    "number": "003/032",
+    "name": "梦幻ex",
+    "set": "CSVM2cC",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 180,
+    "type": "5",
+    "stage": 0,
+    "weakness": "7",
+    "resistance": "6",
+    "retreat": 0,
+    "prizes": 2,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "基因侵入",
+        "text": "选择对手战斗宝可梦所拥有的1个招式，作为这个招式使用。",
+        "cost": [
+          "11",
+          "11",
+          "11"
+        ],
+        "damage": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "再起动",
+        "text": "在自己的回合可以使用1次。从牌库上方抽取卡牌，直到自己的手牌变为3张为止。"
+      }
+    ],
+    "text": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+    "image": "/cards/m2c-003.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/2.png"
+  },
+  {
+    "id": "m2c-004",
+    "number": "004/032",
+    "name": "索财灵",
+    "set": "CSVM2cC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "5",
+    "stage": 0,
+    "weakness": "7",
+    "resistance": "6",
+    "retreat": 2,
+    "prizes": 1,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "小使者",
+        "text": "选择自己牌库中最多2张基本能量，在给对手看过之后，加入手牌。并重洗牌库。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "撞击",
+        "text": "",
+        "cost": [
+          "11",
+          "11",
+          "11"
+        ],
+        "damage": "50"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/m2c-004.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/3.png"
+  },
+  {
+    "id": "m2c-006",
+    "number": "006/032",
+    "name": "吉雉鸡ex",
+    "set": "CSVM2cC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 210,
+    "type": "7",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 2,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "残忍箭矢",
+        "text": "给对手的1只宝可梦，造成100伤害。[备战宝可梦不计算弱点、抗性。]",
+        "cost": [
+          "11",
+          "11",
+          "11"
+        ],
+        "damage": ""
+      }
+    ],
+    "abilities": [
+      {
+        "name": "化危为吉",
+        "text": "在上一个对手的回合，如果自己的宝可梦【昏厥】的话，则在自己的回合可以使用1次。从自己牌库上方抽取3张卡牌。在这个回合，如果已经使用了其他的「化危为吉」的话，则无法使用这个特性。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/m2c-006.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/5.png"
+  },
+  {
+    "id": "m2c-007",
+    "number": "007/032",
+    "name": "赛富豪ex",
+    "set": "CSVM2cC",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 260,
+    "type": "8",
+    "stage": 1,
+    "weakness": "2",
+    "resistance": "1",
+    "retreat": 2,
+    "prizes": 2,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": "索财灵",
+    "attacks": [
+      {
+        "name": "淘金潮",
+        "text": "将自己手牌中任意数量的基本能量放于弃牌区，造成其张数×50伤害。",
+        "cost": [
+          "8"
+        ],
+        "damage": "50×"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "嘉奖硬币",
+        "text": "在自己的回合可以使用1次。从自己牌库上方抽取1张卡牌。如果这只宝可梦在战斗场上的话，则额外抽取1张卡牌。"
+      }
+    ],
+    "text": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+    "image": "/cards/m2c-007.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/6.png"
+  },
+  {
+    "id": "m2c-008",
+    "number": "008/032",
+    "name": "土龙弟弟",
+    "set": "CSVM2cC",
+    "mark": "G",
+    "kind": "pokemon",
+    "hp": 70,
+    "type": "11",
+    "stage": 0,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 1,
+    "prizes": 1,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": null,
+    "attacks": [
+      {
+        "name": "找朋友",
+        "text": "选择自己牌库中的1张宝可梦，在给对手看过之后，加入手牌。并重洗牌库。",
+        "cost": [
+          "11"
+        ],
+        "damage": ""
+      },
+      {
+        "name": "咬住",
+        "text": "",
+        "cost": [
+          "11",
+          "11",
+          "11"
+        ],
+        "damage": "50"
+      }
+    ],
+    "abilities": [],
+    "text": "",
+    "image": "/cards/m2c-008.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/7.png"
+  },
+  {
+    "id": "m2c-009",
+    "number": "009/032",
+    "name": "土龙节节",
+    "set": "CSVM2cC",
+    "mark": "H",
+    "kind": "pokemon",
+    "hp": 140,
+    "type": "11",
+    "stage": 1,
+    "weakness": "6",
+    "resistance": null,
+    "retreat": 3,
+    "prizes": 1,
+    "tera": false,
+    "ancient": false,
+    "evolvesFrom": "土龙弟弟",
+    "attacks": [
+      {
+        "name": "大地粉碎",
+        "text": "",
+        "cost": [
+          "11",
+          "11",
+          "11"
+        ],
+        "damage": "90"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "逃跑抽取",
+        "text": "在自己的回合可以使用1次。从自己牌库上方抽取3张卡牌。然后，将这只宝可梦，以及放于其身上的所有卡牌，放回牌库并重洗牌库。"
+      }
+    ],
+    "text": "",
+    "image": "/cards/m2c-009.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/8.png"
+  },
+  {
+    "id": "m2c-012",
+    "number": "012/032",
+    "name": "超级能量回收",
+    "set": "CSVM2cC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "这张卡牌，只有将自己的2张手牌放于弃牌区后才可使用。\n\n选择自己弃牌区中最多4张基本能量，在给对手看过之后，加入手牌。（无法选择因为这张卡牌的效果而被放于弃牌区的能量。）|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2c-012.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/11.png"
+  },
+  {
+    "id": "m2c-013",
+    "number": "013/032",
+    "name": "大地容器",
+    "set": "CSVM2cC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "这张卡牌，只有将自己的1张手牌放于弃牌区后才可使用。\n\n选择自己牌库中最多2张基本能量，在给对手看过之后，加入手牌。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2c-013.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/12.png"
+  },
+  {
+    "id": "m2c-014",
+    "number": "014/032",
+    "name": "友好宝芬",
+    "set": "CSVM2cC",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "选择自己牌库中，最多2张HP在「70」及以下的【基础】宝可梦，放于备战区。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2c-014.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/13.png"
+  },
+  {
+    "id": "m2c-015",
+    "number": "015/032",
+    "name": "巢穴球",
+    "set": "CSVM2cC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "选择自己牌库中的1张【基础】宝可梦，放于备战区。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2c-015.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/14.png"
+  },
+  {
+    "id": "m2c-016",
+    "number": "016/032",
+    "name": "高级球",
+    "set": "CSVM2cC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "这张卡牌，只有将自己的2张手牌放于弃牌区后才可使用。\n\n选择自己牌库中的1张宝可梦，在给对手看过之后，加入手牌。并重洗牌库。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2c-016.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/15.png"
+  },
+  {
+    "id": "m2c-018",
+    "number": "018/032",
+    "name": "顶尖捕捉器",
+    "set": "CSVM2cC",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。然后，将自己的战斗宝可梦与备战宝可梦互换。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2c-018.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/17.png"
+  },
+  {
+    "id": "m2c-021",
+    "number": "021/032",
+    "name": "夜间担架",
+    "set": "CSVM2cC",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": false,
+    "text": "选择自己弃牌区中的1张宝可梦或1张基本能量，在给对手看过之后，加入手牌。|在自己的回合可以使用任意张物品卡。",
+    "image": "/cards/m2c-021.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/20.png"
+  },
+  {
+    "id": "m2c-023",
+    "number": "023/032",
+    "name": "招式学习器 进化",
+    "set": "CSVM2cC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": true,
+    "stadium": false,
+    "text": "身上放有这张卡牌的宝可梦，可以使用这张卡牌上的招式。[需要满足使用招式所需能量。]\n放于宝可梦身上的这张卡牌，将在自己的回合结束时被放于弃牌区。|● 进化|选择自己最多2只备战宝可梦，从自己牌库中选择从该宝可梦进化而来的卡牌各1张，各放于其身上进行进化。并重洗牌库。|在自己的回合可以将任意张宝可梦道具卡，放于自己的宝可梦身上。每只宝可梦身上只可以放1张宝可梦道具卡，并保持附加状态。",
+    "image": "/cards/m2c-023.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/22.png"
+  },
+  {
+    "id": "m2c-024",
+    "number": "024/032",
+    "name": "暗码迷的解读",
+    "set": "CSVM2cC",
+    "mark": "H",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "stadium": false,
+    "text": "选择自己牌库中任意2张卡牌。将剩余的牌库重洗，将选择的卡牌以任意顺序重新排列，放回牌库上方。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/m2c-024.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/23.png"
+  },
+  {
+    "id": "m2c-026",
+    "number": "026/032",
+    "name": "奇树",
+    "set": "CSVM2cC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "stadium": false,
+    "text": "双方玩家，各将自己所有的手牌反面朝上重洗，放回牌库下方。然后，各从牌库上方抽取与自己剩余奖赏卡张数相同数量的卡牌。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/m2c-026.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/25.png"
+  },
+  {
+    "id": "m2c-028",
+    "number": "028/032",
+    "name": "派帕",
+    "set": "CSVM2cC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "stadium": false,
+    "text": "选择自己牌库中「物品」和「宝可梦道具」各1张，在给对手看过之后，加入手牌。并重洗牌库。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/m2c-028.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/27.png"
+  },
+  {
+    "id": "m2c-029",
+    "number": "029/032",
+    "name": "老大的指令",
+    "set": "CSVM2cC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": true,
+    "tool": false,
+    "stadium": false,
+    "text": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。|在自己的回合只可以使用1张支援者卡。",
+    "image": "/cards/m2c-029.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/28.png"
+  },
+  {
+    "id": "m2c-031",
+    "number": "031/032",
+    "name": "深钵镇",
+    "set": "CSVM2cC",
+    "mark": "G",
+    "kind": "trainer",
+    "supporter": false,
+    "tool": false,
+    "stadium": true,
+    "text": "双方玩家，每次在自己的回合有1次机会，可选择自己牌库中的1张【基础】宝可梦（除「拥有规则的宝可梦」外），放于备战区。并重洗牌库。|在自己的回合，可以将1张竞技场卡放于战斗场旁。如果有别的竞技场卡被放于场上的话，则将此卡放于弃牌区。无法将同名的竞技场卡放于场上。",
+    "image": "/cards/m2c-031.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/495/30.png"
+  },
+  {
+    "id": "m2c-MET",
+    "number": "MET",
+    "name": "基本钢能量",
+    "set": "CSVH6pC",
+    "mark": "G",
+    "kind": "energy",
+    "type": "8",
+    "special": false,
+    "text": "",
+    "image": "/cards/m2c-MET.png",
+    "sourceImage": "https://raw.githubusercontent.com/duanxr/PTCG-CHS-Datasets/c3b6ac6ef803aad9d60e44d058359addf3a20883/img/528/11.png"
+  }
+]

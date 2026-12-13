@@ -1,0 +1,970 @@
+{
+  "schemaVersion": 1,
+  "decks": [
+    {
+      "name": "竹兰的烈咬陆鲨 · #676611",
+      "entries": [
+        {
+          "id": "CSV6C-114",
+          "quantity": 1
+        },
+        {
+          "id": "CSV10C-111",
+          "quantity": 4
+        },
+        {
+          "id": "CSV10C-112",
+          "quantity": 4
+        },
+        {
+          "id": "CSV9.5C-004",
+          "quantity": 1
+        },
+        {
+          "id": "CSV10C-005",
+          "quantity": 2
+        },
+        {
+          "id": "CSV10C-138",
+          "quantity": 1
+        },
+        {
+          "id": "CSV8C-183",
+          "quantity": 2
+        },
+        {
+          "id": "CSV5C-119",
+          "quantity": 2
+        },
+        {
+          "id": "CSVE1C-DAR",
+          "quantity": 3
+        },
+        {
+          "id": "CSV1C-127",
+          "quantity": 2
+        },
+        {
+          "id": "CSV1C-123",
+          "quantity": 4
+        },
+        {
+          "id": "CSV8C-094",
+          "quantity": 2
+        },
+        {
+          "id": "CSV10C-004",
+          "quantity": 2
+        },
+        {
+          "id": "30THDC-039",
+          "quantity": 3
+        },
+        {
+          "id": "CSV10C-219",
+          "quantity": 2
+        },
+        {
+          "id": "CSVE1C-FIG",
+          "quantity": 4
+        },
+        {
+          "id": "CSV10C-200",
+          "quantity": 3
+        },
+        {
+          "id": "CSV3C-123",
+          "quantity": 3
+        },
+        {
+          "id": "30THC-102",
+          "quantity": 1
+        },
+        {
+          "id": "CSV10C-113",
+          "quantity": 3
+        },
+        {
+          "id": "CSV2C-127",
+          "quantity": 1
+        },
+        {
+          "id": "CSV1C-109",
+          "quantity": 1
+        },
+        {
+          "id": "30THDC-040",
+          "quantity": 1
+        },
+        {
+          "id": "CSVH1C-035",
+          "quantity": 1
+        },
+        {
+          "id": "CSV8C-176",
+          "quantity": 1
+        },
+        {
+          "id": "CSV7C-177",
+          "quantity": 3
+        },
+        {
+          "id": "CSV9C-196",
+          "quantity": 2
+        },
+        {
+          "id": "CSV10C-212",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "多龙巴鲁托 黑夜魔灵 · #710148",
+      "entries": [
+        {
+          "id": "CSV6C-114",
+          "quantity": 2
+        },
+        {
+          "id": "CSVE1C-FIR",
+          "quantity": 4
+        },
+        {
+          "id": "CSV9.5C-004",
+          "quantity": 2
+        },
+        {
+          "id": "CSV8C-083",
+          "quantity": 1
+        },
+        {
+          "id": "CSV8C-183",
+          "quantity": 1
+        },
+        {
+          "id": "CSVE1C-PSY",
+          "quantity": 3
+        },
+        {
+          "id": "CSVE1C-DAR",
+          "quantity": 2
+        },
+        {
+          "id": "CSV8C-158",
+          "quantity": 4
+        },
+        {
+          "id": "CSV8C-203",
+          "quantity": 1
+        },
+        {
+          "id": "CSV5C-022",
+          "quantity": 1
+        },
+        {
+          "id": "CSV8C-159",
+          "quantity": 3
+        },
+        {
+          "id": "CSV8C-094",
+          "quantity": 1
+        },
+        {
+          "id": "CSV1C-079",
+          "quantity": 1
+        },
+        {
+          "id": "30THDC-039",
+          "quantity": 2
+        },
+        {
+          "id": "CSV10C-219",
+          "quantity": 1
+        },
+        {
+          "id": "30THC-101",
+          "quantity": 2
+        },
+        {
+          "id": "CSV8C-135",
+          "quantity": 1
+        },
+        {
+          "id": "CSV8C-082",
+          "quantity": 2
+        },
+        {
+          "id": "CSV1C-121",
+          "quantity": 1
+        },
+        {
+          "id": "CSV3C-123",
+          "quantity": 3
+        },
+        {
+          "id": "30THC-102",
+          "quantity": 4
+        },
+        {
+          "id": "CSV1C-109",
+          "quantity": 1
+        },
+        {
+          "id": "CSV8C-081",
+          "quantity": 2
+        },
+        {
+          "id": "CSV8C-173",
+          "quantity": 1
+        },
+        {
+          "id": "30THDC-040",
+          "quantity": 4
+        },
+        {
+          "id": "CSV8C-157",
+          "quantity": 4
+        },
+        {
+          "id": "CSV7C-177",
+          "quantity": 4
+        },
+        {
+          "id": "CSV9C-196",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "CSV10C-219",
+      "setCode": "CSV10C",
+      "number": "219",
+      "name": "火箭队的监视塔",
+      "language": "zh-CN",
+      "category": "Stadium",
+      "rarity": "U",
+      "description": "将双方场上所有【无】宝可梦的特性全部消除。",
+      "image": "https://tcg.mik.moe/static/img/CSV10C/219.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV10C/219",
+      "fetchedAt": "2026-10-26T05:00:19.210Z",
+      "regulationMark": "I",
+      "regulationCheckedAt": "2026-11-04T08:49:36.313Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV10C/219"
+    },
+    {
+      "id": "30THC-101",
+      "setCode": "30thC",
+      "number": "101",
+      "name": "高级球",
+      "language": "zh-CN",
+      "category": "Item",
+      "rarity": "C",
+      "description": "只有将自己的2张手牌放于弃牌区后才可以使用这张卡牌。\n\n选择自己牌库中的1张宝可梦，在给对手看过之后加入手牌。并重洗牌库。",
+      "image": "https://tcg.mik.moe/static/img/30thC/101.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/30thC/101",
+      "fetchedAt": "2026-10-26T05:26:04.854Z",
+      "regulationMark": "I",
+      "regulationCheckedAt": "2026-11-04T08:50:04.036Z",
+      "regulationSource": "https://tcg.mik.moe/cards/30thC/101"
+    },
+    {
+      "id": "CSV8C-094",
+      "setCode": "CSV8C",
+      "number": "094",
+      "name": "愿增猿",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "R",
+      "description": "特性: 亢奋脑力\n如果这只宝可梦身上附着了【恶】能量的话，则在自己的回合可以使用1次。选择自己场上1只宝可梦身上放置的最多3个伤害指示物，转放于对手场上1只宝可梦身上。\n\n【超】【无】 精神幻觉 60\n令对手的战斗宝可梦陷入【混乱】状态。\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV8C/094.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV8C/094",
+      "fetchedAt": "2026-10-26T05:13:58.430Z",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-04T08:50:14.873Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV8C/094"
+    },
+    {
+      "id": "CSV9.5C-004",
+      "setCode": "CSV9.5C",
+      "number": "004",
+      "name": "含羞苞",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "C",
+      "description": "【0】 痒痒花粉 10\n在下一个对手的回合，对手无法从手牌使出物品。\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV9.5C/004.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV9.5C/004",
+      "fetchedAt": "2026-10-26T05:14:05.448Z",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-04T08:50:21.968Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV9.5C/004"
+    },
+    {
+      "id": "CSV1C-123",
+      "setCode": "CSV1C",
+      "number": "123",
+      "name": "派帕",
+      "language": "zh-CN",
+      "category": "Supporter",
+      "rarity": "U",
+      "description": "选择自己牌库中「物品」和「宝可梦道具」各1张，在给对手看过之后，加入手牌。并重洗牌库。",
+      "image": "https://tcg.mik.moe/static/img/CSV1C/123.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV1C/123",
+      "fetchedAt": "2026-10-26T05:14:09.082Z",
+      "regulationMark": "G",
+      "regulationCheckedAt": "2026-11-04T08:50:25.562Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV1C/123"
+    },
+    {
+      "id": "CSV3C-123",
+      "setCode": "CSV3C",
+      "number": "123",
+      "name": "奇树",
+      "language": "zh-CN",
+      "category": "Supporter",
+      "rarity": "U",
+      "description": "双方玩家，各将自己所有的手牌反面朝上重洗，放回牌库下方。然后，各从牌库上方抽取与自己剩余奖赏卡张数相同数量的卡牌。",
+      "image": "https://tcg.mik.moe/static/img/CSV3C/123.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV3C/123",
+      "fetchedAt": "2026-10-26T05:14:10.289Z",
+      "regulationMark": "G",
+      "regulationCheckedAt": "2026-11-04T08:50:26.771Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV3C/123"
+    },
+    {
+      "id": "30THDC-040",
+      "setCode": "30thDC",
+      "number": "040",
+      "name": "莉莉艾的决心",
+      "language": "zh-CN",
+      "category": "Supporter",
+      "rarity": "无标记",
+      "description": "将自己的手牌全部放回牌库并重洗牌库。然后，从牌库上方抽取6张卡牌。如果自己的剩余奖赏卡张数为6张的话，则抽取的张数变为8张。",
+      "image": "https://tcg.mik.moe/static/img/30thDC/040.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/30thDC/040",
+      "fetchedAt": "2026-10-26T05:14:11.488Z",
+      "regulationMark": "I",
+      "regulationCheckedAt": "2026-11-04T08:50:27.984Z",
+      "regulationSource": "https://tcg.mik.moe/cards/30thDC/040"
+    },
+    {
+      "id": "30THDC-039",
+      "setCode": "30thDC",
+      "number": "039",
+      "name": "老大的指令",
+      "language": "zh-CN",
+      "category": "Supporter",
+      "rarity": "无标记",
+      "description": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。",
+      "image": "https://tcg.mik.moe/static/img/30thDC/039.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/30thDC/039",
+      "fetchedAt": "2026-10-26T05:14:12.713Z",
+      "regulationMark": "I",
+      "regulationCheckedAt": "2026-11-04T08:50:29.174Z",
+      "regulationSource": "https://tcg.mik.moe/cards/30thDC/039"
+    },
+    {
+      "id": "30THC-102",
+      "setCode": "30thC",
+      "number": "102",
+      "name": "宝可平板",
+      "language": "zh-CN",
+      "category": "Item",
+      "rarity": "C",
+      "description": "选择自己牌库中的1张宝可梦（除「拥有规则的宝可梦」外），在给对手看过之后加入手牌。并重洗牌库。",
+      "image": "https://tcg.mik.moe/static/img/30thC/102.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/30thC/102",
+      "fetchedAt": "2026-10-26T05:14:14.029Z",
+      "regulationMark": "J",
+      "regulationCheckedAt": "2026-11-04T08:50:30.369Z",
+      "regulationSource": "https://tcg.mik.moe/cards/30thC/102"
+    },
+    {
+      "id": "CSV6C-114",
+      "setCode": "CSV6C",
+      "number": "114",
+      "name": "反击捕捉器",
+      "language": "zh-CN",
+      "category": "Item",
+      "rarity": "U",
+      "description": "这张卡牌，只有在自己的剩余奖赏卡张数，比对手的剩余奖赏卡张数多时才可使用。\n\n选择对手的1只备战宝可梦，将其与战斗宝可梦互换。",
+      "image": "https://tcg.mik.moe/static/img/CSV6C/114.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV6C/114",
+      "fetchedAt": "2026-10-26T05:14:15.123Z",
+      "regulationMark": "G",
+      "regulationCheckedAt": "2026-11-04T08:50:31.675Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV6C/114"
+    },
+    {
+      "id": "CSV8C-183",
+      "setCode": "CSV8C",
+      "number": "183",
+      "name": "夜间担架",
+      "language": "zh-CN",
+      "category": "Item",
+      "rarity": "U",
+      "description": "选择自己弃牌区中的1张宝可梦或1张基本能量，在给对手看过之后，加入手牌。",
+      "image": "https://tcg.mik.moe/static/img/CSV8C/183.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV8C/183",
+      "fetchedAt": "2026-10-26T05:14:16.561Z",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-04T08:50:32.786Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV8C/183"
+    },
+    {
+      "id": "CSV1C-109",
+      "setCode": "CSV1C",
+      "number": "109",
+      "name": "厉害钓竿",
+      "language": "zh-CN",
+      "category": "Item",
+      "rarity": "U",
+      "description": "选择自己弃牌区中的宝可梦和基本能量合计最多3张，在给对手看过之后，放回牌库并重洗牌库。",
+      "image": "https://tcg.mik.moe/static/img/CSV1C/109.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV1C/109",
+      "fetchedAt": "2026-10-26T05:14:17.658Z",
+      "regulationMark": "G",
+      "regulationCheckedAt": "2026-11-04T08:50:33.977Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV1C/109"
+    },
+    {
+      "id": "CSV8C-176",
+      "setCode": "CSV8C",
+      "number": "176",
+      "name": "秘密箱",
+      "language": "zh-CN",
+      "category": "Item",
+      "rarity": "ACE",
+      "description": "这张卡牌，只有将自己的3张手牌放于弃牌区后才可使用。\n \n选择自己牌库中「物品」「宝可梦道具」「支援者」「竞技场」各1张，在给对手看过之后，加入手牌。并重洗牌库。",
+      "image": "https://tcg.mik.moe/static/img/CSV8C/176.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV8C/176",
+      "fetchedAt": "2026-10-26T05:14:18.748Z",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-04T08:50:35.303Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV8C/176"
+    },
+    {
+      "id": "CSVH1C-035",
+      "setCode": "CSVH1C",
+      "number": "035",
+      "name": "能量输送",
+      "language": "zh-CN",
+      "category": "Item",
+      "rarity": "无标记",
+      "description": "选择自己牌库中的1张基本能量，在给对手看过之后，加入手牌。并重洗牌库。",
+      "image": "https://tcg.mik.moe/static/img/CSVH1C/035.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSVH1C/035",
+      "fetchedAt": "2026-10-26T05:14:19.965Z",
+      "regulationMark": "G",
+      "regulationCheckedAt": "2026-11-04T08:50:36.378Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSVH1C/035"
+    },
+    {
+      "id": "CSV7C-177",
+      "setCode": "CSV7C",
+      "number": "177",
+      "name": "友好宝芬",
+      "language": "zh-CN",
+      "category": "Item",
+      "rarity": "U",
+      "description": "选择自己牌库中，最多2张HP在「70」及以下的【基础】宝可梦，放于备战区。并重洗牌库。",
+      "image": "https://tcg.mik.moe/static/img/CSV7C/177.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV7C/177",
+      "fetchedAt": "2026-10-26T05:14:23.604Z",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-04T08:50:40.002Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV7C/177"
+    },
+    {
+      "id": "CSV2C-127",
+      "setCode": "CSV2C",
+      "number": "127",
+      "name": "深钵镇",
+      "language": "zh-CN",
+      "category": "Stadium",
+      "rarity": "U",
+      "description": "双方玩家，每次在自己的回合有1次机会，可选择自己牌库中的1张【基础】宝可梦（除「拥有规则的宝可梦」外），放于备战区。并重洗牌库。",
+      "image": "https://tcg.mik.moe/static/img/CSV2C/127.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV2C/127",
+      "fetchedAt": "2026-10-26T05:14:26.026Z",
+      "regulationMark": "G",
+      "regulationCheckedAt": "2026-11-04T08:50:42.486Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV2C/127"
+    },
+    {
+      "id": "CSV5C-119",
+      "setCode": "CSV5C",
+      "number": "119",
+      "name": "招式学习器 进化",
+      "language": "zh-CN",
+      "category": "Tool",
+      "rarity": "U",
+      "description": "身上放有这张卡牌的宝可梦，可以使用这张卡牌上的招式。[需要满足使用招式所需能量。]\n放于宝可梦身上的这张卡牌，将在自己的回合结束时被放于弃牌区。\n\n【无】 进化\n选择自己最多2只备战宝可梦，从自己牌库中选择从该宝可梦进化而来的卡牌各1张，各放于其身上进行进化。并重洗牌库。",
+      "image": "https://tcg.mik.moe/static/img/CSV5C/119.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV5C/119",
+      "fetchedAt": "2026-10-26T05:14:29.664Z",
+      "regulationMark": "G",
+      "regulationCheckedAt": "2026-11-04T08:50:45.970Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV5C/119"
+    },
+    {
+      "id": "CSVE1C-DAR",
+      "setCode": "CSVE1C",
+      "number": "DAR",
+      "name": "基本恶能量",
+      "language": "zh-CN",
+      "category": "Basic Energy",
+      "rarity": "无标记",
+      "description": "",
+      "image": "https://tcg.mik.moe/static/img/CSVE1C/DAR.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSVE1C/DAR",
+      "fetchedAt": "2026-10-26T05:14:32.208Z",
+      "regulationMark": null,
+      "regulationCheckedAt": "2026-11-04T08:50:48.387Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSVE1C/DAR"
+    },
+    {
+      "id": "CSV8C-157",
+      "setCode": "CSV8C",
+      "number": "157",
+      "name": "多龙梅西亚",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "C",
+      "description": "【超】 小哀怨 10\n\n\n【火】【超】 咬住 40\n\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV8C/157.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV8C/157",
+      "fetchedAt": "2026-11-01T03:13:24.806Z",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-04T08:50:49.605Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV8C/157"
+    },
+    {
+      "id": "CSV8C-158",
+      "setCode": "CSV8C",
+      "number": "158",
+      "name": "多龙奇",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "C",
+      "description": "特性: 侦察指令\n在自己的回合可以使用1次。查看自己牌库上方2张卡牌，选择其中1张卡牌，加入手牌。将剩余的卡牌，放回牌库下方。\n\n【火】【超】 龙之头击 70\n\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV8C/158.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV8C/158",
+      "fetchedAt": "2026-11-01T03:13:27.183Z",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-04T08:50:50.788Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV8C/158"
+    },
+    {
+      "id": "CSV8C-159",
+      "setCode": "CSV8C",
+      "number": "159",
+      "name": "多龙巴鲁托ex",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "RR",
+      "description": "【无】 喷射头击 70\n\n\n【火】【超】 幻影潜袭 200\n将6个伤害指示物，以任意方式放置于对手的备战宝可梦身上。\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV8C/159.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV8C/159",
+      "fetchedAt": "2026-11-01T03:13:30.234Z",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-04T08:50:53.292Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV8C/159"
+    },
+    {
+      "id": "CSVE1C-PSY",
+      "setCode": "CSVE1C",
+      "number": "PSY",
+      "name": "基本超能量",
+      "language": "zh-CN",
+      "category": "Basic Energy",
+      "rarity": "无标记",
+      "description": "",
+      "image": "https://tcg.mik.moe/static/img/CSVE1C/PSY.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSVE1C/PSY",
+      "fetchedAt": "2026-11-01T05:49:54.372Z",
+      "regulationMark": null,
+      "regulationCheckedAt": "2026-11-04T08:50:54.420Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSVE1C/PSY"
+    },
+    {
+      "id": "CSVE1C-FIR",
+      "setCode": "CSVE1C",
+      "number": "FIR",
+      "name": "基本火能量",
+      "language": "zh-CN",
+      "category": "Basic Energy",
+      "rarity": "无标记",
+      "description": "",
+      "image": "https://tcg.mik.moe/static/img/CSVE1C/FIR.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSVE1C/FIR",
+      "fetchedAt": "2026-11-01T05:49:54.931Z",
+      "regulationMark": null,
+      "regulationCheckedAt": "2026-11-04T08:50:55.776Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSVE1C/FIR"
+    },
+    {
+      "id": "CSV9C-196",
+      "setCode": "CSV9C",
+      "number": "196",
+      "name": "赤松",
+      "language": "zh-CN",
+      "category": "Supporter",
+      "rarity": "U",
+      "description": "选择自己牌库中，属性各不相同的基本能量最多2张，在给对手看过之后，将其中1张加入手牌，将剩余的能量附着于自己的宝可梦身上。并重洗牌库。",
+      "image": "https://tcg.mik.moe/static/img/CSV9C/196.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV9C/196",
+      "fetchedAt": "2026-10-26T05:29:35.240Z",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-04T08:50:56.819Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV9C/196"
+    },
+    {
+      "id": "CSV8C-135",
+      "setCode": "CSV8C",
+      "number": "135",
+      "name": "吉雉鸡ex",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "RR",
+      "description": "特性: 化危为吉\n在上一个对手的回合，如果自己的宝可梦【昏厥】的话，则在自己的回合可以使用1次。从自己牌库上方抽取3张卡牌。在这个回合，如果已经使用了其他的「化危为吉」的话，则无法使用这个特性。\n\n【无】【无】【无】 残忍箭矢 \n给对手的1只宝可梦，造成100伤害。[备战宝可梦不计算弱点、抗性。]\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV8C/135.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV8C/135",
+      "fetchedAt": "2026-10-26T05:25:57.567Z",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-04T08:50:58.040Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV8C/135"
+    },
+    {
+      "id": "CSV8C-203",
+      "setCode": "CSV8C",
+      "number": "203",
+      "name": "阻碍之塔",
+      "language": "zh-CN",
+      "category": "Stadium",
+      "rarity": "U",
+      "description": "双方所有宝可梦身上放有的「宝可梦道具」的效果，全部消除。",
+      "image": "https://tcg.mik.moe/static/img/CSV8C/203.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV8C/203",
+      "fetchedAt": "2026-10-26T05:29:20.739Z",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-04T08:50:59.194Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV8C/203"
+    },
+    {
+      "id": "CSV8C-173",
+      "setCode": "CSV8C",
+      "number": "173",
+      "name": "不公印章",
+      "language": "zh-CN",
+      "category": "Item",
+      "rarity": "ACE",
+      "description": "这张卡牌，只有在上一个对手的回合，自己的宝可梦【昏厥】时才可使用。\n\n双方玩家，各将所有手牌放回牌库并重洗牌库。然后，自己从牌库上方抽取5张卡牌，对手从牌库上方抽取2张卡牌。",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-05T16:18:31.490Z",
+      "image": "https://tcg.mik.moe/static/img/CSV8C/173.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV8C/173",
+      "fetchedAt": "2026-11-05T16:18:31.490Z"
+    },
+    {
+      "id": "CSV1C-079",
+      "setCode": "CSV1C",
+      "number": "079",
+      "name": "摔角鹰人",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "R",
+      "description": "特性: 飞身入场\n在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。给对手的2只备战宝可梦身上，各放置1个伤害指示物。\n\n【斗】【无】【无】 翅膀攻击 70\n\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV1C/079.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV1C/079",
+      "fetchedAt": "2026-11-01T03:13:36.582Z",
+      "regulationMark": "G",
+      "regulationCheckedAt": "2026-11-04T08:51:01.691Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV1C/079"
+    },
+    {
+      "id": "CSV1C-127",
+      "setCode": "CSV1C",
+      "number": "127",
+      "name": "夜光能量",
+      "language": "zh-CN",
+      "category": "Special Energy",
+      "rarity": "U",
+      "description": "只要这张卡牌，被附着于宝可梦身上，就被视作1个所有属性的能量。\n\n如果身上附着了这张卡牌宝可梦，身上附着了除这张卡牌以外的特殊能量的话，则这张卡牌被视作1个【无】能量。",
+      "image": "https://tcg.mik.moe/static/img/CSV1C/127.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV1C/127",
+      "fetchedAt": "2026-11-01T03:13:38.985Z",
+      "regulationMark": "G",
+      "regulationCheckedAt": "2026-11-04T08:51:02.882Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV1C/127"
+    },
+    {
+      "id": "CSV8C-081",
+      "setCode": "CSV8C",
+      "number": "081",
+      "name": "夜巡灵",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "C",
+      "description": "【超】 渡魂 \n选择自己弃牌区中最多3张「夜巡灵」，放于备战区。\n\n【超】【超】 喃喃自语 30\n\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV8C/081.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV8C/081",
+      "fetchedAt": "2026-11-01T03:13:41.563Z",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-04T08:51:08.940Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV8C/081"
+    },
+    {
+      "id": "CSV8C-082",
+      "setCode": "CSV8C",
+      "number": "082",
+      "name": "彷徨夜灵",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "C",
+      "description": "特性: 咒怨炸弹\n在自己的回合可以使用1次，如果使用了，则令这只宝可梦【昏厥】。给对手的1只宝可梦身上，放置5个伤害指示物。\n\n【超】【超】 磷火 50\n\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV8C/082.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV8C/082",
+      "fetchedAt": "2026-11-01T03:13:43.788Z",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-04T08:51:11.221Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV8C/082"
+    },
+    {
+      "id": "CSV1C-121",
+      "setCode": "CSV1C",
+      "number": "121",
+      "name": "博士的研究",
+      "language": "zh-CN",
+      "category": "Supporter",
+      "rarity": "R",
+      "description": "将自己的手牌全部放于弃牌区，从牌库上方抽取7张卡牌。",
+      "image": "https://tcg.mik.moe/static/img/CSV1C/121.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV1C/121",
+      "fetchedAt": "2026-10-26T05:26:03.739Z",
+      "regulationMark": "G",
+      "regulationCheckedAt": "2026-11-04T08:51:30.454Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV1C/121"
+    },
+    {
+      "id": "CSV8C-083",
+      "setCode": "CSV8C",
+      "number": "083",
+      "name": "黑夜魔灵",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "R",
+      "description": "特性: 咒怨炸弹\n在自己的回合可以使用1次，如果使用了，则令这只宝可梦【昏厥】。给对手的1只宝可梦身上，放置13个伤害指示物。\n\n【超】【超】【无】 影子束缚 150\n在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV8C/083.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV8C/083",
+      "fetchedAt": "2026-11-01T03:13:48.597Z",
+      "regulationMark": "H",
+      "regulationCheckedAt": "2026-11-04T08:53:19.741Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV8C/083"
+    },
+    {
+      "id": "CSVE1C-FIG",
+      "setCode": "CSVE1C",
+      "number": "FIG",
+      "name": "基本斗能量",
+      "language": "zh-CN",
+      "category": "Basic Energy",
+      "rarity": "无标记",
+      "description": "",
+      "image": "https://tcg.mik.moe/static/img/CSVE1C/FIG.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSVE1C/FIG",
+      "fetchedAt": "2026-10-26T05:29:29.212Z",
+      "regulationMark": null,
+      "regulationCheckedAt": "2026-11-04T08:53:35.348Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSVE1C/FIG"
+    },
+    {
+      "id": "CSV10C-200",
+      "setCode": "CSV10C",
+      "number": "200",
+      "name": "竹兰的力量负重",
+      "language": "zh-CN",
+      "category": "Tool",
+      "rarity": "U",
+      "description": "身上放有这张卡牌的「竹兰的宝可梦」的最大HP「+70」。",
+      "image": "https://tcg.mik.moe/static/img/CSV10C/200.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV10C/200",
+      "fetchedAt": "2026-10-27T17:20:01.535Z",
+      "regulationMark": "I",
+      "regulationCheckedAt": "2026-11-04T08:55:12.643Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV10C/200"
+    },
+    {
+      "id": "CSV10C-212",
+      "setCode": "CSV10C",
+      "number": "212",
+      "name": "火箭队的拉姆达",
+      "language": "zh-CN",
+      "category": "Supporter",
+      "rarity": "U",
+      "description": "选择自己牌库中的1张训练家，在给对手看过之后加入手牌。并重洗牌库。",
+      "image": "https://tcg.mik.moe/static/img/CSV10C/212.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV10C/212",
+      "fetchedAt": "2026-10-27T17:21:05.004Z",
+      "regulationMark": "I",
+      "regulationCheckedAt": "2026-11-04T08:55:19.976Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV10C/212"
+    },
+    {
+      "id": "CSV10C-111",
+      "setCode": "CSV10C",
+      "number": "111",
+      "name": "竹兰的圆陆鲨",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "C",
+      "description": "【斗】 岩石投射 20\n这个招式的伤害不计算抗性。\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV10C/111.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV10C/111",
+      "fetchedAt": "2026-11-03T19:14:45.767Z",
+      "regulationMark": "I",
+      "regulationCheckedAt": "2026-11-04T08:55:25.948Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV10C/111"
+    },
+    {
+      "id": "CSV10C-112",
+      "setCode": "CSV10C",
+      "number": "112",
+      "name": "竹兰的尖牙陆鲨",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "C",
+      "description": "特性: 王者呼声\n在自己的回合可以使用1次。选择自己牌库中的1张「竹兰的宝可梦」，在给对手看过之后加入手牌。并重洗牌库。\n\n【斗】 龙切 40\n\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV10C/112.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV10C/112",
+      "fetchedAt": "2026-11-03T19:14:46.772Z",
+      "regulationMark": "I",
+      "regulationCheckedAt": "2026-11-04T08:55:27.051Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV10C/112"
+    },
+    {
+      "id": "CSV10C-005",
+      "setCode": "CSV10C",
+      "number": "005",
+      "name": "竹兰的罗丝雷朵",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "R",
+      "description": "特性: 荣耀声援\n只要这只宝可梦在场上，自己「竹兰的宝可梦」所使用的招式给对手战斗宝可梦造成的伤害「+30」。\n\n【草】【无】【无】 绿叶舞步 80\n\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV10C/005.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV10C/005",
+      "fetchedAt": "2026-10-27T18:50:07.019Z",
+      "regulationMark": "I",
+      "regulationCheckedAt": "2026-11-04T08:55:28.246Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV10C/005"
+    },
+    {
+      "id": "CSV10C-138",
+      "setCode": "CSV10C",
+      "number": "138",
+      "name": "竹兰的花岩怪",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "U",
+      "description": "【无】 愤怒咒术 10×\n造成自己备战区中所有「竹兰的宝可梦」身上放置的伤害指示物数量×10伤害。这个招式的伤害不计算弱点。\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV10C/138.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV10C/138",
+      "fetchedAt": "2026-10-27T19:03:12.327Z",
+      "regulationMark": "I",
+      "regulationCheckedAt": "2026-11-04T08:55:29.569Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV10C/138"
+    },
+    {
+      "id": "CSV10C-004",
+      "setCode": "CSV10C",
+      "number": "004",
+      "name": "竹兰的毒蔷薇",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "C",
+      "description": "【无】 针刺 20\n\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV10C/004.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV10C/004",
+      "fetchedAt": "2026-10-27T18:50:05.828Z",
+      "regulationMark": "I",
+      "regulationCheckedAt": "2026-11-04T08:55:30.920Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV10C/004"
+    },
+    {
+      "id": "CSV10C-113",
+      "setCode": "CSV10C",
+      "number": "113",
+      "name": "竹兰的烈咬陆鲨ex",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "RR",
+      "description": "【斗】 螺旋俯冲 100\n若希望，可以从牌库上方抽取卡牌，直到自己的手牌变为6张为止。\n\n【斗】【斗】 龙之爆破 260\n将这只宝可梦身上附着的能量全部放于弃牌区。\n\n",
+      "image": "https://tcg.mik.moe/static/img/CSV10C/113.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV10C/113",
+      "fetchedAt": "2026-10-27T19:06:36.907Z",
+      "regulationMark": "I",
+      "regulationCheckedAt": "2026-11-04T08:55:32.257Z",
+      "regulationSource": "https://tcg.mik.moe/cards/CSV10C/113"
+    },
+    {
+      "id": "CSV5C-022",
+      "setCode": "CSV5C",
+      "number": "022",
+      "name": "古玉鱼",
+      "language": "zh-CN",
+      "category": "Pokemon",
+      "rarity": "R",
+      "description": "【火】 闪焰生成 \n选择自己弃牌区中最多2张「基本【火】能量」，附着于自己的1只宝可梦身上。\n\n【火】【火】 嫉妒业火 50+\n在上一个对手的回合，如果因为招式的伤害，而导致自己的宝可梦【昏厥】的话，则追加造成90伤害。\n\n",
+      "regulationMark": "G",
+      "regulationCheckedAt": "2026-11-05T16:18:34.039Z",
+      "image": "https://tcg.mik.moe/static/img/CSV5C/022.png",
+      "source": "https://tcg.mik.moe",
+      "sourceUrl": "https://tcg.mik.moe/cards/CSV5C/022",
+      "fetchedAt": "2026-11-05T16:18:34.039Z"
+    }
+  ]
+}
