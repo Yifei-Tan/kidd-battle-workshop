@@ -544,7 +544,7 @@ function App() {
         <a className="brand" href="#" onClick={(e) => e.preventDefault()}>
           <Mark />
           <span>
-            朋友牌桌<small>POKÉMON CARD CLUB</small>
+            kidd的对战工坊<small>KIDD BATTLE WORKSHOP</small>
           </span>
         </a>
         <div className="header-right">
@@ -1189,7 +1189,7 @@ function App() {
         </main>
       )}
       <footer>
-        <span>朋友牌桌 · 局域网友谊赛</span>
+        <span>kidd的对战工坊 · 局域网友谊赛</span>
         <span>标准对战流程 / 60 张卡组</span>
       </footer>
       {manualOpen && <GameManual onClose={() => setManualOpen(false)} />}

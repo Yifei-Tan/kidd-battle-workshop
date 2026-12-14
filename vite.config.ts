@@ -1,6 +1,9 @@
+import { realpathSync } from "node:fs";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 export default defineConfig({
+  // Use the same physical root as Rollup when launched via a Windows junction.
+  root: realpathSync(import.meta.dirname),
   plugins: [react()],
   server: {
     host: "0.0.0.0",

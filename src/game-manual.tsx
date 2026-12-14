@@ -27,7 +27,7 @@ export function GameManual({ onClose }: { onClose: () => void }) {
     >
       <header className="manual-header">
         <div>
-          <span className="eyebrow">朋友牌桌 · 新手指南</span>
+          <span className="eyebrow">kidd的对战工坊 · 新手指南</span>
           <h2 id="manual-title">玩法说明书</h2>
         </div>
         <button type="button" aria-label="关闭玩法说明书" onClick={onClose}>

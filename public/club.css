@@ -67,8 +67,9 @@ body[data-auth] .header-tools {
 }
 body[data-auth] .brand {
   color: var(--heading);
-  font-size: 20px;
-  letter-spacing: 2px;
+  font-size: 16px;
+  letter-spacing: 0;
+  white-space: nowrap;
 }
 body[data-auth] .brand-icon {
   border: 2px solid;

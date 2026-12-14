@@ -2,7 +2,7 @@ import ruleIds from "../shared/ai-supported-cards.json";
 import Fastify from "fastify";
 import fastifyStatic from "@fastify/static";
 import { Server } from "socket.io";
-import { existsSync } from "node:fs";
+import { existsSync, realpathSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { networkInterfaces } from "node:os";
@@ -29,13 +29,8 @@ export async function startServer({
   const app = Fastify({ logger: false, bodyLimit: 16384 });
   const binderPath = resolve("binder/server.mjs");
   const { createBinder } = await import(pathToFileURL(binderPath).href);
-  const original = resolve("../卡匣/data");
   let binder: ReturnType<typeof createBinder>;
-  const binderData =
-    process.env.PTCG_DATA_DIR ||
-    (existsSync(resolve(original, "accounts.sqlite"))
-      ? original
-      : resolve("data/binder"));
+  const binderData = process.env.PTCG_DATA_DIR || resolve("data/binder");
   app.addHook("onClose", async () => binder?.close());
   app.addHook("onRequest", async (request, reply) => {
     if (!request.url.startsWith("/binder/")) return;
@@ -239,12 +234,13 @@ export async function startServer({
 }
 if (
   process.argv[1] &&
-  resolve(process.argv[1]) === fileURLToPath(import.meta.url)
+  existsSync(process.argv[1]) &&
+  realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))
 ) {
   const host = process.argv.includes("--local") ? "127.0.0.1" : "0.0.0.0";
   const server = await startServer({ host });
-  console.log(`PTCG listening: ${host}:${server.port}`);
-  console.log(`Local: http://127.0.0.1:${server.port}`);
+  console.log(`kidd的对战工坊 · 监听地址 ${host}:${server.port}`);
+  console.log(`本机 http://127.0.0.1:${server.port}`);
   const addresses = new Set(
     Object.values(networkInterfaces())
       .flatMap((interfaces) => interfaces ?? [])
@@ -254,7 +250,7 @@ if (
   if (host === "0.0.0.0")
     for (const address of addresses)
       if (/^(?:10\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.)/.test(address))
-        console.log(`LAN: http://${address}:${server.port}`);
+        console.log(`局域网 http://${address}:${server.port}`);
   let stopping = false;
   const stop = () => {
     if (stopping) return;
