@@ -1,0 +1,98 @@
+:root[data-theme="light"] {
+  --page: #f4f4ef;
+  --paper: #fff;
+  --field: #fafbf8;
+  --text: #193342;
+  --heading: #193342;
+  --muted: #63746e;
+  --line: #d6dcd6;
+  --accent: #234c40;
+  --accent-hover: #326451;
+  --on-accent: #fff;
+  --glow: #749785;
+  --highlight: #aa8139;
+}
+:root[data-theme="dark"] {
+  --page: #172420;
+  --paper: #22342e;
+  --field: #192b25;
+  --text: #ecf3ef;
+  --heading: #ecf3ef;
+  --muted: #afc4ba;
+  --line: #405950;
+  --accent: #acd7bd;
+  --accent-hover: #c3e7d1;
+  --on-accent: #12291f;
+  --glow: #88aa98;
+}
+nav.club-nav {
+  display: inline-flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  padding: 4px;
+  margin: 0;
+  gap: 2px;
+  width: fit-content;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+}
+.club-nav a {
+  font:
+    600 14px/20px "Microsoft YaHei",
+    sans-serif;
+  text-decoration: none;
+  padding: 7px 17px;
+  border-radius: 8px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.club-nav a:hover {
+  color: var(--accent);
+}
+.club-nav a[aria-current] {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+body[data-auth] header {
+  gap: 18px;
+  flex-wrap: wrap;
+  height: auto;
+  min-height: 80px;
+  padding: 12px 0;
+}
+body[data-auth] .header-tools {
+  margin-left: auto;
+  flex-wrap: wrap;
+}
+body[data-auth] .brand {
+  color: var(--heading);
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+body[data-auth] .brand-icon {
+  border: 2px solid;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  position: relative;
+  transform: rotate(-18deg);
+}
+body[data-auth] .brand-icon img {
+  display: none;
+}
+body[data-auth] .brand-icon::before {
+  content: "";
+  position: absolute;
+  top: 13px;
+  width: 100%;
+  border-top: 2px solid;
+}
+body[data-auth] .brand-icon::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 2px solid;
+  border-radius: 50%;
+  background: var(--paper);
+}

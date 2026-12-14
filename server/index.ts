@@ -1,9 +1,10 @@
+import ruleIds from "../shared/ai-supported-cards.json";
 import Fastify from "fastify";
 import fastifyStatic from "@fastify/static";
 import { Server } from "socket.io";
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { networkInterfaces } from "node:os";
 import { z } from "zod";
 import { randomBytes } from "node:crypto";
@@ -26,6 +27,24 @@ export async function startServer({
   host = "0.0.0.0",
 } = {}) {
   const app = Fastify({ logger: false, bodyLimit: 16384 });
+  const binderPath = resolve("binder/server.mjs");
+  const { createBinder } = await import(pathToFileURL(binderPath).href);
+  const original = resolve("../卡匣/data");
+  let binder: ReturnType<typeof createBinder>;
+  const binderData =
+    process.env.PTCG_DATA_DIR ||
+    (existsSync(resolve(original, "accounts.sqlite"))
+      ? original
+      : resolve("data/binder"));
+  app.addHook("onClose", async () => binder?.close());
+  app.addHook("onRequest", async (request, reply) => {
+    if (!request.url.startsWith("/binder/")) return;
+    binder ??= createBinder(binderData);
+    reply.hijack();
+    request.raw.url = request.url.slice("/binder".length);
+    reply.raw.setHeader("cache-control", "no-store");
+    await binder.handle(request.raw, reply.raw);
+  });
   const store = new Store(dbPath);
   const rooms = new Rooms(store);
   const aiCards = new AICardJobs();
@@ -51,11 +70,9 @@ export async function startServer({
   app.get("/api/ai-cards", (request, reply) => {
     reply.header("cache-control", "no-store");
     if (!localAI(request))
-      return reply
-        .code(403)
-        .send({
-          error: "AI实现只能在主机本机的 localhost 或 127.0.0.1 页面操作",
-        });
+      return reply.code(403).send({
+        error: "AI实现只能在主机本机的 localhost 或 127.0.0.1 页面操作",
+      });
     return { job: aiCards.job ?? null, token: aiToken };
   });
   app.post("/api/ai-cards", { bodyLimit: 512 * 1024 }, (request, reply) => {
@@ -98,6 +115,7 @@ export async function startServer({
     }
   }, 1000);
   io.on("connection", (socket) => {
+    socket.emit("rules", ruleIds);
     let budget = 0;
     const rateReset = setInterval(() => (budget = 0), 10000);
     socket.on("rpc", (request: unknown, ack: (r: Reply) => void) => {
@@ -215,6 +233,7 @@ export async function startServer({
     rooms,
     store,
     stop,
+    aiCards,
     port: (app.server.address() as { port: number }).port,
   };
 }
@@ -222,8 +241,9 @@ if (
   process.argv[1] &&
   resolve(process.argv[1]) === fileURLToPath(import.meta.url)
 ) {
-  const server = await startServer();
-  console.log(`PTCG listening: 0.0.0.0:${server.port}`);
+  const host = process.argv.includes("--local") ? "127.0.0.1" : "0.0.0.0";
+  const server = await startServer({ host });
+  console.log(`PTCG listening: ${host}:${server.port}`);
   console.log(`Local: http://127.0.0.1:${server.port}`);
   const addresses = new Set(
     Object.values(networkInterfaces())
@@ -231,14 +251,29 @@ if (
       .filter((address) => address.family === "IPv4" && !address.internal)
       .map((address) => address.address),
   );
-  for (const address of addresses)
-    console.log(`LAN: http://${address}:${server.port}`);
+  if (host === "0.0.0.0")
+    for (const address of addresses)
+      if (/^(?:10\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.)/.test(address))
+        console.log(`LAN: http://${address}:${server.port}`);
   let stopping = false;
   const stop = () => {
     if (stopping) return;
     stopping = true;
     void server.stop().then(() => process.exit(0));
   };
+  if (process.env.PTCG_SUPERVISED === "1") {
+    setInterval(() => {
+      if (stopping || server.aiCards.job?.status !== "complete") return;
+      if (
+        [...server.rooms.rooms.values()].some(
+          (r) => r.game && r.game.phase !== "finished",
+        )
+      )
+        return;
+      stopping = true;
+      void server.stop().then(() => process.exit(75));
+    }, 1500).unref();
+  }
   process.on("SIGINT", stop);
   process.on("SIGTERM", stop);
 }

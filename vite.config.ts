@@ -6,6 +6,7 @@ export default defineConfig({
     host: "0.0.0.0",
     proxy: {
       "/socket.io": { target: "http://127.0.0.1:3001", ws: true },
+      "/binder/": "http://127.0.0.1:3001",
       "/api": "http://127.0.0.1:3001",
     },
   },

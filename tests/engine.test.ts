@@ -154,6 +154,13 @@ describe("attacks and combat", () => {
         g.players[0].discard = [card("PSY"), card("PSY")];
         g.players[0].bench = [pokemon("021")];
         g.players[1].bench = [pokemon("023")];
+        if (id === "ai-CSV10C-085") {
+          g.players[0].bench = [
+            "ai-CSV10C-018",
+            "ai-CSV10C-086",
+            "ai-CSV10C-136",
+          ].map((id) => pokemon(id));
+        }
         g = applyAction(g, 0, { type: "attack", index });
         g = autoChoices(g);
         expect(g.phase === "finished" || g.turn === 1).toBe(true);
@@ -285,11 +292,21 @@ describe("trainers and abilities", () => {
         card("014"),
         card("WAT"),
         card("FIR"),
+        card("053"), // 妮莫，供朋友手册等回收支援者的物品使用
       ];
       g.players[0].lastKnockoutTurn = g.turnNo - 1;
       if (CARDS[id].name === "反击捕捉器") g.players[1].prizes.pop();
       if (CARDS[id].name === "秘密箱") g.players[0].hand.push(card("PSY"));
-      if (id === "043") {
+      if (id === "ai-CSV10C-210")
+        (g.players[0].sharedAbilities ??= {}).rocketKnockout = g.turnNo - 1;
+      if (id === "ai-CSV10C-211") {
+        g.players[0].active = pokemon("ai-CSV10C-086");
+        g.players[0].bench = [pokemon("ai-CSV10C-018")];
+      }
+      if (id === "ai-CSV9C-178") g.players[0].bench = [pokemon("ai-151C-016")];
+      if (id === "ai-CSV9C-202")
+        g.players[1].prizes = g.players[1].prizes.slice(0, 2);
+      if (id === "043" || CARDS[id].ruleId === "043") {
         g.players[0].bench = [pokemon("026")];
         g.players[0].hand.push(card("028"));
       }

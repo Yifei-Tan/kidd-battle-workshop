@@ -1,3 +1,5 @@
+import { prepareCards } from "../server/card-data";
+import { parseKaxiaBackup } from "../shared/kaxia-import";
 import { afterEach, expect, it, vi } from "vitest";
 import { mkdtemp, mkdir, readFile, writeFile, rm } from "node:fs/promises";
 import { join, resolve } from "node:path";
@@ -37,6 +39,17 @@ function input() {
         number: "001",
         language: "zh-CN",
         category: "Pokemon",
+        pokemonAttr: {
+          hp: 70,
+          energyType: "P",
+          stage: "Basic",
+          weakness: null,
+          resistance: null,
+          retreatCost: 0,
+          evolvesFrom: "",
+          ability: [],
+          attack: [{ name: "啄", cost: "C", damage: "20", text: "" }],
+        },
         description: "基础宝可梦，HP70。啄，1个无色，20伤害。",
       },
       {
@@ -101,6 +114,12 @@ async function project() {
     "custom-deck.ts",
   ])
     await writeFile(join(root, "shared", path), "// original");
+  for (const file of [
+    "kaxia-cards.json",
+    "kaxia-decks.json",
+    "master-decks.json",
+  ])
+    await writeFile(join(root, "shared", file), "[]");
   await writeFile(join(root, "shared/cards.json"), "[]");
   await writeFile(join(root, "shared/ai-supported-cards.json"), "[]");
   await writeFile(join(root, "tests/helpers.ts"), "// helpers");
@@ -163,8 +182,28 @@ it("preserves old card definitions and requires registered, tested additions", (
 });
 it("writes verified files, keeps originals and installs the verified bundle on restart", async () => {
   const root = await project();
+  await mkdir(join(root, "docs/sources"), { recursive: true });
+  await writeFile(join(root, "docs/sources/kaxia-decks.json"), "fixture");
   const commands: string[][] = [];
-  const runner: typeof runProcess = async (_cmd, args, cwd) => {
+  let sent = "";
+  const runner: typeof runProcess = async (
+    _cmd,
+    args,
+    cwd,
+    _signal,
+    prompt,
+  ) => {
+    if (args[0] === "exec") {
+      sent = prompt ?? "";
+      expect(args[args.indexOf("--model") + 1]).toBe("gpt-6.3-astra");
+      expect(args[args.indexOf("-c") + 1]).toBe(
+        'model_reasoning_effort="high"',
+      );
+    }
+    if (args[0] === "node_modules/vitest/vitest.mjs")
+      expect(
+        await readFile(join(cwd, "docs/sources/kaxia-decks.json"), "utf8"),
+      ).toBe("fixture");
     commands.push(args);
     if (args[0] === "exec")
       await writeFile(
@@ -182,6 +221,20 @@ it("writes verified files, keeps originals and installs the verified bundle on r
   expect(() => manager.start(input())).toThrow("正在运行");
   await wait(job);
   expect(job.status).toBe("complete");
+  expect(sent).toMatch(/^开始生成前，必须优先完整阅读/);
+  expect(sent).toContain("牌桌卡牌效果生成");
+  expect(sent).toContain((await readFile("binder/ai-cases.md", "utf8")).trim());
+  expect(sent.indexOf("【历史案例结束】")).toBeLessThan(
+    sent.indexOf("输入卡组："),
+  );
+  for (const key of [
+    "shared/kaxia-cards.json",
+    "shared/kaxia-decks.json",
+    "shared/master-decks.json",
+    "pokemonAttr",
+    '"missingIds":["TEST-001"]',
+  ])
+    expect(sent).toContain(key);
   expect(
     commands.some((args) => args[0] === "node_modules/vitest/vitest.mjs"),
   ).toBe(true);
@@ -289,4 +342,72 @@ it("runs commands without a shell and enforces cancellation and timeouts", async
       50,
     ),
   ).rejects.toThrow("超时");
+});
+
+it("backfills old descriptions by printing, preserving free retreat and null modifiers", async () => {
+  const data = input();
+  const full = data.cards[0];
+  const old = JSON.parse(JSON.stringify(data));
+  delete old.cards[0].pokemonAttr;
+  const [preview] = parseKaxiaBackup(JSON.stringify(old));
+  const lookup = vi.fn(async () => full);
+  const signal = new AbortController().signal;
+  const prepared = await prepareCards(preview, signal, () => {}, lookup);
+  expect(lookup).toHaveBeenCalledTimes(1);
+  expect(lookup).toHaveBeenCalledWith("TEST 001");
+  expect(prepared.cards[0].pokemonAttr).toEqual(full.pokemonAttr);
+  expect(prepared.missingIds).toEqual(["TEST-001"]);
+  await prepareCards(
+    parseKaxiaBackup(JSON.stringify(prepared))[0],
+    signal,
+    () => {},
+    lookup,
+  );
+  expect(lookup).toHaveBeenCalledTimes(1);
+  await expect(
+    prepareCards(
+      preview,
+      signal,
+      () => {},
+      async () => ({ ...full, id: "OTHER-001" }),
+    ),
+  ).rejects.toThrow("不匹配");
+  await expect(
+    prepareCards(
+      preview,
+      signal,
+      () => {},
+      async () => ({ ...full, pokemonAttr: {} }),
+    ),
+  ).rejects.toThrow("尚未调用 Codex");
+});
+
+it("registers existing printings with tests, without allowing changes to their definitions", () => {
+  const original = JSON.stringify([CARDS["h6-031"]]);
+  const reordered = JSON.stringify([
+    Object.fromEntries(Object.entries(CARDS["h6-031"]).reverse()),
+  ]);
+  const p = patch();
+  p.files.shift();
+  p.files[0].edits[0].replace = '["h6-031"]';
+  p.files[1].edits[0].replace = p.files[1].edits[0].replace.replaceAll(
+    "ai-fixture",
+    "h6-031",
+  );
+  validatePatch(p);
+  expect(() =>
+    validateCardAdditions(original, reordered, "[]", '["h6-031"]', p),
+  ).not.toThrow();
+  expect(() =>
+    validateCardAdditions(
+      original,
+      JSON.stringify([{ ...CARDS["h6-031"], ruleId: "035" }]),
+      "[]",
+      '["h6-031"]',
+      p,
+    ),
+  ).toThrow(/h6-031.*ruleId/);
+  expect(() =>
+    validateCardAdditions(original, original, "[]", '["h6-031"]', patch()),
+  ).toThrow("缺少对战行为测试");
 });

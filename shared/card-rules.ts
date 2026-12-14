@@ -1,18 +1,32 @@
-import { CARDS, def, top } from "./catalog";
+import { board, CARDS, def, top } from "./catalog";
 import type { Attack, Game, GameView, Pokemon } from "./types";
 export const ruleId = (id: string) => CARDS[id]?.ruleId ?? id;
 type Field = Pick<Game | GameView, "stadium">;
 export const toolsEnabled = (g?: Field | null) =>
   !g?.stadium || def(g.stadium.card).name !== "阻碍之塔";
-export const abilityEnabled = (g: Field, m: Pokemon) =>
-  !(
-    g.stadium &&
-    def(g.stadium.card).name === "火箭队的监视塔" &&
-    top(m).type === "11"
-  );
+const towerSuppresses = (g: Field, m: Pokemon) =>
+  !!g.stadium && def(g.stadium.card).name === "火箭队的监视塔" &&
+  top(m).type === "11";
+export function abilityEnabled(
+  g: Field & Partial<Pick<Game | GameView, "players">>,
+  m: Pokemon,
+): boolean {
+  if (towerSuppresses(g, m)) return false;
+  // Both supported Cursed Blast abilities knock out their own user.
+  if (["kx-CSV8C-082", "kx-CSV8C-083"].includes(ruleId(top(m).id)))
+    return !g.players?.some((player) => board(player).some((source) =>
+      top(source).id === "ai-CSV10C-043" && !towerSuppresses(g, source),
+    ));
+  return true;
+}
+export const rocketPokemon = (m: Pokemon) => top(m).name.startsWith("火箭队的");
+export const rocketEnergy = (id: string) => id === "ai-CSV10C-222";
 export function maxHp(m: Pokemon, g?: Field | null) {
   return (
     top(m).hp! +
+    (toolsEnabled(g) && top(m).stage === 0 &&
+      m.tools?.some((c) => c.def === "ai-CSV1C-118") ? 50 : 0) -
+    (g?.stadium?.card.def === "ai-CSV7C-201" && top(m).stage === 2 ? 30 : 0) +
     (toolsEnabled(g) &&
     top(m).name.startsWith("竹兰的") &&
     m.tools?.some((c) => def(c).name === "竹兰的力量负重")
@@ -22,6 +36,8 @@ export function maxHp(m: Pokemon, g?: Field | null) {
 }
 export function energyUnits(p: Pokemon): string[][] {
   return p.energy.flatMap((c) => {
+    if (rocketEnergy(c.def))
+      return rocketPokemon(p) ? [["5", "7"], ["5", "7"]] : [];
     if (ruleId(c.def) === "m2b-033")
       return top(p).stage === 2 ? [allTypes, allTypes] : [["11"]];
     if (ruleId(c.def) === "m2b-034")
@@ -49,6 +65,31 @@ export function hasEnergy(p: Pokemon, cost: string[]) {
   }
   return match(0, units);
 }
+export function canPayAttack(
+  g: Game,
+  p: Pokemon,
+  index: number,
+  cost: string[],
+) {
+  let required = cost;
+  if (top(p).id === "ai-CSV8C-172" && index === 0 && abilityEnabled(g, p)) {
+    const opponent = g.players[g.turn === 0 ? 1 : 0];
+    const taken = Math.max(0, (g.suddenDeath ? 1 : 6) - opponent.prizes.length);
+    required = cost.slice(taken);
+  }
+  if (hasEnergy(p, required)) return true;
+  return (
+    !!top(p).tera &&
+    toolsEnabled(g) &&
+    !!p.tools?.some((c) => c.def === "ai-CSV8C-186") &&
+    required.some((_, i) =>
+      hasEnergy(
+        p,
+        required.filter((_, j) => i !== j),
+      ),
+    )
+  );
+}
 export function attacks(p: Pokemon, g?: Field | null): Attack[] {
   return [
     ...(top(p).attacks ?? []),
@@ -69,7 +110,8 @@ export function benchLimit(
   g: Pick<Game | GameView, "stadium">,
   p: { active: Pokemon | null; bench: Pokemon[] },
 ) {
-  return g.stadium?.card.def === "m2a-031" &&
+  return g.stadium &&
+    ruleId(g.stadium.card.def) === "m2a-031" &&
     [p.active, ...p.bench].some((m) => m && top(m).tera)
     ? 8
     : 5;

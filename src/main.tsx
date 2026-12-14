@@ -1,5 +1,7 @@
-import { parseDeckText, supportedCards } from "../shared/custom-deck";
-import React, { useEffect, useRef, useState } from "react";
+import { Library } from "./library";
+import type { CustomDeck as LibraryDeck } from "../shared/types";
+import ruleIds from "../shared/ai-supported-cards.json";
+import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { io } from "socket.io-client";
 import { CARDS, DECKS, TYPE_NAMES, board, def, top } from "../shared/catalog";
@@ -30,8 +32,14 @@ import { FirstPlayerChoice } from "./coin";
 import { CardBack } from "./card-back";
 import { GameManual } from "./game-manual";
 import { EnergyCost } from "./energy-cost";
-import { KaxiaImport } from "./kaxia-import";
 
+const appearance = localStorage.getItem("ptcg.theme");
+document.documentElement.dataset.theme =
+  appearance === "dark" ||
+  ((!appearance || appearance === "system") &&
+    matchMedia("(prefers-color-scheme: dark)").matches)
+    ? "dark"
+    : "light";
 const socket = io({ autoConnect: false });
 class ServerError extends Error {}
 const rpc = (method: string, payload: unknown = {}): Promise<Reply> =>
@@ -132,21 +140,24 @@ function Mark() {
   );
 }
 function App() {
-  const [customName, setCustomName] = useState(
-    localStorage.getItem("ptcg.customName") ?? "我的卡组",
+  const [library, setLibrary] = useState(
+    new URLSearchParams(location.search).has("play"),
   );
-  const [customText, setCustomText] = useState(
-    localStorage.getItem("ptcg.customText") ?? "",
-  );
-
-  const [deckOpen, setDeckOpen] = useState(false);
-  const [deckNotice, setDeckNotice] = useState("");
-  const deckDialog = useRef<HTMLDialogElement>(null);
+  const [libraryDeck, setLibraryDeck] = useState<LibraryDeck>();
+  function closeLibrary() {
+    setLibrary(false);
+    if (new URLSearchParams(location.search).has("play"))
+      history.replaceState(null, "", location.pathname);
+  }
   useEffect(() => {
-    const dialog = deckDialog.current;
-    if (deckOpen) dialog?.showModal();
-    else dialog?.close();
-  }, [deckOpen]);
+    const checkRules = (ids: string[]) => {
+      if (JSON.stringify(ids) !== JSON.stringify(ruleIds)) location.reload();
+    };
+    socket.on("rules", checkRules);
+    return () => {
+      socket.off("rules", checkRules);
+    };
+  }, []);
   const [heroPair, setHeroPair] = useState(0);
   const showcases = [
     {
@@ -527,96 +538,6 @@ function App() {
       </section>
     );
   }
-  const deckEditor = (
-    <details className="custom-deck-editor" open>
-      <summary>
-        导入或手动录入卡组
-        {room?.seats[seat].deckName
-          ? ` · 已选择：${room?.seats[seat].deckName}`
-          : ""}
-      </summary>
-      {deckNotice && <p role="status">{deckNotice}</p>}
-      <KaxiaImport
-        busy={busy}
-        onImport={(deck) => {
-          const text = deck.cards.map(([id, n]) => `${id} ${n}`).join("\n");
-          setCustomName(deck.name);
-          setCustomText(text);
-          localStorage.setItem("ptcg.customName", deck.name);
-          localStorage.setItem("ptcg.customText", text);
-          setError("");
-          setDeckNotice("卡组已导入草稿，进入房间后可选择使用。");
-        }}
-      />
-      <p>
-        每行填写“卡牌名称或编号
-        数量”，共60张。同名卡有多个版本时请使用下方编号。
-      </p>
-      <label>
-        卡组名称
-        <input
-          maxLength={30}
-          value={customName}
-          onChange={(e) => {
-            setCustomName(e.target.value);
-            localStorage.setItem("ptcg.customName", e.target.value);
-          }}
-        />
-      </label>
-      <label>
-        牌表
-        <textarea
-          aria-label="牌表"
-          rows={10}
-          value={customText}
-          placeholder={"012 2\n014 3\nPSY 16"}
-          onChange={(e) => {
-            setCustomText(e.target.value);
-            localStorage.setItem("ptcg.customText", e.target.value);
-          }}
-        />
-      </label>
-      <button
-        disabled={busy}
-        onClick={() => {
-          try {
-            const deck = parseDeckText(customName, customText);
-            if (room) {
-              void run("customDeck", { deck });
-            } else {
-              setDeckNotice("牌表校验通过，草稿已保存。进入房间后可选择使用。");
-            }
-          } catch (e) {
-            setError((e as Error).message);
-          }
-        }}
-      >
-        {room ? "校验并选择此卡组" : "校验并保存草稿"}
-      </button>
-      <details>
-        <summary>可用卡牌编号（仅含已实现对战效果的卡牌）</summary>
-        <p>草稿自动保存在当前浏览器。选择内置卡组可切换回内置卡组。</p>
-        <div className="custom-card-list">
-          {[...supportedCards].map((id) => (
-            <button
-              key={id}
-              onClick={() => {
-                const value =
-                  customText +
-                  (customText && !customText.endsWith("\n") ? "\n" : "") +
-                  id +
-                  " 1";
-                setCustomText(value);
-                localStorage.setItem("ptcg.customText", value);
-              }}
-            >
-              {id} · {CARDS[id].name}
-            </button>
-          ))}
-        </div>
-      </details>
-    </details>
-  );
   return (
     <>
       <header>
@@ -628,10 +549,22 @@ function App() {
         </a>
         <div className="header-right">
           {!game && (
+            <nav className="club-nav" aria-label="切换页面">
+              <a
+                href="/"
+                aria-current="page"
+                onClick={(e) => e.preventDefault()}
+              >
+                牌桌
+              </a>
+              <a href="/binder/">卡匣</a>
+            </nav>
+          )}
+          {!game && (
             <button
               type="button"
-              className="deck-import-entry"
-              onClick={() => setDeckOpen(true)}
+              className="primary deck-import-entry"
+              onClick={() => setLibrary(true)}
             >
               导入卡组
             </button>
@@ -645,25 +578,18 @@ function App() {
           )}
         </div>
       </header>
-      <dialog
-        ref={deckDialog}
-        className="deck-import-dialog"
-        aria-label="导入卡组"
-        onCancel={() => setDeckOpen(false)}
-      >
-        <div className="deck-import-heading">
-          <h2>导入卡组</h2>
-          <button
-            type="button"
-            aria-label="关闭卡组导入"
-            onClick={() => setDeckOpen(false)}
-          >
-            关闭 ×
-          </button>
-        </div>
-        {error && <p role="alert">{error}</p>}
-        {deckEditor}
-      </dialog>
+      {library && !game && (
+        <Library
+          close={closeLibrary}
+          inRoom={!!room}
+          busy={busy}
+          choose={(deck) => {
+            setLibraryDeck(deck);
+            closeLibrary();
+            if (room) void run("customDeck", { deck });
+          }}
+        />
+      )}
       {error && (
         <div className="error" role="alert">
           {error}
@@ -673,7 +599,11 @@ function App() {
       {!room ? (
         <main className="home">
           <div className="intro">
-            <span className="eyebrow">一张牌，一场好对局。</span>
+            <span className="eyebrow">
+              {libraryDeck
+                ? "已带入 · " + libraryDeck.name + "（进房后选择使用）"
+                : "一张牌，一场好对局。"}
+            </span>
             <h1>
               今天，
               <br />
@@ -791,28 +721,18 @@ function App() {
               告诉朋友。双方准备后开始对战。
             </p>
           </div>
-          <button type="button" onClick={() => setDeckOpen(true)}>
-            导入或手动录入卡组
-          </button>
           {room.seats[seat].deckName && (
             <p className="custom-deck-selection">
               已选择：{room.seats[seat].deckName}
             </p>
           )}
-          {customText.trim() && (
+          {libraryDeck && (
             <button
+              className="primary"
               disabled={busy}
-              onClick={() => {
-                try {
-                  void run("customDeck", {
-                    deck: parseDeckText(customName, customText),
-                  });
-                } catch (e) {
-                  setError((e as Error).message);
-                }
-              }}
+              onClick={() => void run("customDeck", { deck: libraryDeck })}
             >
-              使用已导入草稿：{customName}
+              使用卡匣卡组 · {libraryDeck.name}
             </button>
           )}
           <div className="deck-options">

@@ -27,9 +27,23 @@ describe("expansion source preparation", () => {
     expect(CARDS["012"].tera).toBe(true);
     expect(CARDS["023"].tera).toBe(true);
   });
-  it("ships every prepared card image locally", () => {
-    for (const card of Object.values(CARDS))
-      expect(existsSync(`public${card.image}`), card.id).toBe(true);
+  it("ships built-in images locally and matches imported images to exact card printings", () => {
+    for (const card of Object.values(CARDS)) {
+      if (card.id.startsWith("ai-")) {
+        const number = card.number.split("/")[0];
+        expect(card.image.toUpperCase(), card.id).toBe(
+          (
+            "https://tcg.mik.moe/static/img/" +
+            encodeURIComponent(card.set) +
+            "/" +
+            encodeURIComponent(number) +
+            ".png"
+          ).toUpperCase(),
+        );
+      } else {
+        expect(existsSync(`public${card.image}`), card.id).toBe(true);
+      }
+    }
   });
   it("does not enable unverified quantities or unsupported decks", () => {
     expect(Object.keys(DECKS).sort()).toEqual(

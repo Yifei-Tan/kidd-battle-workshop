@@ -9,7 +9,9 @@ import {
   maxHp,
   benchLimit,
   energyUnits,
-  hasEnergy,
+  canPayAttack,
+  rocketPokemon,
+  rocketEnergy,
   MASTER_ATTACK_EFFECTS,
   MASTER_TRAINER_ALIASES,
 } from "./card-rules";
@@ -158,12 +160,76 @@ function switchMon(p: Player, id: string) {
     delete p.active.protectedTurn;
     delete p.active.blockedAttack;
     delete p.active.trappedTurn;
+    delete (p.active as BattlePokemon).opalTurn;
     p.bench.push(p.active);
   }
   p.active = incoming;
 }
-function enoughEnergy(p: Pokemon, cost: string[]) {
-  return hasEnergy(p, cost);
+type BattlePokemon = Pokemon & { opalTurn?: number; festivalIndex?: number };
+const festivalInPlay = (g: Game) => g.stadium?.card.def === "ai-CSV8C-201";
+const hasFestivalLead = (g: Game, m: Pokemon) =>
+  ["ai-CSV8C-024", "ai-CSV8C-050", "ai-CSVNC-015"].includes(top(m).id) &&
+  abilityEnabled(g, m);
+function sphericalShield(g: Game, target: Pokemon) {
+  const defending = g.players[other(g.turn)];
+  return defending.bench.includes(target) && board(defending).some((m) =>
+    top(m).id === "ai-CSV7C-031" && abilityEnabled(g, m),
+  );
+}
+const festivalImmunity = (g: Game, m: Pokemon) =>
+  festivalInPlay(g) && m.energy.length > 0;
+const isEx = (d: ReturnType<typeof def>) =>
+  d.kind === "pokemon" && d.name.endsWith("ex");
+function attackEffectAllowed(g: Game, target: Pokemon) {
+  if (target.protectedTurn === g.turnNo || sphericalShield(g, target)) return false;
+  const defending = mons(g, other(g.turn));
+  return !(defending.includes(target) && top(target).stage === 0 &&
+    rocketPokemon(target) && defending.some((m) =>
+      top(m).id === "ai-CSV10C-052" && abilityEnabled(g, m)));
+}
+function discardInvalidRocketEnergy(g: Game) {
+  for (const p of g.players) {
+    for (const m of board(p)) {
+      if (rocketPokemon(m)) continue;
+      for (const c of m.energy.filter((e) => rocketEnergy(e.def))) {
+        p.discard.push(remove(m.energy, c.uid));
+        log(g, `${top(m).name} 身上的火箭队能量被放入弃牌区`);
+      }
+    }
+  }
+}
+function enforceConditions(g: Game) {
+  for (const player of g.players)
+    for (const m of board(player)) {
+      if (festivalImmunity(g, m)) {
+        m.conditions = [];
+        delete m.paralyzedOn;
+        continue;
+      }
+      if (
+        top(m).id === "ai-CSV9.5C-141" &&
+        abilityEnabled(g, m) &&
+        m.conditions.includes("sleep")
+      )
+        m.conditions = m.conditions.filter(
+          (condition) => condition !== "sleep",
+        );
+    }
+}
+function attachHandEnergy(p: Player, target: Pokemon, id: string) {
+  const c = remove(p.hand, id);
+  assert(!rocketEnergy(c.def) || rocketPokemon(target), "火箭队能量只能附着于火箭队的宝可梦");
+  target.energy.push(c);
+  if (c.def === "ai-CSV4C-129" && p.bench.includes(target))
+    switchMon(p, target.uid);
+}
+function discardStadium(g: Game) {
+  if (!g.stadium) return;
+  const { owner, card } = g.stadium;
+  if (ruleId(card.def) === "m2a-031") g.benchOverflowFirst = owner;
+  g.players[owner].discard.push(card);
+  delete g.stadium;
+  delete g.stadiumUsed;
 }
 function damage(
   g: Game,
@@ -175,8 +241,50 @@ function damage(
   ignoreResistance = false,
 ) {
   if (n <= 0) return;
-  if (bench && top(target).tera) return;
+  if ((bench && top(target).tera) || sphericalShield(g, target)) return;
+  const defending = g.players[other(g.turn)];
+  // 花之纱幔只防止招式伤害，放置伤害指示物等效果仍照常结算。
+  if (defending.bench.includes(target) && top(target).prizes === 1 &&
+      !top(target).tera && board(defending).some((m) =>
+        top(m).id === "ai-CSV10C-007" && abilityEnabled(g, m)))
+    return;
   if (target.protectedTurn === g.turnNo) return;
+  if (
+    (target as BattlePokemon).opalTurn === g.turnNo &&
+    top(attacker).stage === 0 &&
+    top(attacker).type !== "11"
+  )
+    return;
+  if (
+    !bench &&
+    g.players[other(g.turn)].active === target &&
+    isEx(top(target)) &&
+    g.players[g.turn].sharedAbilities?.karate === g.turnNo
+  )
+    n += 40;
+  if (!bench && g.players[other(g.turn)].active === target && isEx(top(target)) &&
+      toolsEnabled(g) && attacker.tools?.some((c) => c.def === "ai-CSV7C-189"))
+    n += 50;
+  if (!bench && g.players[other(g.turn)].active === target) {
+    const defender = top(target);
+    const attacking = g.players[g.turn];
+    if (top(attacker).type === "2" && (top(attacker).stage ?? 0) > 0)
+      n += 10 * board(attacking).filter((m) =>
+        top(m).id === "ai-CSV9C-023" && abilityEnabled(g, m),
+      ).length;
+    if (g.players[g.turn].sharedAbilities?.kieran === g.turnNo &&
+        (isEx(defender) || /V(?:MAX|STAR|[-－]UNION)?$/.test(defender.name)))
+      n += 30;
+    if (toolsEnabled(g)) {
+      if (attacker.tools?.some((c) => c.def === "ai-CSVH1C-050")) n += 10;
+      if (attacking.prizes.length > defending.prizes.length &&
+          attacker.tools?.some((c) => c.def === "ai-CSV1C-117"))
+        n += 30;
+      if (attacker.tools?.some((c) => c.def === "ai-CSV10.6C-082") &&
+          top(attacker).prizes === 1 && !top(attacker).tera && isEx(defender))
+        n += 30;
+    }
+  }
   if (!bench && top(attacker).name.startsWith("竹兰的")) {
     const owner = g.players.find((p) =>
       board(p).some((m) => m.uid === attacker.uid),
@@ -189,7 +297,10 @@ function damage(
         : 0) * 30;
   }
   if (!bench) {
-    if (!ignoreWeakness && top(target).weakness === top(attacker).type) n *= 2;
+    const weakness = top(target).type === "10" &&
+      mons(g, g.turn).some((m) => top(m).id === "ai-CSV10C-082" && abilityEnabled(g, m))
+      ? "5" : top(target).weakness;
+    if (!ignoreWeakness && weakness === top(attacker).type) n *= 2;
     if (!ignoreResistance && top(target).resistance === top(attacker).type)
       n = Math.max(0, n - 30);
   }
@@ -347,6 +458,12 @@ function learningDevice(
   );
 }
 function checkKnockouts(g: Game, attackDamage = false) {
+  const attacking = g.players[g.turn];
+  const briar =
+    attackDamage &&
+    attacking.sharedAbilities?.briar === g.turnNo &&
+    !!attacking.active &&
+    !!top(attacking.active).tera;
   const knocked: [Pokemon[], Pokemon[]] = [[], []];
   for (const s of [0, 1] as Seat[])
     knocked[s] = mons(g, s).filter((m) => m.damage >= maxHp(m, g));
@@ -357,11 +474,14 @@ function checkKnockouts(g: Game, attackDamage = false) {
       const byAttack =
         attackDamage && s !== g.turn && m.attackDamageTurn === g.turnNo;
       p.lastKnockoutTurn = g.turnNo;
+      if (s !== g.turn && g.after !== "startTurn" && rocketPokemon(m))
+        (p.sharedAbilities ??= {}).rocketKnockout = g.turnNo;
       if (byAttack) p.lastAttackKnockoutTurn = g.turnNo;
       p.discard.push(...m.cards, ...m.energy, ...(m.tools ?? []));
       if (p.active?.uid === m.uid) p.active = null;
       else p.bench = p.bench.filter((b) => b.uid !== m.uid);
-      g.prizeClaims[other(s)] += top(m).prizes!;
+      g.prizeClaims[other(s)] +=
+        top(m).prizes! + Number(briar && byAttack && wasActive);
       log(g, `${p.name} 的 ${top(m).name} 昏厥`);
       if (byAttack && wasActive)
         learningDevice(
@@ -486,6 +606,8 @@ function endTurn(g: Game) {
 }
 function settle(g: Game) {
   for (let guard = 0; guard < 30; guard++) {
+    discardInvalidRocketEnergy(g);
+    enforceConditions(g);
     if (g.phase === "finished" || g.pending) return;
     if (g.queue.length) {
       g.pending = g.queue.shift()!;
@@ -521,6 +643,20 @@ function settle(g: Game) {
     }
     if (g.queue.length) continue;
     if (g.after === "endTurn") {
+      // Finish attack choices, knockouts, prizes and promotion before offering a second attack.
+      const lead = g.players[g.turn].active as BattlePokemon | null;
+      if (lead && lead.festivalIndex !== undefined) {
+        const index = lead.festivalIndex;
+        delete lead.festivalIndex;
+        const move = top(lead).attacks?.[index];
+        if (move && festivalInPlay(g) && hasFestivalLead(g, lead) &&
+            canPayAttack(g, lead, index, move.cost)) {
+          ask(g, g.turn, "祭典乐舞：选择第2次招式，或跳过",
+            [{ id: String(index), label: move.name }], 0, 1, "festivalAttack",
+            { source: lead.uid });
+          continue;
+        }
+      }
       g.after = "none";
       endTurn(g);
       continue;
@@ -557,6 +693,8 @@ function search(
 const basic = (c: Card) => def(c).kind === "pokemon" && def(c).stage === 0;
 const energy = (c: Card) => def(c).kind === "energy";
 const basicEnergy = (c: Card) => energy(c) && !def(c).special;
+const ethanAdventure = (c: Card) =>
+  !!def(c).supporter && def(c).name === "阿响的冒险";
 function recover(
   g: Game,
   s: Seat,
@@ -668,11 +806,7 @@ function masterTrainer(g: Game, s: Seat, card: Card) {
   }
   if (d.stadium) {
     remove(p.discard, played.uid);
-    if (g.stadium) {
-      if (g.stadium.card.def === "m2a-031")
-        g.benchOverflowFirst = g.stadium.owner;
-      g.players[g.stadium.owner].discard.push(g.stadium.card);
-    }
+    discardStadium(g);
     g.stadium = { card: played, owner: s };
     g.stadiumPlayedTurn = g.turnNo;
     checkKnockouts(g);
@@ -817,6 +951,38 @@ function masterAbility(g: Game, s: Seat, m: Pokemon) {
     id = ruleId(top(m).id);
   assert(m.abilityTurn !== g.turnNo, "这只宝可梦本回合已使用特性");
   switch (id) {
+    case "ai-CSV10C-029":
+      requireSome(p.deck.length > 0);
+      search(g, s, "旅途牵绊：选择1张阿响的冒险", ethanAdventure, 1);
+      break;
+    case "ai-CSV8C-021":
+      assert(p.active && hasFestivalLead(g, p.active), "战斗宝可梦需要拥有祭典乐舞特性");
+      requireSome(p.deck.length > 0);
+      ask(g, s, "咚咚大鼓：选择任意1张卡牌加入手牌",
+        p.deck.map(optCard), 1, 1, "quickSearch");
+      break;
+    case "ai-CSV10C-019":
+      requireSome(p.discard.some(basicEnergy));
+      ask(g, s, "充能：选择1张基本能量附着于自身",
+        p.discard.filter(basicEnergy).map(optCard), 1, 1, "turboRecover", { source: m.uid });
+      break;
+    case "ai-CSV4C-101":
+      assert(
+        p.sharedAbilities?.quickSearch !== g.turnNo,
+        "本回合已使用音速搜索",
+      );
+      requireSome(p.deck.length > 0);
+      (p.sharedAbilities ??= {}).quickSearch = g.turnNo;
+      ask(
+        g,
+        s,
+        "音速搜索：选择1张卡牌加入手牌",
+        p.deck.map(optCard),
+        1,
+        1,
+        "quickSearch",
+      );
+      break;
     case "kx-CSV10C-112":
       requireSome(p.deck.length > 0);
       search(
@@ -951,13 +1117,16 @@ function clearEvolution(g: Game, m: Pokemon) {
   delete m.trappedTurn;
   delete m.paralyzedOn;
   delete m.protectedTurn;
+  delete (m as BattlePokemon).opalTurn;
+  delete m.abilityTurn;
 }
 function retreatEnergyCount(m: Pokemon, ids: string[]) {
   return m.energy.reduce(
     (n, c) =>
       n +
       (ids.includes(c.uid)
-        ? c.def === "m2b-033" && top(m).stage === 2
+        ? (ruleId(c.def) === "m2b-033" && top(m).stage === 2) ||
+          (rocketEnergy(c.def) && rocketPokemon(m))
           ? 2
           : 1
         : 0),
@@ -974,11 +1143,13 @@ function candyTargets(g: Game, s: Seat, card: Card) {
       top(m).stage === 0 &&
       m.entered < g.turnNo &&
       m.evolved < g.turnNo &&
-      middle.some((d) => d.evolvesFrom === top(m).name),
+      (middle.some((d) => d.evolvesFrom === top(m).name) ||
+        (card.def === "ai-CSV4C-101" && top(m).name === "波波")),
   );
 }
 const TRAINER_ALIASES: Record<string, string> = {
   ...MASTER_TRAINER_ALIASES,
+  "h6-031": "035",
   "30-028": "037",
   "30-030": "042",
   "30-032": "044",
@@ -996,9 +1167,10 @@ function trainer(g: Game, s: Seat, card: Card) {
     assert(p.itemLockTurn !== g.turnNo, "受到痒痒花粉影响，本回合不能使用物品");
   if (d.supporter) {
     assert(!p.supporter, "每回合只能使用一张支援者");
-    assert(!(s === g.first && p.turns === 1), "先攻第一个回合不能使用支援者");
+    assert(d.id === "ai-CSV10C-213" || !(s === g.first && p.turns === 1), "先攻第一个回合不能使用支援者");
   }
   if (
+    (d.id.startsWith("ai-") && (d.tool || d.stadium)) ||
     (ruleId(d.id).startsWith("m2") && !MASTER_TRAINER_ALIASES[ruleId(d.id)]) ||
     (d.id.startsWith("kx-") &&
       !TRAINER_ALIASES[ruleId(d.id)] &&
@@ -1008,6 +1180,48 @@ function trainer(g: Game, s: Seat, card: Card) {
     return;
   }
   switch (id) {
+    case "ai-CSV10C-192":
+      requireSome(p.discard.some((c) => def(c).kind === "pokemon"));
+      break;
+    case "ai-CSV1C-111":
+      requireSome(p.discard.some((c) => !!def(c).supporter));
+      break;
+    case "ai-CSV8C-198":
+      break;
+    case "ai-CSV10C-193":
+      requireSome(p.prizes.length > 0);
+      break;
+    case "ai-CSV10C-208":
+    case "ai-CSV10C-199":
+    case "ai-CSV10C-213":
+      requireSome(p.deck.length > 0);
+      break;
+    case "ai-CSV10C-209":
+      requireSome(p.deck.length > 0 && p.hand.length - 1 < (board(p).every(rocketPokemon) ? 8 : 5));
+      break;
+    case "ai-CSV10C-210":
+      assert(p.sharedAbilities?.rocketKnockout === g.turnNo - 1, "上一个对手回合没有己方火箭队的宝可梦昏厥");
+      break;
+    case "ai-CSV10C-211":
+      requireSome(!!p.active && rocketPokemon(p.active) && p.bench.some(rocketPokemon));
+      break;
+    case "ai-CSV9C-178":
+      assert(
+        board(p).some((m) => top(m).tera),
+        "玻璃喇叭需要己方场上有太晶宝可梦",
+      );
+      requireSome(
+        p.bench.some((m) => top(m).type === "11") &&
+          p.discard.some(basicEnergy),
+      );
+      break;
+    case "ai-CSV9C-202":
+      assert(o.prizes.length === 2, "白蕾雅需要对手恰好剩余2张奖赏卡");
+      break;
+    case "ai-CSVH4EC-044":
+      break;
+    case "ai-CSV10.6C-085":
+    case "ai-CSV9C-198":
     case "038":
     case "30-031":
     case "30-035":
@@ -1115,6 +1329,89 @@ function trainer(g: Game, s: Seat, card: Card) {
   if (d.supporter) p.supporter = true;
   log(g, `${p.name} 使用 ${d.name}`);
   switch (id) {
+    case "ai-CSV10C-208":
+      search(g, s, "阿响的冒险：选择阿响的宝可梦和基本火能量合计最多3张",
+        (c) => (def(c).kind === "pokemon" && def(c).name.startsWith("阿响的")) ||
+          (basicEnergy(c) && def(c).type === "2"), 3);
+      break;
+    case "ai-CSV10C-193": {
+      const count = p.prizes.length;
+      const previous = p.prizes.splice(0);
+      shuffle(g, previous);
+      p.deck.push(...previous);
+      p.prizes = p.deck.splice(0, count);
+      log(g, `${p.name} 重新放置了${count}张奖赏卡`);
+      break;
+    }
+    case "ai-CSV10C-192":
+    case "ai-CSV1C-111": {
+      const ash = id === "ai-CSV10C-192";
+      const eligible = p.discard.filter((c) =>
+        ash ? def(c).kind === "pokemon" : !!def(c).supporter,
+      );
+      ask(g, s, ash ? "圣灰：选择最多5张宝可梦放回牌库" : "朋友手册：选择最多2张支援者放回牌库",
+        eligible.map(optCard), 1, ash ? 5 : 2, "recoverDeck");
+      break;
+    }
+    case "ai-CSV8C-198":
+      ask(g, s, "乌栗：选择1个效果", [
+        ...(p.bench.length ? [{ id: "switch", label: "将自己的战斗宝可梦与备战宝可梦互换" }] : []),
+        { id: "damage", label: "本回合对战斗场上的宝可梦ex或V的招式伤害+30" },
+      ], 1, 1, "kieranMode");
+      break;
+    case "ai-CSV10C-199":
+      search(g, s, "火箭队的接收器：选择1张火箭队的支援者",
+        (c) => !!def(c).supporter && def(c).name.includes("火箭队"), 1);
+      break;
+    case "ai-CSV10C-213":
+      search(g, s, "火箭队的兰斯：选择最多3张火箭队的基础宝可梦",
+        (c) => basic(c) && def(c).name.startsWith("火箭队的"), 3);
+      break;
+    case "ai-CSV10C-209":
+      draw(p, (board(p).every(rocketPokemon) ? 8 : 5) - p.hand.length);
+      break;
+    case "ai-CSV10C-210":
+      for (const player of [p, o]) {
+        player.deck.push(...player.hand.splice(0));
+        shuffle(g, player.deck);
+      }
+      draw(p, 5);
+      draw(o, 3);
+      break;
+    case "ai-CSV10C-211":
+      askMons(g, s, "火箭队的坂木：选择己方换入的火箭队的宝可梦",
+        p.bench.filter(rocketPokemon), "rocketSwitch");
+      break;
+    case "ai-CSV10.6C-085":
+      search(
+        g,
+        s,
+        "斗子：选择1张进化宝可梦",
+        (c) => def(c).kind === "pokemon" && def(c).stage! > 0,
+        1,
+        "hildaPokemon",
+      );
+      break;
+    case "ai-CSV9C-198":
+      search(g, s, "席蓝：选择最多3张宝可梦ex", (c) => isEx(def(c)), 3);
+      break;
+    case "ai-CSV9C-178":
+      ask(
+        g,
+        s,
+        "玻璃喇叭：选择最多2只无属性备战宝可梦",
+        p.bench.filter((m) => top(m).type === "11").map(optMon),
+        0,
+        Math.min(2, p.discard.filter(basicEnergy).length),
+        "trumpetTargets",
+      );
+      break;
+    case "ai-CSVH4EC-044":
+      (p.sharedAbilities ??= {}).karate = g.turnNo;
+      break;
+    case "ai-CSV9C-202":
+      (p.sharedAbilities ??= {}).briar = g.turnNo;
+      break;
     case "038":
       ask(
         g,
@@ -1395,6 +1692,39 @@ function trainer(g: Game, s: Seat, card: Card) {
 
 // Explicit attack handlers keyed by card number and attack index. Card text is display-only.
 export const ATTACK_EFFECTS: Record<string, string[]> = {
+  "ai-CSV10C-028": ["ember"],
+  "ai-CSV10C-029": ["hit"],
+  "ai-CSV10C-030": ["buddyBlast", "hit"],
+  "ai-CSV9C-023": ["hit"],
+  "ai-151C-017": ["hit"],
+  "ai-CSV10C-007": ["hit"],
+  "ai-CSV8C-024": ["friendCircle"],
+  "ai-CSV7C-031": ["psychic30"],
+  "ai-CSV8C-050": ["whirlpool"],
+  "ai-CSV8C-155": ["searchPokemon", "hit"],
+  "ai-CSV8C-021": ["hit"],
+  "ai-CSV8C-020": ["hit", "hit"],
+  "ai-CSVNC-015": ["draw2"],
+  "ai-CSV7C-030": ["recoil10"],
+  "ai-CSV10C-043": ["hit"],
+  "ai-CSV10C-018": ["recoil10"],
+  "ai-CSV10C-019": ["rocketRush"],
+  "ai-CSV10C-052": ["darkFrost"],
+  "ai-CSV10C-082": ["fullMoon"],
+  "ai-CSV10C-085": ["erasureBall"],
+  "ai-CSV10C-086": ["rocketMirror", "hit"],
+  "ai-CSV10C-095": ["mimicGem"],
+  "ai-CSV10C-136": ["hit", "rocketSnipe"],
+  "ai-CSV8C-067": ["shadowBind", "torrentPump"],
+  "ai-CSV9.5C-023": ["burningCharge", "block"],
+  "ai-CSV9C-175": ["unifiedBeatdown", "crownOpal"],
+  "ai-CSV9.5C-141": ["hit"],
+  "ai-CSV4C-101": ["blusteryWind"],
+  "ai-CSV9.5C-006": ["leafStorm", "mossAgate"],
+  "ai-151C-016": ["call", "hit"],
+  "ai-CSV9C-153": ["recoil10"],
+  "ai-CSV9.5C-140": ["hit"],
+  "ai-CSV8C-172": ["block"],
   "kx-CSV9.5C-004": ["itemLock"],
   "kx-CSV10C-111": ["noResistance"],
   "kx-CSV10C-112": ["hit"],
@@ -1473,6 +1803,22 @@ for (const c of Object.values(CARDS))
   if (c.ruleId && c.kind === "pokemon")
     ATTACK_EFFECTS[c.id] = ATTACK_EFFECTS[c.ruleId];
 export const TRAINER_EFFECTS = [
+  "ai-CSV10C-208", "ai-CSV10C-193", "ai-CSV1C-117",
+  "ai-CSV10.6C-082", "ai-CSV8C-201", "ai-CSV10C-192", "ai-CSV10.5C-082",
+  "ai-CSV1C-111", "ai-CSV8C-198", "ai-CSVH1C-050",
+  "ai-CSV10C-220", "ai-CSV7C-189", "ai-CSV10C-199", "ai-CSV10C-213",
+  "ai-CSV1C-118", "ai-CSV6C-115", "ai-CSV10C-209", "ai-CSV10C-210", "ai-CSV10C-211",
+  "h6-031",
+  "ai-CSV10.6C-085",
+  "ai-CSV8C-186",
+  "ai-CSVH1C-043",
+  "ai-CSV9C-178",
+  "ai-CSVH4EC-044",
+  "ai-CSV9C-202",
+  "ai-CSV7C-201",
+  "ai-CSV9C-207",
+  "ai-CSVH1C-045",
+  "ai-CSV9C-198",
   ...Object.values(CARDS)
     .filter((c) => c.id.startsWith("kx-") && c.kind === "trainer")
     .map((c) => c.id),
@@ -1554,6 +1900,8 @@ function attack(
   assert(Number.isInteger(index) && index >= 0, "招式无效");
   const ad = copied ? copied.ad : attacks(a, g)[index];
   assert(ad, "招式不存在");
+  if (top(a).id === "ai-CSV10C-085" && abilityEnabled(g, a))
+    assert(board(p).filter(rocketPokemon).length >= 4, "力量抑制者需要至少4只火箭队的宝可梦");
   assert(!(s === g.first && p.turns === 1), "先攻第一个回合不能使用招式");
   assert(a.blockedTurn !== p.turns, "这只宝可梦本回合不能使用招式");
   assert(
@@ -1564,7 +1912,15 @@ function attack(
     !a.conditions.includes("sleep") && !a.conditions.includes("paralyzed"),
     "睡眠或麻痹时不能使用招式",
   );
-  if (!copied) assert(enoughEnergy(a, ad.cost), "招式所需能量不足");
+  if (!copied) assert(canPayAttack(g, a, index, ad.cost), "招式所需能量不足");
+  const chosenEffect =
+    copied?.effect ?? ATTACK_EFFECTS[ruleId(top(a).id)]?.[index];
+  assert(
+    !(chosenEffect === "unifiedBeatdown" && s !== g.first && p.turns === 1),
+    "后攻首回合不能使用同盟打击",
+  );
+  if (chosenEffect === "mimicGem" && !copied)
+    assert(top(target).tera, "谜拟宝石只能选择对手战斗场上的太晶宝可梦的招式");
   log(g, `${p.name} 的 ${top(a).name} 使用 ${ad.name}`);
   g.after = "endTurn";
   if (!copied && a.conditions.includes("confused") && !coin(g)) {
@@ -1579,6 +1935,125 @@ function attack(
       : ATTACK_EFFECTS[ruleId(top(a).id)]?.[index];
   let n = parseInt(ad.damage) || 0;
   switch (effect) {
+    case "ember":
+      damage(g, a, target, n);
+      if (a.energy.length)
+        ask(g, s, "火花：选择自身附着的1个能量放于弃牌区",
+          a.energy.map(optCard), 1, 1, "attackDiscard",
+          { source: a.uid, finishAttack: true });
+      else checkKnockouts(g, true);
+      return;
+    case "buddyBlast":
+      n += p.discard.filter(ethanAdventure).length * 60;
+      break;
+    case "friendCircle":
+      n = p.bench.length * 20;
+      break;
+    case "psychic30":
+      n += energyUnits(target).length * 30;
+      break;
+    case "whirlpool":
+      damage(g, a, target, n);
+      if (coin(g) && target.energy.length && attackEffectAllowed(g, target))
+        ask(g, s, "潮旋：选择对手战斗宝可梦的1个能量放于弃牌区",
+          target.energy.map(optCard), 1, 1, "opponentDiscard",
+          { amount: 1, target: target.uid, whirlpool: true });
+      else checkKnockouts(g, true);
+      return;
+    case "rocketRush":
+      n = board(p).filter(rocketPokemon).length * 30;
+      break;
+    case "darkFrost":
+      if (a.energy.some((c) => rocketEnergy(c.def))) n += 60;
+      break;
+    case "fullMoon":
+      n += (p.bench.length + g.players[other(s)].bench.length) * 20;
+      break;
+    case "erasureBall": {
+      const options = p.bench.flatMap((m, i) => m.energy.map((c) => ({
+        ...optCard(c), pokemon: m.uid,
+        label: `${def(c).name} · 备战 ${i + 1} ${top(m).name}`,
+      })));
+      if (options.length) {
+        ask(g, s, "擦除球：弃掉最多2张备战宝可梦的能量卡", options,
+          0, 2, "masterDamage", { source: a.uid, hand: false, amount: 60, base: 160 });
+        return;
+      }
+      break;
+    }
+    case "rocketMirror": {
+      const sources = p.bench.filter(rocketPokemon);
+      if (sources.length) {
+        askMons(g, s, "火箭镜面：选择转出全部伤害指示物的宝可梦", sources, "rocketMirror");
+        return;
+      }
+      break;
+    }
+    case "rocketSnipe":
+      if (g.players[other(s)].bench.length) {
+        askMons(g, s, "暗算：选择对手的备战宝可梦", g.players[other(s)].bench,
+          "rocketSnipe", { source: a.uid });
+        return;
+      }
+      break;
+    case "unifiedBeatdown":
+      n = p.bench.length * 30;
+      break;
+    case "crownOpal":
+      (a as BattlePokemon).opalTurn = g.turnNo + 1;
+      break;
+    case "leafStorm":
+      n = mons(g, other(s)).reduce(
+        (total, m) => total + energyUnits(m).length * 60,
+        0,
+      );
+      break;
+    case "mossAgate":
+      for (const m of p.bench) m.damage = Math.max(0, m.damage - 100);
+      break;
+    case "recoil10":
+      a.damage += 10;
+      break;
+    case "burningCharge":
+      damage(g, a, target, n);
+      search(
+        g,
+        s,
+        "燃烧充能：选择最多2张基本能量",
+        basicEnergy,
+        2,
+        "burningEnergy",
+      );
+      return;
+    case "torrentPump":
+      damage(g, a, target, n);
+      if (energyUnits(a).length >= 3)
+        ask(
+          g,
+          s,
+          "激流水泵：选择3个能量放回牌库，或跳过",
+          a.energy.map(optCard),
+          0,
+          3,
+          "torrentEnergy",
+          { source: a.uid },
+        );
+      else checkKnockouts(g, true);
+      return;
+    case "blusteryWind":
+      damage(g, a, target, n);
+      if (g.stadium)
+        ask(
+          g,
+          s,
+          "狂风呼啸：是否弃掉竞技场？",
+          [optCard(g.stadium.card)],
+          0,
+          1,
+          "windStadium",
+        );
+      else checkKnockouts(g, true);
+      return;
     case "itemLock":
       g.players[other(s)].itemLockTurn = g.turnNo + 1;
       break;
@@ -1617,7 +2092,7 @@ function attack(
       );
       return;
     case "shadowBind":
-      if (target.protectedTurn !== g.turnNo) target.trappedTurn = g.turnNo + 1;
+      if (attackEffectAllowed(g, target)) target.trappedTurn = g.turnNo + 1;
       break;
     case "ogerpon":
       n = 30 + (energyUnits(a).length + energyUnits(target).length) * 30;
@@ -1626,7 +2101,7 @@ function attack(
       if (!g.stadium) n = 0;
       break;
     case "confuseHit":
-      if (target.protectedTurn !== g.turnNo) {
+      if (attackEffectAllowed(g, target) && !festivalImmunity(g, target)) {
         target.conditions = target.conditions.filter(
           (c) => !["sleep", "paralyzed", "confused"].includes(c),
         );
@@ -1698,13 +2173,25 @@ function attack(
         true,
       );
       return;
+    case "mimicGem":
     case "copyAttack":
-      if (!copied)
+      if (!copied && (effect !== "mimicGem" || top(target).tera))
         ask(
           g,
           s,
-          "基因侵入：选择对手战斗宝可梦的招式",
-          attacks(target, g).map((a, i) => ({ id: String(i), label: a.name })),
+          `${ad.name}：选择对手战斗宝可梦的招式`,
+          attacks(target, g)
+            .map((a, i) => ({ id: String(i), label: a.name }))
+            .filter(
+              (option) =>
+                !(
+                  s !== g.first &&
+                  p.turns === 1 &&
+                  ATTACK_EFFECTS[ruleId(top(target).id)]?.[
+                    Number(option.id)
+                  ] === "unifiedBeatdown"
+                ),
+            ),
           1,
           1,
           "copyAttack",
@@ -1742,7 +2229,7 @@ function attack(
       a.blockedAttack = { index, turn: p.turns + 1 };
       break;
     case "trap":
-      if (coin(g) && target.protectedTurn !== g.turnNo)
+      if (coin(g) && attackEffectAllowed(g, target))
         target.trappedTurn = g.turnNo + 1;
       break;
     case "teaRecover":
@@ -1846,7 +2333,7 @@ function attack(
     case "dataPush":
       if (
         coin(g) &&
-        target.protectedTurn !== g.turnNo &&
+        attackEffectAllowed(g, target) &&
         target.energy.length &&
         g.players[other(s)].bench.length
       )
@@ -1901,7 +2388,7 @@ function attack(
         ) < count
       )
         minimum++;
-      if (count && target.protectedTurn !== g.turnNo)
+      if (count && attackEffectAllowed(g, target))
         ask(
           g,
           s,
@@ -1919,7 +2406,8 @@ function attack(
       break;
     case "burn":
       if (
-        target.protectedTurn !== g.turnNo &&
+        attackEffectAllowed(g, target) &&
+        !festivalImmunity(g, target) &&
         !target.conditions.includes("burn")
       )
         target.conditions.push("burn");
@@ -1985,7 +2473,7 @@ function attack(
       else a.blockedTurn = p.turns + 1;
       break;
     case "paralyze":
-      if (coin(g) && target.protectedTurn !== g.turnNo) {
+      if (coin(g) && attackEffectAllowed(g, target) && !festivalImmunity(g, target)) {
         target.conditions = target.conditions.filter(
           (c) => c !== "sleep" && c !== "confused" && c !== "paralyzed",
         );
@@ -2029,18 +2517,21 @@ function attack(
     case "strategy":
       search(g, s, "选择最多 2 张任意卡牌加入手牌", () => true, 2, "strategy");
       break;
-    case "cheer":
-      if (p.hand.some(basicEnergy))
+    case "cheer": {
+      const attachable = p.hand.filter((c) => energy(c) &&
+        (!rocketEnergy(c.def) || board(p).some(rocketPokemon)));
+      if (attachable.length)
         ask(
           g,
           s,
           "选择手牌中的 1 张能量",
-          p.hand.filter(basicEnergy).map(optCard),
+          attachable.map(optCard),
           1,
           1,
           "attachFromHand",
         );
       break;
+    }
     case "snipe":
       askMons(
         g,
@@ -2080,6 +2571,9 @@ function attack(
     effect === "cynthiaCurse",
     effect === "noResistance",
   );
+  // The active defender's shield remains in play through the bench damage step.
+  if (effect === "bullet" && g.queue.some((c) => c.effect === "extraDamage"))
+    return;
   // Data Push must finish moving the energy before its damaged target is removed.
   if (effect === "dataPush" && g.queue.some((c) => c.effect === "dataEnergy"))
     return;
@@ -2092,6 +2586,155 @@ function resolveChoice(g: Game, c: Choice, ids: string[]) {
     ctx = c.context;
   const picked = () => ids.map((id) => c.options.find((o) => o.id === id)!);
   switch (c.effect) {
+    case "festivalAttack": {
+      if (!ids.length) break;
+      const lead = p.active;
+      assert(s === g.turn && g.after === "endTurn" && lead && lead.uid === ctx.source &&
+        festivalInPlay(g) && hasFestivalLead(g, lead), "无法继续使用祭典乐舞");
+      const index = Number(ids[0]);
+      assert(top(lead).attacks?.[index], "只能使用这只宝可梦拥有的招式");
+      // Calling attack directly keeps the second attack from scheduling a third.
+      attack(g, s, index);
+      break;
+    }
+    case "kieranMode":
+      if (ids[0] === "switch") {
+        log(g, "乌栗：互换自己的战斗宝可梦与备战宝可梦");
+        askMons(g, s, "乌栗：选择换入战斗场的宝可梦", p.bench, "switch");
+      } else {
+        (p.sharedAbilities ??= {}).kieran = g.turnNo;
+        log(g, "乌栗：本回合对战斗场上的宝可梦ex或V的招式伤害+30");
+      }
+      break;
+    case "rocketSwitch": {
+      switchMon(p, ids[0]);
+      const targets = g.players[other(s)].bench;
+      if (targets.length) askMons(g, s, "火箭队的坂木：选择对手换入的宝可梦", targets, "catcher");
+      break;
+    }
+    case "rocketMirror": {
+      const source = mon(g, s, ids[0]), target = g.players[other(s)].active!;
+      if (attackEffectAllowed(g, target)) {
+        log(g, `火箭镜面转移${source.damage / 10}个伤害指示物`);
+        target.damage += source.damage;
+        source.damage = 0;
+      }
+      checkKnockouts(g);
+      break;
+    }
+    case "rocketSnipe": {
+      const target = mon(g, other(s), ids[0]);
+      damage(g, mon(g, s, ctx.source), target, Math.floor(target.damage / 10) * 20, true);
+      checkKnockouts(g, true);
+      break;
+    }
+    case "quickSearch":
+      p.hand.push(remove(p.deck, ids[0]));
+      shuffle(g, p.deck);
+      break;
+    case "hildaPokemon": {
+      const selected = ids.map((id) => remove(p.deck, id));
+      reveal(g, selected);
+      p.hand.push(...selected);
+      search(g, s, "斗子：选择1张能量", energy, 1);
+      break;
+    }
+    case "trumpetTargets":
+      if (ids.length)
+        ask(
+          g,
+          s,
+          `玻璃喇叭：给${top(mon(g, s, ids[0])).name}附着1张基本能量`,
+          p.discard.filter(basicEnergy).map(optCard),
+          1,
+          1,
+          "trumpetEnergy",
+          { targets: ids },
+        );
+      break;
+    case "trumpetEnergy": {
+      const [target, ...remaining] = ctx.targets as string[];
+      mon(g, s, target).energy.push(remove(p.discard, ids[0]));
+      if (remaining.length)
+        ask(
+          g,
+          s,
+          `玻璃喇叭：给${top(mon(g, s, remaining[0])).name}附着1张基本能量`,
+          p.discard.filter(basicEnergy).map(optCard),
+          1,
+          1,
+          "trumpetEnergy",
+          { targets: remaining },
+        );
+      break;
+    }
+    case "burningEnergy":
+      if (ids.length)
+        askMons(
+          g,
+          s,
+          "燃烧充能：选择同1只宝可梦附着所选能量",
+          mons(g, s),
+          "burningTarget",
+          { cards: ids },
+        );
+      else {
+        shuffle(g, p.deck);
+        checkKnockouts(g, true);
+      }
+      break;
+    case "burningTarget":
+      mon(g, s, ids[0]).energy.push(
+        ...(ctx.cards as string[]).map((id) => remove(p.deck, id)),
+      );
+      shuffle(g, p.deck);
+      checkKnockouts(g, true);
+      break;
+    case "torrentEnergy": {
+      const source = mon(g, s, ctx.source);
+      if (ids.length) {
+        assert(
+          retreatEnergyCount(source, ids) >= 3 &&
+            ids.every(
+              (id) =>
+                retreatEnergyCount(
+                  source,
+                  ids.filter((v) => v !== id),
+                ) < 3,
+            ),
+          "必须选择3个能量或跳过",
+        );
+        p.deck.push(...ids.map((id) => remove(source.energy, id)));
+        shuffle(g, p.deck);
+        if (g.players[other(s)].bench.length) {
+          askMons(
+            g,
+            s,
+            "激流水泵：选择受到120伤害的备战宝可梦",
+            g.players[other(s)].bench,
+            "extraDamage",
+            { source: source.uid, amount: 120 },
+          );
+          break;
+        }
+      }
+      checkKnockouts(g, true);
+      break;
+    }
+    case "windStadium":
+      if (ids.length) discardStadium(g);
+      checkKnockouts(g, true);
+      break;
+    case "jewelOffer":
+      if (ids.length)
+        search(
+          g,
+          s,
+          "寻找宝石：选择最多2张训练家",
+          (card) => def(card).kind === "trainer",
+          2,
+        );
+      break;
     case "cynthiaDraw":
       if (ids.length) draw(p, Math.max(0, 6 - p.hand.length));
       checkKnockouts(g, true);
@@ -2103,6 +2746,7 @@ function resolveChoice(g: Game, c: Choice, ids: string[]) {
       break;
     }
     case "cursedBomb":
+      assert(abilityEnabled(g, mon(g, s, ctx.source)), "湿气消除了咒怨炸弹");
       mon(g, other(s), ids[0]).damage += ctx.amount;
       mon(g, s, ctx.source).damage = maxHp(mon(g, s, ctx.source), g);
       checkKnockouts(g);
@@ -2314,15 +2958,17 @@ function resolveChoice(g: Game, c: Choice, ids: string[]) {
         g,
         mon(g, s, ctx.source),
         g.players[other(s)].active!,
-        ids.length * ctx.amount,
+        (ctx.base ?? 0) + ids.length * ctx.amount,
       );
       checkKnockouts(g, true);
       break;
     }
     case "phantomCounters": {
       const target = mon(g, other(s), ids[0]);
-      if (target.protectedTurn !== g.turnNo) target.damage += 10;
-      log(g, `${top(target).name} 放置1个伤害指示物`);
+      if (attackEffectAllowed(g, target)) {
+        target.damage += 10;
+        log(g, `${top(target).name} 放置1个伤害指示物`);
+      }
       if (ctx.remaining > 1)
         askMons(
           g,
@@ -2348,7 +2994,10 @@ function resolveChoice(g: Game, c: Choice, ids: string[]) {
           "tmCard",
           { target: ids[0], used: ctx.used },
         );
-      else shuffle(g, p.deck);
+      else {
+        shuffle(g, p.deck);
+        checkKnockouts(g);
+      }
       break;
     case "tmCard": {
       const m = mon(g, s, ctx.target);
@@ -2369,7 +3018,10 @@ function resolveChoice(g: Game, c: Choice, ids: string[]) {
           { used },
           true,
         );
-      else shuffle(g, p.deck);
+      else {
+        shuffle(g, p.deck);
+        checkKnockouts(g);
+      }
       break;
     }
     case "copyAttack":
@@ -2395,13 +3047,8 @@ function resolveChoice(g: Game, c: Choice, ids: string[]) {
     case "candyTarget": {
       const m = mon(g, s, ids[0]);
       m.cards.push(remove(p.hand, ctx.card));
-      m.evolved = g.turnNo;
-      m.conditions = [];
-      delete m.blockedTurn;
-      delete m.blockedAttack;
-      delete m.trappedTurn;
-      delete m.paralyzedOn;
-      delete m.protectedTurn;
+      clearEvolution(g, m);
+      checkKnockouts(g);
       log(g, `${p.name} 使用神奇糖果进化为 ${top(m).name}`);
       break;
     }
@@ -2478,7 +3125,7 @@ function resolveChoice(g: Game, c: Choice, ids: string[]) {
     }
     case "counters": {
       const m = mon(g, other(s), ids[0]);
-      if (m.protectedTurn !== g.turnNo) {
+      if (attackEffectAllowed(g, m)) {
         m.damage += 10;
         log(g, `${top(m).name} 放置1个伤害指示物`);
       }
@@ -2516,6 +3163,7 @@ function resolveChoice(g: Game, c: Choice, ids: string[]) {
         )!;
         opponent.discard.push(remove(m.energy, id));
       }
+      if (ctx.whirlpool) checkKnockouts(g, true);
       break;
     }
     case "dataEnergy":
@@ -2529,9 +3177,11 @@ function resolveChoice(g: Game, c: Choice, ids: string[]) {
       );
       break;
     case "dataTarget":
-      mon(g, other(s), ids[0]).energy.push(
-        remove(g.players[other(s)].active!.energy, ctx.card),
-      );
+      if (attackEffectAllowed(g, mon(g, other(s), ids[0])))
+        mon(g, other(s), ids[0]).energy.push(
+          remove(g.players[other(s)].active!.energy, ctx.card),
+        );
+      discardInvalidRocketEnergy(g);
       checkKnockouts(g, true);
       break;
     case "extraDamage": {
@@ -2761,6 +3411,7 @@ function resolveChoice(g: Game, c: Choice, ids: string[]) {
       p.discard.push(
         ...ids.map((id) => remove(mon(g, s, ctx.source).energy, id)),
       );
+      if (ctx.finishAttack) checkKnockouts(g, true);
       break;
     case "snipe": {
       const a = mon(g, s, ctx.attacker),
@@ -2770,13 +3421,14 @@ function resolveChoice(g: Game, c: Choice, ids: string[]) {
       break;
     }
     case "attachFromHand":
-      askMons(g, s, "选择能量附着目标", mons(g, s), "attachTarget", {
+      askMons(g, s, "选择能量附着目标",
+        mons(g, s).filter((m) => !rocketEnergy(picked()[0].card!.def) || rocketPokemon(m)), "attachTarget", {
         card: ids[0],
         ability: ctx.ability,
       });
       break;
     case "attachTarget":
-      mon(g, s, ids[0]).energy.push(remove(p.hand, ctx.card));
+      attachHandEnergy(p, mon(g, s, ids[0]), ctx.card);
       if (ctx.ability) draw(p, 2);
       break;
     case "xatuEnergy":
@@ -2830,7 +3482,7 @@ function perform(g: Game, s: Seat, a: Action) {
       for (const id of new Set(a.ids)) {
         const target = mon(g, other(s), id),
           count = a.ids.filter((p) => p === id).length;
-        if (target.protectedTurn !== g.turnNo) {
+        if (attackEffectAllowed(g, target)) {
           target.damage += count * 10;
           log(g, `${top(target).name} 放置${count}个伤害指示物`);
         }
@@ -2930,23 +3582,45 @@ function perform(g: Game, s: Seat, a: Action) {
       assert(
         card &&
           def(card).kind === "pokemon" &&
-          def(card).evolvesFrom === top(target).name,
+          (def(card).evolvesFrom === top(target).name ||
+            (top(target).id === "ai-CSV9.5C-140" &&
+              abilityEnabled(g, target) &&
+              def(card).evolvesFrom === "伊布" &&
+              isEx(def(card)))),
         "进化关系不匹配",
       );
       assert(
-        p.turns > 1 && target.entered < g.turnNo && target.evolved < g.turnNo,
+        target.evolved < g.turnNo &&
+          ((p.turns > 1 && target.entered < g.turnNo) ||
+            (p.active === target &&
+              top(target).id === "ai-CSV9C-153" &&
+              abilityEnabled(g, target))),
         "本回合或首个回合不能进化",
       );
       target.cards.push(remove(p.hand, a.card));
-      target.evolved = g.turnNo;
-      target.conditions = [];
-      delete target.blockedTurn;
-      delete target.paralyzedOn;
-      delete target.protectedTurn;
-      delete target.blockedAttack;
-      delete target.trappedTurn;
+      clearEvolution(g, target);
       log(g, `${p.name} 进化为 ${def(card).name}`);
+      if (target.damage >= maxHp(target, g)) {
+        checkKnockouts(g);
+        break;
+      }
       if (
+        card.def === "ai-CSV9C-155" &&
+        abilityEnabled(g, target) &&
+        mons(g, s).some((m) => top(m).tera) &&
+        p.deck.length
+      )
+        ask(
+          g,
+          s,
+          "是否使用寻找宝石？",
+          [{ id: "use", label: "使用寻找宝石" }],
+          0,
+          1,
+          "jewelOffer",
+        );
+      else if (
+        card.def !== "ai-CSV9C-155" &&
         ruleId(def(card).id) === "m2a-011" &&
         abilityEnabled(g, target) &&
         mons(g, s).some((m) => top(m).tera)
@@ -2964,7 +3638,7 @@ function perform(g: Game, s: Seat, a: Action) {
       assert(!p.attached, "本回合已经手动附能");
       const card = p.hand.find((c) => c.uid === a.card);
       assert(card && energy(card), "请选择手牌中的能量");
-      mon(g, s, a.target).energy.push(remove(p.hand, a.card));
+      attachHandEnergy(p, mon(g, s, a.target), a.card);
       p.attached = true;
       log(g, `${p.name} 附着 ${def(card).name}`);
       break;
@@ -2973,12 +3647,20 @@ function perform(g: Game, s: Seat, a: Action) {
       const card = p.hand.find((c) => c.uid === a.card);
       assert(card && def(card).kind === "trainer", "请选择手牌中的训练家卡");
       trainer(g, s, card);
+      if (def(card).supporter && def(card).name.includes("火箭队"))
+        (p.sharedAbilities ??= {}).rocketSupporter = g.turnNo;
       break;
     }
     case "ability": {
       const target = mon(g, s, a.target);
-      assert(abilityEnabled(g, target), "火箭队的监视塔消除了这只宝可梦的特性");
+      assert(abilityEnabled(g, target), top(target).type === "11"
+        ? "火箭队的监视塔消除了这只宝可梦的特性"
+        : "湿气消除了令自身昏厥的特性");
       if (
+        top(target).id === "ai-CSV10C-029" ||
+        top(target).id === "ai-CSV8C-021" ||
+        top(target).id === "ai-CSV10C-019" ||
+        top(target).id === "ai-CSV4C-101" ||
         ruleId(top(target).id).startsWith("m2") ||
         top(target).id.startsWith("kx-")
       ) {
@@ -3041,9 +3723,15 @@ function perform(g: Game, s: Seat, a: Action) {
       );
       break;
     }
-    case "attack":
+    case "attack": {
+      const source = p.active! as BattlePokemon;
       attack(g, s, a.index);
+      // Only an attack the Pokémon itself has can trigger Festival Lead.
+      if (p.active === source && festivalInPlay(g) && hasFestivalLead(g, source) &&
+          top(source).attacks?.[a.index])
+        source.festivalIndex = a.index;
       break;
+    }
     case "retreat": {
       assert(!p.retreated, "本回合已撤退");
       assert(p.bench.length, "没有备战宝可梦");
@@ -3066,6 +3754,8 @@ function perform(g: Game, s: Seat, a: Action) {
         active.tools?.some((c) => ruleId(c.def) === "m2b-020")
       )
         n = maxHp(active, g) - active.damage <= 30 ? 0 : Math.max(0, n - 1);
+      if (toolsEnabled(g) && active.tools?.some((c) => c.def === "ai-CSV10.5C-082"))
+        n = Math.max(0, n - 2);
       assert(energyUnits(active).length >= n, "撤退能量不足");
       p.retreated = true;
       if (n)
@@ -3083,6 +3773,15 @@ function perform(g: Game, s: Seat, a: Action) {
       break;
     }
     case "stadium":
+      if (g.stadium?.card.def === "ai-CSV10C-220") {
+        assert(p.sharedAbilities?.rocketSupporter === g.turnNo, "本回合尚未从手牌使用火箭队的支援者");
+        assert(g.stadiumUsed?.[s] !== g.turnNo, "本回合已使用火箭队的工厂");
+        requireSome(p.deck.length > 0);
+        (g.stadiumUsed ??= {})[s] = g.turnNo;
+        draw(p, 2);
+        log(g, `${p.name} 使用火箭队的工厂`);
+        break;
+      }
       assert(
         g.stadium && def(g.stadium.card).name === "深钵镇",
         "场上没有可使用的竞技场",
@@ -3109,6 +3808,8 @@ function perform(g: Game, s: Seat, a: Action) {
 export function applyAction(game: Game, s: Seat, action: Action): Game {
   assert(s === 0 || s === 1, "玩家身份无效");
   const g = structuredClone(game);
+  discardInvalidRocketEnergy(g);
+  enforceConditions(g);
   perform(g, s, action);
   settle(g);
   g.version++;
