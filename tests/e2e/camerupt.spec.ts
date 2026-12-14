@@ -81,7 +81,10 @@ test("Armarouge, Tools and a resumed private Deduction Kit lead to a synchronize
       .filter({ hasText: "红莲铠骑" })
       .click();
     await confirm();
-    await expect(p.locator(".own .bench-row")).toContainText("道具 · 学习装置");
+    const tool = p
+      .locator(".own .bench-row")
+      .getByLabel("已附加道具：学习装置", { exact: true });
+    await expect(tool.locator("img")).toBeVisible();
     await p.getByRole("button", { name: "手牌 推理套装", exact: true }).click();
     await p.getByRole("button", { name: "使用这张卡牌", exact: true }).click();
     await expect(p.getByRole("dialog")).toContainText(
